@@ -1,0 +1,1519 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Menu makaroników i kawy specialty | Macaroon Flavors Kraków</title>
+    <meta
+      name="description"
+      content="Poznaj menu Macaroon Flavors Kraków — ręcznie robione makaroniki o zmieniających się smakach oraz starannie wyselekcjonowaną kawę specialty. Każda pozycja powstała z myślą o harmonii smaku, tekstury i aromatu. Sprawdź aktualną ofertę i wybierz swoje idealne połączenie słodyczy i kawy w samym sercu Krakowa."
+    />
+    <link rel="icon" href="images/favicon.png" />
+    <link rel="stylesheet" href="css/styles.css" />
+  </head>
+
+  <body>
+    <div class="layout">
+      <header class="header" id="top">
+        <div class="header__inner">
+          <a
+            class="header__brand"
+            href="/"
+            aria-label="Macaroon Flavors Kraków"
+          >
+            <img src="images/logo.webp" alt="" />
+          </a>
+
+          <nav class="nav nav--desktop" aria-label="Primary">
+            <a class="nav__link" href="menu.html" data-i18n="nav.menu">Menu</a>
+            <a class="nav__link" href="about.html" data-i18n="nav.about"
+              >About</a
+            >
+            <a class="nav__link" href="gallery.html" data-i18n="nav.gallery"
+              >Gallery</a
+            >
+            <a class="nav__link" href="contact.html" data-i18n="nav.contact"
+              >Contact</a
+            >
+          </nav>
+
+          <div class="header__actions">
+            <div class="lang" role="group" aria-label="Language switch">
+              <button
+                class="lang__btn"
+                type="button"
+                data-lang="en"
+                aria-pressed="false"
+              >
+                EN
+              </button>
+              <button
+                class="lang__btn"
+                type="button"
+                data-lang="pl"
+                aria-pressed="false"
+              >
+                PL
+              </button>
+            </div>
+
+            <button
+              class="burger"
+              type="button"
+              aria-label="Open menu"
+              aria-controls="mobileMenu"
+              aria-expanded="false"
+            >
+              <span class="burger__bar"></span>
+              <span class="burger__bar"></span>
+              <span class="burger__bar"></span>
+            </button>
+          </div>
+        </div>
+      </header>
+      <div class="mnav" id="mobileMenu" hidden>
+        <div class="mnav__overlay" data-close="true"></div>
+
+        <div
+          class="mnav__panel"
+          role="dialog"
+          aria-modal="true"
+          aria-label="Mobile menu"
+        >
+          <div class="mnav__top">
+            <span class="mnav__title" data-i18n="nav.title">Navigation</span>
+            <button
+              class="mnav__close"
+              type="button"
+              aria-label="Close menu"
+              data-close="true"
+            >
+              ✕
+            </button>
+          </div>
+
+          <nav class="mnav__links" aria-label="Mobile primary">
+            <a class="mnav__link" href="menu.html" data-i18n="nav.menu">Menu</a>
+            <a class="mnav__link" href="about.html" data-i18n="nav.about"
+              >About</a
+            >
+            <a class="mnav__link" href="gallery.html" data-i18n="nav.gallery"
+              >Gallery</a
+            >
+            <a class="mnav__link" href="contact.html" data-i18n="nav.contact"
+              >Contact</a
+            >
+          </nav>
+
+          <div class="mnav__langs" aria-label="Language switch in mobile menu">
+            <button class="mnav__langBtn" type="button" data-lang="en">
+              EN
+            </button>
+            <button class="mnav__langBtn" type="button" data-lang="pl">
+              PL
+            </button>
+          </div>
+        </div>
+      </div>
+
+      <main class="main">
+        <section class="mhero" aria-label="Menu hero">
+          <div class="mhero__bg" aria-hidden="true">
+            <div class="mhero__blob mhero__blob--a"></div>
+            <div class="mhero__blob mhero__blob--b"></div>
+            <div class="mhero__grid"></div>
+          </div>
+
+          <div class="container mhero__inner">
+            <div class="mhero__content">
+              <div class="mhero__kicker">
+                <span class="mhero__dot" aria-hidden="true"></span>
+                <span data-i18n="menuHero.kicker"
+                  >Menu • Macarons & Specialty Coffee</span
+                >
+              </div>
+
+              <h1 class="mhero__title" data-i18n="menuHero.title">
+                Choose a mood — we’ll match the flavor
+              </h1>
+
+              <p class="mhero__lead" data-i18n="menuHero.lead">
+                Macarons are tiny, precise desserts. Coffee is a profile.
+                Together they become a pairing. Below you’ll find flavor notes,
+                best coffee matches, and quick filters.
+              </p>
+
+              <div class="mhero__stats">
+                <div class="mstat">
+                  <div class="mstat__n">20+</div>
+                  <div class="mstat__t" data-i18n="menuHero.stats.flavors">
+                    rotating flavors
+                  </div>
+                </div>
+                <div class="mstat">
+                  <div class="mstat__n">4</div>
+                  <div class="mstat__t" data-i18n="menuHero.stats.moods">
+                    pairing moods
+                  </div>
+                </div>
+                <div class="mstat">
+                  <div class="mstat__n">☕</div>
+                  <div class="mstat__t" data-i18n="menuHero.stats.coffee">
+                    specialty coffee
+                  </div>
+                </div>
+              </div>
+
+              <div class="mhero__actions">
+                <a
+                  class="btn btn--primary"
+                  href="#menu-list"
+                  data-i18n="menuHero.cta.browse"
+                  >Browse menu</a
+                >
+                <a
+                  class="btn btn--secondary"
+                  href="#preorder"
+                  data-i18n="menuHero.cta.preorder"
+                  >Preorder & pickup</a
+                >
+              </div>
+            </div>
+
+            <div class="mhero__visual" aria-label="Featured set">
+              <figure class="mshot">
+                <img src="images/hero-menu.webp" alt="" loading="eager" />
+                <figcaption class="mshot__cap" data-i18n="menuHero.tip">
+                  Today’s tip: fruity macaron + filter coffee = clean finish.
+                </figcaption>
+              </figure>
+
+              <div class="mbadges" aria-hidden="true">
+                <div class="mbadge" data-i18n="menuHero.badges.seasonal">
+                  Seasonal
+                </div>
+                <div class="mbadge" data-i18n="menuHero.badges.small">
+                  Small batches
+                </div>
+                <div class="mbadge" data-i18n="menuHero.badges.gift">
+                  Gift-ready
+                </div>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <section class="section">
+          <div class="container">
+            <div class="mguide">
+              <header class="mguide__head">
+                <h2 class="h2" data-i18n="menuGuide.title">
+                  How to read our menu
+                </h2>
+                <p class="lead" data-i18n="menuGuide.subtitle">
+                  A small guide so you pick faster — and end up happier.
+                </p>
+              </header>
+
+              <div class="mguide__grid">
+                <article class="mguideCard">
+                  <div class="mguideCard__icon" aria-hidden="true">🍓</div>
+                  <h3 class="h3" data-i18n="menuGuide.cards.fruity.title">
+                    Fruity
+                  </h3>
+                  <p class="p" data-i18n="menuGuide.cards.fruity.text">
+                    Bright center, fresh finish. Best with filter or iced
+                    americano.
+                  </p>
+                </article>
+
+                <article class="mguideCard">
+                  <div class="mguideCard__icon" aria-hidden="true">🍫</div>
+                  <h3 class="h3" data-i18n="menuGuide.cards.cocoa.title">
+                    Cocoa
+                  </h3>
+                  <p class="p" data-i18n="menuGuide.cards.cocoa.text">
+                    Deep chocolate notes. Perfect with espresso, mocha or flat
+                    white.
+                  </p>
+                </article>
+
+                <article class="mguideCard">
+                  <div class="mguideCard__icon" aria-hidden="true">🌸</div>
+                  <h3 class="h3" data-i18n="menuGuide.cards.floral.title">
+                    Floral
+                  </h3>
+                  <p class="p" data-i18n="menuGuide.cards.floral.text">
+                    Delicate & elegant. Works with cortado, latte, gentle milk
+                    drinks.
+                  </p>
+                </article>
+
+                <article class="mguideCard">
+                  <div class="mguideCard__icon" aria-hidden="true">🥜</div>
+                  <h3 class="h3" data-i18n="menuGuide.cards.nutty.title">
+                    Nutty
+                  </h3>
+                  <p class="p" data-i18n="menuGuide.cards.nutty.text">
+                    Warm, creamy textures. Try with cappuccino or oat flat
+                    white.
+                  </p>
+                </article>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <section
+          class="section section--alt"
+          id="menu-list"
+          aria-label="Menu list"
+        >
+          <div class="container">
+            <header class="section__head">
+              <div>
+                <h2 class="h2" data-i18n="mlist.title">Menu</h2>
+                <p class="lead" data-i18n="mlist.subtitle">
+                  Filter by mood, sweetness, coffee match — then open a card for
+                  details.
+                </p>
+              </div>
+
+              <div class="mtools">
+                <div class="msearch">
+                  <input
+                    class="msearch__input"
+                    id="menuSearch"
+                    type="search"
+                    data-i18n-placeholder="mlist.search.ph"
+                    placeholder="Search… (e.g. raspberry, cocoa)"
+                  />
+                  <span class="msearch__icon" aria-hidden="true">⌕</span>
+                </div>
+
+                <button class="pill" type="button" id="resetFilters">
+                  <span class="pill__dot" aria-hidden="true"></span>
+                  <span data-i18n="mlist.reset">Reset</span>
+                </button>
+              </div>
+            </header>
+
+            <div class="mwrap">
+              <aside class="mfilters" aria-label="Menu filters">
+                <div class="mfilters__box">
+                  <div class="mfilters__title" data-i18n="filters.title">
+                    Filters
+                  </div>
+
+                  <div class="mfilters__group">
+                    <div class="mfilters__k" data-i18n="filters.mood">Mood</div>
+                    <div class="mchips" data-filter="mood">
+                      <button
+                        class="mchip is-active"
+                        type="button"
+                        data-value="all"
+                        data-i18n="filters.all"
+                      >
+                        All
+                      </button>
+                      <button
+                        class="mchip"
+                        type="button"
+                        data-value="fruity"
+                        data-i18n="filters.mood.fruity"
+                      >
+                        Fruity
+                      </button>
+                      <button
+                        class="mchip"
+                        type="button"
+                        data-value="cocoa"
+                        data-i18n="filters.mood.cocoa"
+                      >
+                        Cocoa
+                      </button>
+                      <button
+                        class="mchip"
+                        type="button"
+                        data-value="floral"
+                        data-i18n="filters.mood.floral"
+                      >
+                        Floral
+                      </button>
+                      <button
+                        class="mchip"
+                        type="button"
+                        data-value="nutty"
+                        data-i18n="filters.mood.nutty"
+                      >
+                        Nutty
+                      </button>
+                    </div>
+                  </div>
+
+                  <div class="mfilters__group">
+                    <div class="mfilters__k" data-i18n="filters.coffee">
+                      Coffee match
+                    </div>
+                    <div class="mchips" data-filter="coffee">
+                      <button
+                        class="mchip is-active"
+                        type="button"
+                        data-value="all"
+                        data-i18n="filters.all"
+                      >
+                        All
+                      </button>
+                      <button
+                        class="mchip"
+                        type="button"
+                        data-value="filter"
+                        data-i18n="filters.coffee.filter"
+                      >
+                        Filter
+                      </button>
+                      <button
+                        class="mchip"
+                        type="button"
+                        data-value="espresso"
+                        data-i18n="filters.coffee.espresso"
+                      >
+                        Espresso
+                      </button>
+                      <button
+                        class="mchip"
+                        type="button"
+                        data-value="latte"
+                        data-i18n="filters.coffee.latte"
+                      >
+                        Latte
+                      </button>
+                      <button
+                        class="mchip"
+                        type="button"
+                        data-value="iced"
+                        data-i18n="filters.coffee.iced"
+                      >
+                        Iced
+                      </button>
+                    </div>
+                  </div>
+
+                  <div class="mfilters__group">
+                    <div class="mfilters__k" data-i18n="filters.sweet">
+                      Sweetness
+                    </div>
+                    <input
+                      class="mrange"
+                      id="sweetRange"
+                      type="range"
+                      min="1"
+                      max="5"
+                      value="5"
+                    />
+                    <div class="mrange__row">
+                      <span data-i18n="filters.less">Less</span>
+                      <span id="sweetLabel">Any (≤ 5)</span>
+                      <span data-i18n="filters.more">More</span>
+                    </div>
+                  </div>
+
+                  <div class="mfilters__note">
+                    <strong data-i18n="filters.noteStrong">Allergens:</strong>
+                    <span data-i18n="filters.noteText">
+                      macarons contain almonds and egg whites. Some flavors
+                      contain dairy/chocolate. Ask us for today’s dairy-free
+                      options.
+                    </span>
+                  </div>
+                </div>
+
+                <div class="mpromo">
+                  <div class="mpromo__top">
+                    <div class="mpromo__icon" aria-hidden="true">🎁</div>
+                    <div class="mpromo__t">
+                      <div class="mpromo__h" data-i18n="promo.title">
+                        Gift boxes
+                      </div>
+                      <div class="mpromo__p" data-i18n="promo.subtitle">
+                        Pick 6 / 12 / celebration set
+                      </div>
+                    </div>
+                  </div>
+                  <a
+                    class="btn btn--primary btn--sm"
+                    href="#preorder"
+                    data-i18n="promo.cta"
+                    >Preorder</a
+                  >
+                </div>
+              </aside>
+
+              <div class="mcards" id="menuCards">
+                <article
+                  class="mcard"
+                  data-type="macaron"
+                  data-i18n-name="items.pistachio.title"
+                  data-i18n-desc="items.pistachio.desc"
+                  data-name="Pistachio Velvet"
+                  data-mood="nutty"
+                  data-coffee="latte"
+                  data-sweet="4"
+                  data-allergens="almonds,eggs,dairy"
+                >
+                  <div class="mcard__top">
+                    <span class="mchipTag" data-i18n="tags.bestseller"
+                      >Bestseller</span
+                    >
+                    <span class="mmeter" aria-label="Sweetness 4/5">
+                      <i class="dot on"></i><i class="dot on"></i
+                      ><i class="dot on"></i><i class="dot on"></i
+                      ><i class="dot"></i>
+                    </span>
+                  </div>
+
+                  <h3 class="mcard__h" data-i18n="items.pistachio.title">
+                    Pistachio Velvet
+                  </h3>
+                  <p class="mcard__p" data-i18n="items.pistachio.desc">
+                    Creamy pistachio ganache, light crunch, warm nutty finish.
+                  </p>
+
+                  <div class="mprice" aria-label="Prices">
+                    <div class="mprice__row">
+                      <span class="mprice__k" data-i18n="price.one">1 pc</span
+                      ><span class="mprice__v">9 zł</span>
+                    </div>
+                    <div class="mprice__row">
+                      <span class="mprice__k" data-i18n="price.box6"
+                        >Box of 6</span
+                      ><span class="mprice__v">49 zł</span>
+                    </div>
+                    <div class="mprice__row">
+                      <span class="mprice__k" data-i18n="price.box12"
+                        >Box of 12</span
+                      ><span class="mprice__v">92 zł</span>
+                    </div>
+                  </div>
+
+                  <div class="mcard__pair">
+                    <span data-i18n="pair.bestWith">Best with:</span>
+                    <span data-i18n="items.pistachio.pair"
+                      >oat cappuccino / latte</span
+                    >
+                  </div>
+
+                  <div class="mcard__meta">
+                    <span class="mbubble">
+                      <span data-i18n="meta.mood">Mood:</span>
+                      <span data-i18n="moods.nutty">nutty</span>
+                    </span>
+                    <span class="mbubble" data-i18n="items.pistachio.notes"
+                      >Notes: creamy, warm</span
+                    >
+                  </div>
+
+                  <button
+                    class="mcard__btn"
+                    type="button"
+                    data-open
+                    data-i18n="buttons.quickView"
+                  >
+                    Quick view
+                  </button>
+                </article>
+
+                <article
+                  class="mcard"
+                  data-type="macaron"
+                  data-i18n-name="items.raspberry.title"
+                  data-i18n-desc="items.raspberry.desc"
+                  data-name="Raspberry Cloud"
+                  data-mood="fruity"
+                  data-coffee="filter"
+                  data-sweet="3"
+                  data-allergens="almonds,eggs,dairy"
+                >
+                  <div class="mcard__top">
+                    <span
+                      class="mchipTag mchipTag--dark"
+                      data-i18n="tags.seasonal"
+                      >Seasonal</span
+                    >
+                    <span class="mmeter" aria-label="Sweetness 3/5">
+                      <i class="dot on"></i><i class="dot on"></i
+                      ><i class="dot on"></i><i class="dot"></i
+                      ><i class="dot"></i>
+                    </span>
+                  </div>
+
+                  <h3 class="mcard__h" data-i18n="items.raspberry.title">
+                    Raspberry Cloud
+                  </h3>
+                  <p class="mcard__p" data-i18n="items.raspberry.desc">
+                    Bright berry center with silky cream — fresh, slightly tart.
+                  </p>
+
+                  <div class="mprice" aria-label="Prices">
+                    <div class="mprice__row">
+                      <span class="mprice__k" data-i18n="price.one">1 pc</span
+                      ><span class="mprice__v">9 zł</span>
+                    </div>
+                    <div class="mprice__row">
+                      <span class="mprice__k" data-i18n="price.box6"
+                        >Box of 6</span
+                      ><span class="mprice__v">49 zł</span>
+                    </div>
+                    <div class="mprice__row">
+                      <span class="mprice__k" data-i18n="price.box12"
+                        >Box of 12</span
+                      ><span class="mprice__v">92 zł</span>
+                    </div>
+                  </div>
+
+                  <div class="mcard__pair">
+                    <span data-i18n="pair.bestWith">Best with:</span>
+                    <span data-i18n="items.raspberry.pair"
+                      >filter / iced americano</span
+                    >
+                  </div>
+
+                  <div class="mcard__meta">
+                    <span class="mbubble">
+                      <span data-i18n="meta.mood">Mood:</span>
+                      <span data-i18n="moods.fruity">fruity</span>
+                    </span>
+                    <span class="mbubble" data-i18n="items.raspberry.notes"
+                      >Notes: berries, clean</span
+                    >
+                  </div>
+
+                  <button
+                    class="mcard__btn"
+                    type="button"
+                    data-open
+                    data-i18n="buttons.quickView"
+                  >
+                    Quick view
+                  </button>
+                </article>
+
+                <article
+                  class="mcard"
+                  data-type="macaron"
+                  data-i18n-name="items.cocoa.title"
+                  data-i18n-desc="items.cocoa.desc"
+                  data-name="Dark Cocoa Kiss"
+                  data-mood="cocoa"
+                  data-coffee="espresso"
+                  data-sweet="5"
+                  data-allergens="almonds,eggs,dairy"
+                >
+                  <div class="mcard__top">
+                    <span class="mchipTag" data-i18n="tags.signature"
+                      >Signature</span
+                    >
+                    <span class="mmeter" aria-label="Sweetness 5/5">
+                      <i class="dot on"></i><i class="dot on"></i
+                      ><i class="dot on"></i><i class="dot on"></i
+                      ><i class="dot on"></i>
+                    </span>
+                  </div>
+
+                  <h3 class="mcard__h" data-i18n="items.cocoa.title">
+                    Dark Cocoa Kiss
+                  </h3>
+                  <p class="mcard__p" data-i18n="items.cocoa.desc">
+                    Deep chocolate ganache with soft finish — made for slow
+                    sips.
+                  </p>
+
+                  <div class="mprice" aria-label="Prices">
+                    <div class="mprice__row">
+                      <span class="mprice__k" data-i18n="price.one">1 pc</span
+                      ><span class="mprice__v">10 zł</span>
+                    </div>
+                    <div class="mprice__row">
+                      <span class="mprice__k" data-i18n="price.box6"
+                        >Box of 6</span
+                      ><span class="mprice__v">52 zł</span>
+                    </div>
+                    <div class="mprice__row">
+                      <span class="mprice__k" data-i18n="price.box12"
+                        >Box of 12</span
+                      ><span class="mprice__v">98 zł</span>
+                    </div>
+                  </div>
+
+                  <div class="mcard__pair">
+                    <span data-i18n="pair.bestWith">Best with:</span>
+                    <span data-i18n="items.cocoa.pair">espresso / mocha</span>
+                  </div>
+
+                  <div class="mcard__meta">
+                    <span class="mbubble">
+                      <span data-i18n="meta.mood">Mood:</span>
+                      <span data-i18n="moods.cocoa">cocoa</span>
+                    </span>
+                    <span class="mbubble" data-i18n="items.cocoa.notes"
+                      >Notes: chocolate, dense</span
+                    >
+                  </div>
+
+                  <button
+                    class="mcard__btn"
+                    type="button"
+                    data-open
+                    data-i18n="buttons.quickView"
+                  >
+                    Quick view
+                  </button>
+                </article>
+
+                <article
+                  class="mcard"
+                  data-type="macaron"
+                  data-i18n-name="items.vanilla.title"
+                  data-i18n-desc="items.vanilla.desc"
+                  data-name="Vanilla Bloom"
+                  data-mood="floral"
+                  data-coffee="latte"
+                  data-sweet="4"
+                  data-allergens="almonds,eggs,dairy"
+                >
+                  <div class="mcard__top">
+                    <span
+                      class="mchipTag mchipTag--light"
+                      data-i18n="tags.light"
+                      >Light</span
+                    >
+                    <span class="mmeter" aria-label="Sweetness 4/5">
+                      <i class="dot on"></i><i class="dot on"></i
+                      ><i class="dot on"></i><i class="dot on"></i
+                      ><i class="dot"></i>
+                    </span>
+                  </div>
+
+                  <h3 class="mcard__h" data-i18n="items.vanilla.title">
+                    Vanilla Bloom
+                  </h3>
+                  <p class="mcard__p" data-i18n="items.vanilla.desc">
+                    Classic vanilla done right — airy, creamy, clean and
+                    elegant.
+                  </p>
+
+                  <div class="mprice" aria-label="Prices">
+                    <div class="mprice__row">
+                      <span class="mprice__k" data-i18n="price.one">1 pc</span
+                      ><span class="mprice__v">9 zł</span>
+                    </div>
+                    <div class="mprice__row">
+                      <span class="mprice__k" data-i18n="price.box6"
+                        >Box of 6</span
+                      ><span class="mprice__v">49 zł</span>
+                    </div>
+                    <div class="mprice__row">
+                      <span class="mprice__k" data-i18n="price.box12"
+                        >Box of 12</span
+                      ><span class="mprice__v">92 zł</span>
+                    </div>
+                  </div>
+
+                  <div class="mcard__pair">
+                    <span data-i18n="pair.bestWith">Best with:</span>
+                    <span data-i18n="items.vanilla.pair">cortado / latte</span>
+                  </div>
+
+                  <div class="mcard__meta">
+                    <span class="mbubble">
+                      <span data-i18n="meta.mood">Mood:</span>
+                      <span data-i18n="moods.floral">floral</span>
+                    </span>
+                    <span class="mbubble" data-i18n="items.vanilla.notes"
+                      >Notes: vanilla, airy</span
+                    >
+                  </div>
+
+                  <button
+                    class="mcard__btn"
+                    type="button"
+                    data-open
+                    data-i18n="buttons.quickView"
+                  >
+                    Quick view
+                  </button>
+                </article>
+
+                <article
+                  class="mcard mcard--coffee"
+                  data-type="coffee"
+                  data-i18n-name="coffee.espresso.title"
+                  data-i18n-desc="coffee.espresso.desc"
+                  data-name="Espresso"
+                  data-mood="cocoa"
+                  data-coffee="espresso"
+                  data-sweet="1"
+                  data-allergens=""
+                >
+                  <div class="mcard__top">
+                    <span class="mchipTag" data-i18n="tags.coffee">Coffee</span>
+                    <span class="mmeter" aria-label="Intensity 5/5">
+                      <i class="dot on"></i><i class="dot on"></i
+                      ><i class="dot on"></i><i class="dot on"></i
+                      ><i class="dot on"></i>
+                    </span>
+                  </div>
+
+                  <h3 class="mcard__h" data-i18n="coffee.espresso.title">
+                    Espresso
+                  </h3>
+                  <p class="mcard__p" data-i18n="coffee.espresso.desc">
+                    Dense & aromatic. Best with cocoa macarons and dark
+                    fillings.
+                  </p>
+
+                  <div class="mprice" aria-label="Coffee prices">
+                    <div class="mprice__row">
+                      <span class="mprice__k" data-i18n="price.single"
+                        >Single</span
+                      ><span class="mprice__v">10 zł</span>
+                    </div>
+                    <div class="mprice__row">
+                      <span class="mprice__k" data-i18n="price.double"
+                        >Double</span
+                      ><span class="mprice__v">12 zł</span>
+                    </div>
+                  </div>
+
+                  <div class="mcard__pair">
+                    <span data-i18n="pair.pairsWith">Pairs with:</span>
+                    <span data-i18n="coffee.espresso.pair"
+                      >Dark Cocoa Kiss, salted caramel styles</span
+                    >
+                  </div>
+
+                  <div class="mcard__meta">
+                    <span class="mbubble" data-i18n="coffee.espresso.notes"
+                      >Notes: roast, cocoa</span
+                    >
+                    <span class="mbubble" data-i18n="coffee.espresso.style"
+                      >Style: short</span
+                    >
+                  </div>
+
+                  <button
+                    class="mcard__btn"
+                    type="button"
+                    data-open
+                    data-i18n="buttons.quickView"
+                  >
+                    Quick view
+                  </button>
+                </article>
+
+                <article
+                  class="mcard mcard--coffee"
+                  data-type="coffee"
+                  data-i18n-name="coffee.filter.title"
+                  data-i18n-desc="coffee.filter.desc"
+                  data-name="Filter"
+                  data-mood="fruity"
+                  data-coffee="filter"
+                  data-sweet="1"
+                  data-allergens=""
+                >
+                  <div class="mcard__top">
+                    <span class="mchipTag" data-i18n="tags.coffee">Coffee</span>
+                    <span class="mmeter" aria-label="Clarity 4/5">
+                      <i class="dot on"></i><i class="dot on"></i
+                      ><i class="dot on"></i><i class="dot on"></i
+                      ><i class="dot"></i>
+                    </span>
+                  </div>
+
+                  <h3 class="mcard__h" data-i18n="coffee.filter.title">
+                    Filter coffee
+                  </h3>
+                  <p class="mcard__p" data-i18n="coffee.filter.desc">
+                    Clean & fruity. Makes berry macarons feel brighter and less
+                    sweet.
+                  </p>
+
+                  <div class="mprice" aria-label="Coffee prices">
+                    <div class="mprice__row">
+                      <span class="mprice__k" data-i18n="price.small"
+                        >Small</span
+                      ><span class="mprice__v">12 zł</span>
+                    </div>
+                    <div class="mprice__row">
+                      <span class="mprice__k" data-i18n="price.large"
+                        >Large</span
+                      ><span class="mprice__v">15 zł</span>
+                    </div>
+                  </div>
+
+                  <div class="mcard__pair">
+                    <span data-i18n="pair.pairsWith">Pairs with:</span>
+                    <span data-i18n="coffee.filter.pair"
+                      >Raspberry Cloud, citrus notes</span
+                    >
+                  </div>
+
+                  <div class="mcard__meta">
+                    <span class="mbubble" data-i18n="coffee.filter.notes"
+                      >Notes: berries, clean</span
+                    >
+                    <span class="mbubble" data-i18n="coffee.filter.style"
+                      >Style: smooth</span
+                    >
+                  </div>
+
+                  <button
+                    class="mcard__btn"
+                    type="button"
+                    data-open
+                    data-i18n="buttons.quickView"
+                  >
+                    Quick view
+                  </button>
+                </article>
+
+                <div class="mempty" id="emptyState" hidden>
+                  <div class="mempty__icon" aria-hidden="true">🍬</div>
+                  <h3 class="h3" data-i18n="empty.title">No matches</h3>
+                  <p class="p" data-i18n="empty.text">
+                    Try clearing filters or searching a different keyword.
+                  </p>
+                  <button
+                    class="btn btn--secondary btn--sm"
+                    type="button"
+                    id="emptyReset"
+                    data-i18n="mlist.reset"
+                  >
+                    Reset
+                  </button>
+                </div>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <section class="section" id="preorder" aria-label="Preorder">
+          <div class="container">
+            <div class="mpre">
+              <div class="mpre__left">
+                <h2 class="h2" data-i18n="preorder.title">Preorder & pickup</h2>
+                <p class="lead" data-i18n="preorder.lead">
+                  Need a box for today? Or planning a birthday set? Write us
+                  your preferred pickup time and flavor mood.
+                </p>
+
+                <div class="mpre__steps">
+                  <div class="mstep">
+                    <div class="mstep__n">1</div>
+                    <div class="mstep__t">
+                      <b data-i18n="preorder.steps.s1b">Pick a format</b><br />
+                      <span data-i18n="preorder.steps.s1t"
+                        >6 / 12 / celebration set</span
+                      >
+                    </div>
+                  </div>
+                  <div class="mstep">
+                    <div class="mstep__n">2</div>
+                    <div class="mstep__t">
+                      <b data-i18n="preorder.steps.s2b">Tell us the mood</b
+                      ><br />
+                      <span data-i18n="preorder.steps.s2t"
+                        >fruity, cocoa, floral, nutty</span
+                      >
+                    </div>
+                  </div>
+                  <div class="mstep">
+                    <div class="mstep__n">3</div>
+                    <div class="mstep__t">
+                      <b data-i18n="preorder.steps.s3b">We confirm</b><br />
+                      <span data-i18n="preorder.steps.s3t"
+                        >exact selection + pickup time</span
+                      >
+                    </div>
+                  </div>
+                </div>
+
+                <div class="mpre__cta">
+                  <a
+                    class="btn btn--primary"
+                    href="mailto:info@macaroonflavorskrakow.com?subject=Preorder%20Macaroon%20Flavors"
+                    data-i18n="preorder.ctaEmail"
+                  >
+                    Email preorder
+                  </a>
+                  <a
+                    class="btn btn--secondary"
+                    href="contact.html"
+                    data-i18n="preorder.ctaContact"
+                    >Contact page</a
+                  >
+                </div>
+              </div>
+
+              <div class="mpre__right" aria-label="Gift set preview">
+                <figure class="mset">
+                  <img src="images/g4.webp" alt="" loading="lazy" />
+                  <figcaption class="mset__cap" data-i18n="preorder.giftCap">
+                    Gift-ready boxes with ribbon & note
+                  </figcaption>
+                </figure>
+
+                <div class="mnote">
+                  <strong data-i18n="preorder.tipStrong">Storage tip:</strong>
+                  <span data-i18n="preorder.tipText"
+                    >keep chilled, rest 10 minutes at room temp — texture
+                    becomes perfect.</span
+                  >
+                </div>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <div class="mmodal" id="menuModal" aria-hidden="true">
+          <div class="mmodal__overlay" data-mclose="1"></div>
+
+          <div
+            class="mmodal__panel"
+            role="dialog"
+            aria-modal="true"
+            aria-label="Menu item details"
+          >
+            <button
+              class="mmodal__close"
+              type="button"
+              data-mclose="1"
+              aria-label="Close"
+            >
+              ✕
+            </button>
+
+            <div class="mmodal__head">
+              <div class="mmodal__pill" id="modalType">Macaron</div>
+              <h3 class="mmodal__title" id="modalTitle">Item</h3>
+              <p class="mmodal__desc" id="modalDesc">Description</p>
+            </div>
+
+            <div class="mmodal__grid">
+              <div class="mmodal__box">
+                <div class="mmodal__k" id="modalKMood">Mood</div>
+                <div class="mmodal__v" id="modalMood">—</div>
+              </div>
+              <div class="mmodal__box">
+                <div class="mmodal__k" id="modalKCoffee">Best coffee</div>
+                <div class="mmodal__v" id="modalCoffee">—</div>
+              </div>
+              <div class="mmodal__box">
+                <div class="mmodal__k" id="modalKSweet">Sweetness</div>
+                <div class="mmodal__v" id="modalSweet">—</div>
+              </div>
+              <div class="mmodal__box">
+                <div class="mmodal__k" id="modalKAllergens">Allergens</div>
+                <div class="mmodal__v" id="modalAllergens">—</div>
+              </div>
+            </div>
+
+            <div class="mmodal__cta">
+              <a
+                class="btn btn--primary btn--sm"
+                href="#preorder"
+                data-i18n="promo.cta"
+                >Preorder</a
+              >
+              <a
+                class="btn btn--secondary btn--sm"
+                href="contact.html"
+                data-i18n="buttons.askBarista"
+                >Ask barista</a
+              >
+            </div>
+          </div>
+        </div>
+      </main>
+
+      <footer class="footer">
+        <div class="footer__inner container">
+          <div class="footer__col footer__brand">
+            <div class="footer__logo">
+              <img src="images/logo.webp" alt="Macaroon Flavors Kraków" />
+            </div>
+            <p class="footer__tagline" data-i18n="footer.tagline">
+              Handcrafted macarons & specialty coffee.<br />
+              Sweet moments in the heart of Kraków.
+            </p>
+          </div>
+
+          <div class="footer__col">
+            <h4 class="footer__title" data-i18n="footer.nav.title">
+              Navigation
+            </h4>
+            <ul class="footer__list">
+              <li><a href="menu.html" data-i18n="nav.menu">Menu</a></li>
+              <li><a href="about.html" data-i18n="nav.about">About</a></li>
+              <li>
+                <a href="gallery.html" data-i18n="nav.gallery">Gallery</a>
+              </li>
+              <li>
+                <a href="contact.html" data-i18n="nav.contact">Contact</a>
+              </li>
+            </ul>
+          </div>
+
+          <div class="footer__col">
+            <h4 class="footer__title" data-i18n="footer.contact.title">
+              Contact
+            </h4>
+            <ul class="footer__list">
+              <li>ul. Świętego Tomasza 20</li>
+              <li>31-020 Kraków, Poland</li>
+              <li>
+                <a href="tel:+48661296261">+48 661-296-261</a>
+              </li>
+              <li>
+                <a href="mailto:info@macaroonflavorskrakow.com">
+                  info@macaroonflavorskrakow.com
+                </a>
+              </li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="footer__bottom">
+          <p>© <span id="year"></span> Macaroon Flavors Kraków</p>
+
+          <ul class="footer__legal">
+            <li>
+              <a href="privacy.html" data-i18n="footer.privacy"
+                >Privacy policy</a
+              >
+            </li>
+            <li><a href="terms.html" data-i18n="footer.terms">Terms</a></li>
+            <li>
+              <a href="cookies.html" data-i18n="footer.cookies">Cookies</a>
+            </li>
+          </ul>
+        </div>
+      </footer>
+
+      <section class="cookies" id="cookiesPopup" hidden>
+        <div class="cookies__inner container">
+          <p class="cookies__text" data-i18n="cookies.text">
+            We use cookies to improve your experience. By accepting, you agree
+            to our use of cookies as described in the Privacy Policy.
+          </p>
+
+          <div class="cookies__actions">
+            <button
+              class="btn btn--secondary btn--sm"
+              type="button"
+              data-cookies="reject"
+              data-i18n="cookies.reject"
+            >
+              Reject
+            </button>
+            <button
+              class="btn btn--primary btn--sm"
+              type="button"
+              data-cookies="accept"
+              data-i18n="cookies.accept"
+            >
+              Accept cookies
+            </button>
+          </div>
+        </div>
+      </section>
+    </div>
+
+    <script>
+      ;(() => {
+        const STORAGE_KEY = 'mf_lang'
+        const SUPPORTED = ['en', 'pl']
+
+        const burger = document.querySelector('.burger')
+        const mnav = document.querySelector('.mnav')
+        const closeTargets = () =>
+          mnav?.querySelectorAll("[data-close='true']") || []
+        const mobileLinks = () => mnav?.querySelectorAll('.mnav__link') || []
+
+        const langBtns = document.querySelectorAll('[data-lang]')
+        const desktopLangBtns = document.querySelectorAll('.lang__btn')
+
+        function setBurgerExpanded(expanded) {
+          burger?.setAttribute('aria-expanded', String(expanded))
+          burger?.setAttribute(
+            'aria-label',
+            expanded ? 'Close menu' : 'Open menu',
+          )
+        }
+
+        function openMenu() {
+          if (!mnav) return
+          mnav.hidden = false
+          document.body.style.overflow = 'hidden'
+          setBurgerExpanded(true)
+        }
+
+        function closeMenu() {
+          if (!mnav) return
+          mnav.hidden = true
+          document.body.style.overflow = ''
+          setBurgerExpanded(false)
+        }
+
+        function smoothScrollTo(hash) {
+          const id = hash?.replace('#', '')
+          const el = id ? document.getElementById(id) : null
+          if (!el) return
+
+          const header = document.querySelector('.header')
+          const offset = header ? header.offsetHeight + 8 : 80
+          const top =
+            el.getBoundingClientRect().top + window.pageYOffset - offset
+
+          window.scrollTo({ top, behavior: 'smooth' })
+        }
+
+        async function loadTranslations(lang) {
+          const safeLang = SUPPORTED.includes(lang) ? lang : 'pl'
+          const res = await fetch(`i18n/${safeLang}.json`, {
+            cache: 'no-store',
+          })
+          if (!res.ok) throw new Error('Translation file not found')
+          return res.json()
+        }
+
+        function applyTranslations(dict) {
+          document.documentElement.setAttribute('lang', dict.__lang || 'pl')
+
+          document.querySelectorAll('[data-i18n]').forEach((node) => {
+            const key = node.getAttribute('data-i18n')
+            const value = key
+              .split('.')
+              .reduce((acc, part) => acc?.[part], dict)
+            if (typeof value === 'string') node.textContent = value
+          })
+        }
+
+        function updateLangUI(lang) {
+          desktopLangBtns.forEach((btn) => {
+            btn.setAttribute('aria-pressed', String(btn.dataset.lang === lang))
+          })
+        }
+
+        async function setLanguage(lang) {
+          const safeLang = SUPPORTED.includes(lang) ? lang : 'pl'
+          localStorage.setItem(STORAGE_KEY, safeLang)
+
+          try {
+            const dict = await loadTranslations(safeLang)
+            dict.__lang = safeLang
+            applyTranslations(dict)
+            updateLangUI(safeLang)
+          } catch (e) {
+            console.warn('i18n error:', e)
+          }
+        }
+
+        const saved = localStorage.getItem(STORAGE_KEY)
+        const initialLang = SUPPORTED.includes(saved) ? saved : 'pl'
+        setLanguage(initialLang)
+
+        burger?.addEventListener('click', () => {
+          if (!mnav) return
+          mnav.hidden ? openMenu() : closeMenu()
+        })
+
+        closeTargets().forEach((el) => el.addEventListener('click', closeMenu))
+
+        document.addEventListener('keydown', (e) => {
+          if (e.key === 'Escape' && mnav && !mnav.hidden) closeMenu()
+        })
+
+        ;[...document.querySelectorAll('a[href^="#"]')].forEach((a) => {
+          a.addEventListener('click', (e) => {
+            const href = a.getAttribute('href')
+            if (!href || href === '#') return
+
+            e.preventDefault()
+            closeMenu()
+            smoothScrollTo(href)
+            history.pushState(null, '', href)
+          })
+        })
+
+        langBtns.forEach((btn) => {
+          btn.addEventListener('click', async () => {
+            const lang = btn.dataset.lang
+            await setLanguage(lang)
+          })
+        })
+      })()
+    </script>
+
+    <script>
+      ;(() => {
+        const root = document.getElementById('menuCards')
+        if (!root) return
+
+        const hasT = typeof window.t === 'function'
+
+        function setI18nText() {
+          if (!hasT) return
+
+          document.querySelectorAll('[data-i18n]').forEach((el) => {
+            const key = el.getAttribute('data-i18n')
+            const val = window.t(key)
+            if (typeof val === 'string' && val.trim() !== '')
+              el.textContent = val
+          })
+
+          document.querySelectorAll('[data-i18n-placeholder]').forEach((el) => {
+            const key = el.getAttribute('data-i18n-placeholder')
+            const val = window.t(key)
+            if (typeof val === 'string' && val.trim() !== '')
+              el.setAttribute('placeholder', val)
+          })
+        }
+
+        const mapValueKey = (type, value) => {
+          if (!value) return ''
+          if (type === 'mood') return 'moods.' + value
+          if (type === 'coffee') return 'coffeematch.' + value
+          return value
+        }
+
+        const state = { mood: 'all', coffee: 'all', sweetMax: 5, q: '' }
+
+        const chipsGroups = document.querySelectorAll('.mchips[data-filter]')
+        const sweetRange = document.getElementById('sweetRange')
+        const sweetLabel = document.getElementById('sweetLabel')
+        const search = document.getElementById('menuSearch')
+        const empty = document.getElementById('emptyState')
+        const reset = document.getElementById('resetFilters')
+        const emptyReset = document.getElementById('emptyReset')
+
+        const cards = Array.from(root.querySelectorAll('.mcard[data-name]'))
+        const norm = (s) => (s || '').toLowerCase().trim()
+
+        function setActiveChip(groupEl, value) {
+          groupEl
+            .querySelectorAll('.mchip')
+            .forEach((b) =>
+              b.classList.toggle('is-active', b.dataset.value === value),
+            )
+        }
+
+        function setSweetLabel() {
+          if (!sweetLabel) return
+          if (hasT) {
+            sweetLabel.textContent = window.t('filters.anyUpTo', {
+              n: state.sweetMax,
+            })
+          } else {
+            sweetLabel.textContent = `Any (≤ ${state.sweetMax})`
+          }
+        }
+
+        function apply() {
+          const q = norm(state.q)
+          let visible = 0
+
+          cards.forEach((card) => {
+            const mood = card.dataset.mood || ''
+            const coffee = card.dataset.coffee || ''
+            const sweet = Number(card.dataset.sweet || 5)
+            const name = norm(card.dataset.name)
+            const text = norm(card.textContent)
+
+            const okMood = state.mood === 'all' || mood === state.mood
+            const okCoffee = state.coffee === 'all' || coffee === state.coffee
+            const okSweet = sweet <= state.sweetMax
+            const okSearch = !q || name.includes(q) || text.includes(q)
+
+            const ok = okMood && okCoffee && okSweet && okSearch
+            card.style.display = ok ? '' : 'none'
+            if (ok) visible++
+          })
+
+          if (empty) empty.hidden = visible !== 0
+        }
+
+        chipsGroups.forEach((group) => {
+          group.addEventListener('click', (e) => {
+            const btn = e.target.closest('.mchip')
+            if (!btn) return
+
+            const filter = group.dataset.filter
+            const val = btn.dataset.value
+
+            state[filter] = val
+            setActiveChip(group, val)
+            apply()
+          })
+        })
+
+        if (sweetRange) {
+          sweetRange.addEventListener('input', () => {
+            state.sweetMax = Number(sweetRange.value)
+            setSweetLabel()
+            apply()
+          })
+        }
+
+        if (search) {
+          search.addEventListener('input', () => {
+            state.q = search.value
+            apply()
+          })
+        }
+
+        function doReset() {
+          state.mood = 'all'
+          state.coffee = 'all'
+          state.sweetMax = 5
+          state.q = ''
+
+          chipsGroups.forEach((g) => setActiveChip(g, 'all'))
+          if (sweetRange) sweetRange.value = '5'
+          if (search) search.value = ''
+
+          setSweetLabel()
+          apply()
+        }
+
+        reset?.addEventListener('click', doReset)
+        emptyReset?.addEventListener('click', doReset)
+
+        const modal = document.getElementById('menuModal')
+        const modalType = document.getElementById('modalType')
+        const modalTitle = document.getElementById('modalTitle')
+        const modalDesc = document.getElementById('modalDesc')
+        const modalMood = document.getElementById('modalMood')
+        const modalCoffee = document.getElementById('modalCoffee')
+        const modalSweet = document.getElementById('modalSweet')
+        const modalAllergens = document.getElementById('modalAllergens')
+
+        const modalKMood = document.getElementById('modalKMood')
+        const modalKCoffee = document.getElementById('modalKCoffee')
+        const modalKSweet = document.getElementById('modalKSweet')
+        const modalKAllergens = document.getElementById('modalKAllergens')
+
+        function localizeModalLabels() {
+          if (!hasT) return
+          if (modalKMood) modalKMood.textContent = window.t('modal.k.mood')
+          if (modalKCoffee)
+            modalKCoffee.textContent = window.t('modal.k.coffee')
+          if (modalKSweet) modalKSweet.textContent = window.t('modal.k.sweet')
+          if (modalKAllergens)
+            modalKAllergens.textContent = window.t('modal.k.allergens')
+        }
+
+        const openModal = (card) => {
+          if (!modal) return
+
+          const type = card.dataset.type || 'item'
+
+          const titleKey = card.dataset.i18nName
+          const descKey = card.dataset.i18nDesc
+
+          const title =
+            hasT && titleKey ? window.t(titleKey) : card.dataset.name || 'Item'
+          const desc =
+            hasT && descKey
+              ? window.t(descKey)
+              : card.querySelector('.mcard__p')?.textContent?.trim() || ''
+
+          const moodRaw = card.dataset.mood || '—'
+          const coffeeRaw = card.dataset.coffee || '—'
+          const sweet = card.dataset.sweet ? `${card.dataset.sweet}/5` : '—'
+          const allergens = (card.dataset.allergens || '').replaceAll(',', ', ')
+
+          if (modalType) {
+            if (hasT) {
+              modalType.textContent =
+                type === 'coffee'
+                  ? window.t('modal.type.coffee')
+                  : window.t('modal.type.macaron')
+            } else {
+              modalType.textContent = type === 'coffee' ? 'Coffee' : 'Macaron'
+            }
+          }
+
+          if (modalTitle) modalTitle.textContent = title
+          if (modalDesc) modalDesc.textContent = desc
+
+          if (modalMood) {
+            if (hasT && moodRaw !== '—')
+              modalMood.textContent = window.t(mapValueKey('mood', moodRaw))
+            else modalMood.textContent = moodRaw
+          }
+
+          if (modalCoffee) {
+            if (hasT && coffeeRaw !== '—')
+              modalCoffee.textContent = window.t(
+                mapValueKey('coffee', coffeeRaw),
+              )
+            else modalCoffee.textContent = coffeeRaw
+          }
+
+          if (modalSweet) modalSweet.textContent = sweet
+
+          if (modalAllergens) {
+            if (!allergens) {
+              modalAllergens.textContent = hasT
+                ? window.t('modal.none')
+                : 'none listed'
+            } else {
+              modalAllergens.textContent = allergens
+            }
+          }
+
+          modal.classList.add('is-open')
+          modal.setAttribute('aria-hidden', 'false')
+          document.documentElement.style.overflow = 'hidden'
+        }
+
+        const closeModal = () => {
+          if (!modal) return
+          modal.classList.remove('is-open')
+          modal.setAttribute('aria-hidden', 'true')
+          document.documentElement.style.overflow = ''
+        }
+
+        root.addEventListener('click', (e) => {
+          const btn = e.target.closest('[data-open]')
+          if (!btn) return
+          const card = btn.closest('.mcard')
+          if (card) openModal(card)
+        })
+
+        modal?.addEventListener('click', (e) => {
+          if (
+            e.target.closest('[data-mclose]') ||
+            e.target.classList.contains('mmodal__overlay')
+          )
+            closeModal()
+        })
+
+        document.addEventListener('keydown', (e) => {
+          if (e.key === 'Escape' && modal?.classList.contains('is-open'))
+            closeModal()
+        })
+
+        setI18nText()
+        localizeModalLabels()
+        setSweetLabel()
+        apply()
+      })()
+    </script>
+
+    <script src="js/index.js"></script>
+  </body>
+</html>

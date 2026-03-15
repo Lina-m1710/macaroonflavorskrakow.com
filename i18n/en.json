@@ -1,0 +1,877 @@
+{
+  "nav": {
+    "title": "Navigation",
+    "menu": "Menu",
+    "about": "About us",
+    "gallery": "Gallery",
+    "contact": "Contact"
+  },
+  "hero": {
+    "kicker": "Macarons + Coffee Pairing Bar",
+    "title": "Macaroon Flavors Kraków — sweet moments, perfectly paired",
+    "subtitle": "Handcrafted macarons in small batches and specialty coffee. Tell us your mood — we’ll match the flavor.",
+    "cta1": "Explore menu",
+    "cta2": "Visit & preorder",
+    "mini1": "signature flavor moods",
+    "mini2": "rotating seasonal drops",
+    "mini3": "gift boxes ready",
+    "card": {
+      "badge": "Today’s pairing",
+      "tag": "Seasonal",
+      "title": "Raspberry Cloud",
+      "desc": "Bright berry center + silky cream. Pair with filter coffee for a clean, fruity finish.",
+      "k1": "Best with",
+      "v1": "Filter / Iced Americano",
+      "link": "See all pairings"
+    }
+  },
+  "strip": {
+    "item1": "Specialty coffee • freshly ground",
+    "item2": "Handcrafted macarons • small batches",
+    "item3": "Seasonal flavors • limited drops",
+    "item4": "Gift boxes • ready-to-go",
+    "item5": "Kraków • cozy downtown vibe"
+  },
+  "menu": {
+    "title": "Menu that feels like a tasting journey",
+    "subtitle": "Choose a macaron, then pair it with a coffee profile — we’ll help you match sweetness, acidity and texture.",
+    "pill": "Ask for today’s specials",
+    "tabs": {
+      "macarons": "Macarons",
+      "coffee": "Coffee",
+      "boxes": "Gift Boxes"
+    },
+    "chips": {
+      "bestseller": "Bestseller",
+      "seasonal": "Seasonal",
+      "signature": "Signature",
+      "light": "Light"
+    },
+    "meter": {
+      "sweet": "Sweet",
+      "fruity": "Fruity",
+      "cocoa": "Cocoa",
+      "floral": "Floral"
+    },
+    "pair": "Best with:",
+    "items": {
+      "pistachio": {
+        "title": "Pistachio Velvet",
+        "desc": "Creamy pistachio ganache, light crunch, a finish that stays warm and nutty.",
+        "pair": "flat white / oat cappuccino"
+      },
+      "raspberry": {
+        "title": "Raspberry Cloud",
+        "desc": "Bright berry center with silky cream — light, fresh, and slightly tart.",
+        "pair": "filter coffee / iced americano"
+      },
+      "choco": {
+        "title": "Dark Cocoa Kiss",
+        "desc": "Deep chocolate ganache with a soft finish — made for slow sips and cozy evenings.",
+        "pair": "espresso / mocha"
+      },
+      "vanilla": {
+        "title": "Vanilla Bloom",
+        "desc": "Classic vanilla done right — airy, creamy, clean and elegant.",
+        "pair": "cortado / latte"
+      }
+    },
+    "note": {
+      "title": "Tip:",
+      "text": "Ask our barista for a “pairing suggestion” — we match macaron sweetness with coffee acidity for balance."
+    }
+  },
+  "coffee": {
+    "title": "Coffee profiles",
+    "desc": "We rotate beans and offer a clear choice: comfort, bright, or chocolatey.",
+    "items": {
+      "espresso": { "k": "Espresso", "v": "dense & aromatic" },
+      "filter": { "k": "Filter", "v": "clean & fruity" },
+      "milk": { "k": "Milk drinks", "v": "soft & dessert-like" },
+      "iced": { "k": "Iced", "v": "refreshing & crisp" }
+    },
+    "caption": "If you love bright berries — choose filter. If you love caramel — choose latte."
+  },
+  "boxes": {
+    "small": {
+      "title": "Box of 6",
+      "desc": "A quick gift, or the perfect “try a few” set."
+    },
+    "medium": {
+      "title": "Box of 12",
+      "desc": "The “bring to friends” classic. Balanced mix of sweet + fruity."
+    },
+    "large": {
+      "title": "Celebration set",
+      "desc": "For birthdays and moments worth remembering. Ask for custom colors."
+    },
+    "tags": {
+      "pickup": "Pickup",
+      "ribbon": "Ribbon",
+      "mix": "Mix flavors",
+      "note": "Gift note",
+      "best": "Best seller",
+      "custom": "Custom",
+      "preorder": "Preorder",
+      "photo": "Photo-friendly"
+    },
+    "callout": {
+      "title": "Need a last-minute gift?",
+      "desc": "Write a short message — we’ll add a card and make it look effortless.",
+      "cta": "Contact"
+    }
+  },
+  "about": {
+    "title": "Not just sweets — a small ritual",
+    "subtitle": "We focus on texture, balance and those tiny details that make people come back.",
+    "story": {
+      "p1": "Our macarons are made in small batches: crisp shell, soft center, and a filling that feels “clean”, not heavy.",
+      "p2": "We’re obsessed with pairing — because the right coffee can make a flavor brighter, softer, or deeper."
+    },
+    "facts": {
+      "f1": "rotating flavors",
+      "f2": "languages (EN/PL)",
+      "f3": "cozy place in Kraków"
+    },
+    "timeline": {
+      "t1": "Choose a mood",
+      "d1": "Sweet comfort, fruity brightness, or cocoa depth.",
+      "t2": "We pair it",
+      "d2": "Coffee acidity + sweetness = balance, not overload.",
+      "t3": "You slow down",
+      "d3": "A small ritual: take a bite, then a sip."
+    },
+    "caption": "Crisp outside, soft inside — that’s the whole point."
+  },
+  "gallery": {
+    "title": "Gallery: colors you can taste",
+    "subtitle": "Macarons are tiny design objects — we keep them simple, photogenic and honest.",
+    "c1": "Pastel classics",
+    "c2": "Coffee + cocoa",
+    "c3": "Seasonal drops",
+    "c4": "Gift-ready boxes",
+    "c5": "Cozy corner",
+    "c6": "Texture close-up",
+    "hint": "Use arrows or swipe"
+  },
+  "reviews": {
+    "title": "What guests notice first",
+    "subtitle": "Short, real, and specific — just how we like it.",
+    "q1": "“The pistachio one tastes like a real ingredient, not perfume.”",
+    "a1": "— guest, Saturday afternoon",
+    "q2": "“I didn’t know coffee can change how sweet a macaron feels.”",
+    "a2": "— traveler from abroad",
+    "q3": "“Perfect gift box — looked premium, no stress.”",
+    "a3": "— local customer"
+  },
+  "faq": {
+    "title": "FAQ",
+    "subtitle": "Everything people usually ask — in one place.",
+    "q1": "Do you have vegan or gluten-free options?",
+    "a1": "Macarons contain almond flour and egg whites. We sometimes offer dairy-free fillings — ask in-store for today’s options.",
+    "q2": "Can I preorder boxes?",
+    "a2": "Yes — for custom colors or big sets, preorder is best. Write us in the Contact section.",
+    "q3": "How do you store macarons?",
+    "a3": "Keep them chilled, let them rest 10 minutes at room temp — texture becomes perfect.",
+    "q4": "Do you recommend pairings?",
+    "a4": "Always. Tell us what you like (sweet, fruity, cocoa) and we’ll match coffee + macaron."
+  },
+  "contact": {
+    "title": "Visit Macaroon Flavors",
+    "subtitle": "Message us for preorders, specials, or pairing questions. We reply as fast as we can.",
+    "cardTitle": "Details",
+    "k": {
+      "address": "Address",
+      "hours": "Hours",
+      "phone": "Phone",
+      "email": "Email"
+    },
+    "v": { "hours": "Mon–Sun: 09:00–19:00" },
+    "ctaEmail": "Email us",
+    "ctaMenu": "Go to menu",
+    "mapText": "Add your Google Maps embed here"
+  },
+  "footer": {
+    "tagline": "Handcrafted macarons & specialty coffee.\nSweet moments in the heart of Kraków.",
+    "nav": {
+      "title": "Navigation"
+    },
+    "contact": {
+      "title": "Contact"
+    },
+    "privacy": "Privacy policy",
+    "terms": "Terms & conditions",
+    "cookies": "Cookies"
+  },
+
+  "contact": {
+    "title": "Visit Macaroon Flavors",
+    "subtitle": "Message us for preorders, specials, or pairing questions. We reply as fast as we can.",
+    "cardTitle": "Details",
+    "k": {
+      "address": "Address",
+      "hours": "Opening hours",
+      "phone": "Phone",
+      "email": "Email"
+    },
+    "v": {
+      "hours": "Mon–Sun: 09:00–19:00"
+    },
+    "ctaEmail": "Email us",
+    "ctaMenu": "Go to menu",
+    "mapText": "Open location in Google Maps"
+  },
+  "cookies": {
+    "text": "We use cookies to improve your experience. By accepting, you agree to our use of cookies as described in the Privacy Policy.",
+    "accept": "Accept cookies",
+    "reject": "Reject"
+  },
+
+  "menuHero": {
+    "kicker": "Menu • Macarons & Specialty Coffee",
+    "title": "Choose a mood — we’ll match the flavor",
+    "lead": "Macarons are tiny, precise desserts. Coffee is a profile. Together they become a pairing. Below you’ll find flavor notes, best coffee matches, and quick filters.",
+    "stats": {
+      "flavors": "rotating flavors",
+      "moods": "pairing moods",
+      "coffee": "specialty coffee"
+    },
+    "cta": {
+      "browse": "Browse menu",
+      "preorder": "Preorder & pickup"
+    },
+    "tip": "Today’s tip: fruity macaron + filter coffee = clean finish.",
+    "badges": {
+      "seasonal": "Seasonal",
+      "small": "Small batches",
+      "gift": "Gift-ready"
+    }
+  },
+
+  "menuGuide": {
+    "title": "How to read our menu",
+    "subtitle": "A small guide so you pick faster — and end up happier.",
+    "cards": {
+      "fruity": {
+        "title": "Fruity",
+        "text": "Bright center, fresh finish. Best with filter or iced americano."
+      },
+      "cocoa": {
+        "title": "Cocoa",
+        "text": "Deep chocolate notes. Perfect with espresso, mocha or flat white."
+      },
+      "floral": {
+        "title": "Floral",
+        "text": "Delicate & elegant. Works with cortado, latte, gentle milk drinks."
+      },
+      "nutty": {
+        "title": "Nutty",
+        "text": "Warm, creamy textures. Try with cappuccino or oat flat white."
+      }
+    }
+  },
+
+  "mlist": {
+    "title": "Menu",
+    "subtitle": "Filter by mood, sweetness, coffee match — then open a card for details.",
+    "search": { "ph": "Search… (e.g. raspberry, cocoa)" },
+    "reset": "Reset"
+  },
+
+  "filters": {
+    "title": "Filters",
+    "all": "All",
+    "mood": "Mood",
+    "coffee": "Coffee match",
+    "sweet": "Sweetness",
+    "less": "Less",
+    "more": "More",
+    "anyUpTo": "Any (≤ {{n}})",
+    "noteStrong": "Allergens:",
+    "noteText": "macarons contain almonds and egg whites. Some flavors contain dairy/chocolate. Ask us for today’s dairy-free options.",
+    "mood": {
+      "fruity": "Fruity",
+      "cocoa": "Cocoa",
+      "floral": "Floral",
+      "nutty": "Nutty"
+    },
+    "coffee": {
+      "filter": "Filter",
+      "espresso": "Espresso",
+      "latte": "Latte",
+      "iced": "Iced"
+    }
+  },
+
+  "promo": {
+    "title": "Gift boxes",
+    "subtitle": "Pick 6 / 12 / celebration set",
+    "cta": "Preorder"
+  },
+
+  "tags": {
+    "bestseller": "Bestseller",
+    "seasonal": "Seasonal",
+    "signature": "Signature",
+    "light": "Light",
+    "coffee": "Coffee"
+  },
+
+  "price": {
+    "one": "1 pc",
+    "box6": "Box of 6",
+    "box12": "Box of 12",
+    "single": "Single",
+    "double": "Double",
+    "small": "Small",
+    "large": "Large"
+  },
+
+  "pair": {
+    "bestWith": "Best with:",
+    "pairsWith": "Pairs with:"
+  },
+
+  "meta": { "mood": "Mood:" },
+
+  "moods": {
+    "fruity": "Fruity",
+    "cocoa": "Cocoa",
+    "floral": "Floral",
+    "nutty": "Nutty"
+  },
+
+  "coffeematch": {
+    "filter": "Filter",
+    "espresso": "Espresso",
+    "latte": "Latte",
+    "iced": "Iced"
+  },
+
+  "buttons": {
+    "quickView": "Quick view",
+    "askBarista": "Ask barista"
+  },
+
+  "empty": {
+    "title": "No matches",
+    "text": "Try clearing filters or searching a different keyword."
+  },
+
+  "modal": {
+    "type": { "macaron": "Macaron", "coffee": "Coffee" },
+    "k": {
+      "mood": "Mood",
+      "coffee": "Best coffee",
+      "sweet": "Sweetness",
+      "allergens": "Allergens"
+    },
+    "none": "none listed"
+  },
+
+  "preorder": {
+    "title": "Preorder & pickup",
+    "lead": "Need a box for today? Or planning a birthday set? Write us your preferred pickup time and flavor mood.",
+    "steps": {
+      "s1b": "Pick a format",
+      "s1t": "6 / 12 / celebration set",
+      "s2b": "Tell us the mood",
+      "s2t": "fruity, cocoa, floral, nutty",
+      "s3b": "We confirm",
+      "s3t": "exact selection + pickup time"
+    },
+    "ctaEmail": "Email preorder",
+    "ctaContact": "Contact page",
+    "giftCap": "Gift-ready boxes with ribbon & note",
+    "tipStrong": "Storage tip:",
+    "tipText": "keep chilled, rest 10 minutes at room temp — texture becomes perfect."
+  },
+
+  "aboutPage": {
+    "hero": {
+      "kicker": "About • Macarons & Specialty Coffee",
+      "title": "Macaroon Flavors Kraków — a small café with big attention to detail",
+      "lead": "We make macarons in small batches, brew specialty coffee, and treat the whole thing like a tiny ritual: one bite, one sip, one smile. Everything here has a reason — texture, sweetness balance, and what to pair it with.",
+      "cta1": "Read our story",
+      "cta2": "See how we work",
+      "tip": "Tip: fruity macarons + filter coffee = a light, clean finish.",
+      "stats": {
+        "s1": "rotating flavors",
+        "s2": "pairing moods",
+        "s3": "one address in the heart of Kraków"
+      },
+      "badges": {
+        "b1": "Handcrafted",
+        "b2": "Small batches",
+        "b3": "Specialty coffee"
+      }
+    },
+
+    "story": {
+      "title": "Where it started",
+      "subtitle": "With love for detail — and one simple question: “what will this taste best with?”",
+      "card1": {
+        "title": "A macaron is a design project",
+        "text": "The shell should be delicately crisp, the center soft, and the filling clean — never heavy. We test every flavor with coffee on purpose: espresso behaves differently than filter, and that changes the whole finish.",
+        "k1": "Texture",
+        "v1": "crisp bite + soft center",
+        "k2": "Balance",
+        "v2": "sweetness vs. coffee acidity",
+        "k3": "Season",
+        "v3": "rotations and limited drops"
+      },
+      "card2": {
+        "title": "Coffee that actually changes the taste",
+        "text": "Specialty coffee has a profile, not just “strength”. That’s why pairing is easy: if you like fruit — go filter; if you love cocoa and caramel — choose espresso or milk drinks.",
+        "p1": "Filter: clean, fruity",
+        "p2": "Espresso: dense, aromatic",
+        "p3": "Milk: soft, dessert-like",
+        "p4": "Iced: crisp, refreshing"
+      },
+      "img1": "Small batches = freshness and more seasonal drops.",
+      "img2": "The beans rotate, but the pairing rule stays the same."
+    },
+
+    "wheel": {
+      "title": "Pairing wheel: choose your mood",
+      "subtitle": "Tap a mood — we’ll suggest flavors, coffee, and the quick logic behind the match.",
+      "moods": {
+        "fruity": "Fruity",
+        "fruity2": "light • fresh",
+        "cocoa": "Cocoa",
+        "cocoa2": "deep • dessert-like",
+        "floral": "Floral",
+        "floral2": "subtle • elegant",
+        "nutty": "Nutty",
+        "nutty2": "creamy • warm"
+      },
+      "panel": {
+        "title": "Fruity mood",
+        "desc": "Fruit loves clarity — filter coffee and iced americano bring out freshness and make sweetness feel lighter.",
+        "k1": "Example flavors",
+        "k2": "Best coffee",
+        "k3": "Why it works",
+        "cta1": "Go to the menu",
+        "cta2": "Ask the barista"
+      },
+      "img": "We test flavor–coffee pairs like a recipe: it has to be reliably good."
+    },
+
+    "process": {
+      "title": "How a macaron comes to life",
+      "subtitle": "Short and practical — step by step, what we do and why it matters.",
+      "s1": {
+        "t": "Batter & texture",
+        "d": "We aim for a thin shell and a soft center. Too dry? You lose the bite. Too soft? It won’t travel well in a box.",
+        "h": "Tip: the best macaron tastes clean — not sugary."
+      },
+      "s2": {
+        "t": "Filling = personality",
+        "d": "The filling is the finish. We build it so you still taste flavor after coffee — not just sweetness.",
+        "h": "If you prefer less sweet — choose fruity + filter."
+      },
+      "s3": {
+        "t": "Pairing with coffee",
+        "d": "Coffee is like seasoning: it can lift fruit notes, smooth out sweetness, or add depth to chocolate.",
+        "h": "Ask for a pairing suggestion — it’s the fastest way to pick well."
+      },
+      "s4": {
+        "t": "Boxing & transport",
+        "d": "We pack macarons so they arrive in perfect shape. A gift? We’ll add ribbon and a small note.",
+        "h": "Storage: keep chilled, then rest 10 minutes at room temp before eating."
+      }
+    },
+
+    "practical": {
+      "title": "Practical notes",
+      "q1": "Allergens",
+      "a1": "Macarons contain almonds and egg whites. Some flavors include dairy or chocolate.",
+      "q2": "Dairy-free options",
+      "a2": "They appear in rotation (depending on the day). Ask in-store or message us.",
+      "q3": "Preorder",
+      "a3": "For larger orders and custom colors for an occasion — preorder is the best option.",
+      "cta1": "See the menu",
+      "cta2": "Contact & orders",
+      "img": "Gift-ready boxes — basically a small “your day just got better” moment."
+    },
+
+    "faq": {
+      "title": "FAQ",
+      "subtitle": "The usual questions — answered without the fluff.",
+      "q1": "Are the flavors always the same?",
+      "a1": "Not always. We keep a base of favorites and rotate seasonal drops — so it stays fresh and fun to explore.",
+      "q2": "Which coffee pairs best with macarons?",
+      "a2": "Fruity loves filter, cocoa loves espresso, and nutty/vanilla shines with milk drinks.",
+      "q3": "How should I store macarons at home?",
+      "a3": "Keep them chilled in the box. Before eating, give them 10 minutes at room temperature for the best texture.",
+      "q4": "Do you do orders for events / gifts?",
+      "a4": "Yes. Send the date, quantity, and a mood — we’ll propose a mix, ribbon, and a note."
+    },
+
+    "final": {
+      "title": "Stopping by today?",
+      "subtitle": "If you’re not sure where to start, tell us if you’re in the mood for fruity, cocoa, floral, or nutty — we’ll handle the rest.",
+      "cta1": "Pick a flavor",
+      "cta2": "Contact",
+      "k1": "Address",
+      "k2": "Hours",
+      "k3": "Contact",
+      "v2": "Mon–Sun: 09:00–19:00"
+    }
+  },
+
+  "galleryPage": {
+    "hero": {
+      "kicker": "Gallery • Macarons & Specialty Coffee",
+      "title": "Colors you can taste.",
+      "lead": "This page is a visual menu: macarons in small batches, coffee moments, and the cozy details that make Kraków slow down for a second.",
+      "cta1": "Open gallery",
+      "cta2": "Find your pairing mood",
+      "mini": { "m1": "moments", "m2": "moods", "m3": "pairings" },
+      "tip": "Tip: fruity macaron + filter coffee = clean, light finish.",
+      "badges": {
+        "b1": "Handmade",
+        "b2": "Small batches",
+        "b3": "Photo-friendly"
+      }
+    },
+    "guide": {
+      "title": "How to use this gallery",
+      "subtitle": "Not just pretty photos — a quick way to choose what you’ll actually enjoy.",
+      "c1": {
+        "t": "Pick a mood",
+        "d": "Fruity, cocoa, floral, nutty — each mood suggests a flavor profile and a coffee match."
+      },
+      "c2": {
+        "t": "Read the notes",
+        "d": "Each photo card includes tasting notes + “best with” coffee. Use it like a mini tasting map."
+      },
+      "c3": {
+        "t": "Open in lightbox",
+        "d": "Tap a photo to zoom. Keyboard friendly: ← → to navigate, Esc to close."
+      },
+      "c4": {
+        "t": "Save gift ideas",
+        "d": "Boxes are “gift-ready”. If you see a set you like — preorder it with a note + ribbon."
+      }
+    },
+    "pair": {
+      "title": "Pairing mood selector",
+      "subtitle": "Click a mood — we’ll show a recommended photo set + best coffee style. It’s quick, and surprisingly accurate.",
+      "moods": {
+        "fruity": { "t": "Fruity", "s": "light • fresh" },
+        "cocoa": { "t": "Cocoa", "s": "deep • dessert" },
+        "floral": { "t": "Floral", "s": "soft • elegant" },
+        "nutty": { "t": "Nutty", "s": "creamy • warm" }
+      },
+      "panel": {
+        "title": "Fruity mood",
+        "desc": "Bright centers love clarity — filter and iced styles make sweetness feel lighter and the finish clean.",
+        "k1": "Look for",
+        "k2": "Best coffee",
+        "k3": "Why it works",
+        "cta1": "Browse menu",
+        "cta2": "Ask barista"
+      },
+      "hint": "If you’re not sure: start with fruity + filter. It’s the safest “wow” combo."
+    },
+    "grid": {
+      "title": "Gallery",
+      "subtitle": "Filter by category, mood, and “best with” coffee — then open any photo for details.",
+      "searchPh": "Search… (e.g. pistachio, ribbon)",
+      "reset": "Reset"
+    },
+    "filters": {
+      "title": "Filters",
+      "cat": "Category",
+      "mood": "Mood",
+      "best": "Best with coffee",
+      "all": "All",
+      "macarons": "Macarons",
+      "coffee": "Coffee",
+      "boxes": "Gift boxes",
+      "space": "Space",
+      "fruity": "Fruity",
+      "cocoa": "Cocoa",
+      "floral": "Floral",
+      "nutty": "Nutty",
+      "filter": "Filter",
+      "espresso": "Espresso",
+      "latte": "Latte",
+      "iced": "Iced",
+      "note": "Tip: open a photo → you’ll see notes & pairing suggestion."
+    },
+    "promo": {
+      "title": "Gift-ready",
+      "subtitle": "Ribbon + note available",
+      "cta": "Preorder"
+    },
+    "items": {
+      "i1": {
+        "title": "Pastel classics",
+        "desc": "Soft colors, crisp shell, clean cream — balanced sweetness for an easy start.",
+        "cap": "Mood: floral • best with latte"
+      },
+      "i2": {
+        "title": "Coffee + cocoa",
+        "desc": "Deep chocolate notes and roast aroma — the kind of pairing that feels like winter.",
+        "cap": "Mood: cocoa • best with espresso"
+      },
+      "i3": {
+        "title": "Seasonal drops",
+        "desc": "Short runs, fresh ideas. When a flavor is gone — it might never come back the same way.",
+        "cap": "Mood: fruity • best with filter"
+      },
+      "i4": {
+        "title": "Gift-ready boxes",
+        "desc": "Pick 6 / 12 or celebration set. Add a ribbon and a short message — done.",
+        "cap": "Category: boxes • preorder-friendly"
+      },
+      "i5": {
+        "title": "Cozy corner",
+        "desc": "The quiet spot: a table, a cup, a small dessert — and a few minutes to breathe.",
+        "cap": "Category: space • slow moments"
+      },
+      "i6": {
+        "title": "Texture close-up",
+        "desc": "Crisp shell + soft center. This is the whole point — that first bite.",
+        "cap": "Mood: nutty • best with latte"
+      }
+    },
+    "empty": {
+      "title": "No matches",
+      "text": "Try resetting filters or searching a different keyword.",
+      "cta": "Reset"
+    },
+    "practical": {
+      "title": "Practical tips (so it tastes better)",
+      "subtitle": "Yes, photos matter — but a couple of tiny details make the actual experience way better.",
+      "t1": {
+        "k": "Storage",
+        "v": "Keep chilled. Before eating: 10 minutes at room temperature → best texture."
+      },
+      "t2": {
+        "k": "Allergens",
+        "v": "Macarons contain almonds and egg whites. Some fillings contain dairy."
+      },
+      "t3": {
+        "k": "Safer first pick",
+        "v": "If you want “less sweet”: choose fruity with filter."
+      },
+      "cta1": "Go to menu",
+      "cta2": "Ask & preorder",
+      "posterCap": "Gift boxes: ribbon + note — ready in minutes."
+    },
+    "modal": {
+      "title": "Title",
+      "desc": "Description",
+      "metaCat": "Category",
+      "metaMood": "Mood",
+      "metaCoffee": "Best with",
+      "prevAria": "Previous photo",
+      "nextAria": "Next photo"
+    }
+  },
+
+  "contactPage": {
+    "title": "Contact",
+    "subtitle": "Write to us about preorders, gift boxes or today’s flavors — we reply as fast as we can.",
+    "details": {
+      "title": "Details",
+      "addressK": "Address",
+      "addressV": "ul. Świętego Tomasza 20, 31-020 Kraków",
+      "hoursK": "Hours",
+      "hoursV": "Mon–Sun: 09:00–19:00",
+      "phoneK": "Phone",
+      "emailK": "Email"
+    },
+    "badges": {
+      "b1": "Preorder",
+      "b2": "Gift-ready",
+      "b3": "Pairing help"
+    },
+    "actions": {
+      "email": "Email us",
+      "menu": "See menu"
+    },
+    "form": {
+      "title": "Send a message",
+      "note": "Tell us the date/time, box size (6/12), and the mood you like: fruity, cocoa, floral, nutty.",
+      "name": "Name",
+      "namePh": "Your name",
+      "email": "Email",
+      "emailPh": "name@email.com",
+      "phone": "Phone (optional)",
+      "phonePh": "+48 …",
+      "topic": "Topic",
+      "topics": {
+        "preorder": "Preorder / pickup",
+        "gift": "Gift box",
+        "event": "Event / bigger order",
+        "question": "Just a question"
+      },
+      "message": "Message",
+      "messagePh": "What would you like to order / ask?",
+      "submit": "Send",
+      "small": "We don’t spam. We only use your details to reply.",
+      "success": "Your request has been received. Our manager will contact you as soon as possible."
+    }
+  },
+
+  "privacy": {
+    "title": "Privacy Policy",
+
+    "who": {
+      "title": "Who we are",
+      "p1": "This privacy policy applies to Macaroon Flavors Kraków — a café where we handcraft macarons and serve specialty coffee.",
+      "p2": "This document explains how we collect, use, and protect personal data of users who visit our website or contact us.",
+      "p3": "By using this website, you agree to the practices described in this policy."
+    },
+
+    "data": {
+      "title": "1. What data we collect",
+      "intro": "We may collect the following information:",
+      "li1": "Contact details: name, email address, phone number, and the content of messages sent via the contact form or email.",
+      "li2": "Technical data: IP address, browser type, visited pages, and time spent on the website.",
+      "li3": "Cookies: used to ensure proper website functionality, analyze traffic, and remember your preferences."
+    },
+
+    "use": {
+      "title": "2. How we use your data",
+      "intro": "The collected data is used to:",
+      "li1": "respond to inquiries and messages;",
+      "li2": "process orders and reservations;",
+      "li3": "share information about our offer if you have given consent;",
+      "li4": "improve website performance and user experience;",
+      "li5": "ensure the security of the service."
+    },
+
+    "share": {
+      "title": "3. Data sharing",
+      "p1": "We do not sell or rent personal data. Information may be shared only for technical, operational, or legal reasons."
+    },
+
+    "security": {
+      "title": "4. Data security",
+      "p1": "We apply appropriate technical and organizational measures to protect personal data from unauthorized access, loss, or misuse."
+    },
+
+    "rights": {
+      "title": "5. Your rights",
+      "intro": "You have the right to:",
+      "li1": "access your personal data;",
+      "li2": "request correction or deletion;",
+      "li3": "restrict processing;",
+      "li4": "file a complaint with a data protection authority."
+    },
+
+    "changes": {
+      "title": "6. Policy updates",
+      "p1": "This privacy policy may be updated from time to time. The current version will always be available on this page."
+    },
+
+    "contact": {
+      "title": "7. Contact",
+      "p1": "If you have any questions regarding personal data or this policy, please contact us:",
+      "addr1": "Macaroon Flavors Kraków",
+      "addr2": "Świętego Tomasza 20, 31-020 Kraków, Poland",
+      "phone": "Phone:"
+    }
+  },
+
+  "terms": {
+    "title": "Terms of Use",
+
+    "intro": {
+      "p1": "By using the Macaroon Flavors Kraków website, you agree to the following terms of use. They define the rules for accessing content, placing orders, contacting us, and using information related to macarons and specialty coffee. We encourage you to read them carefully — they are designed to ensure a clear and comfortable experience.",
+      "p2": "We reserve the right to update these terms if organizational, legal, or technical changes occur. The most recent version is always available on this page."
+    },
+
+    "s1": {
+      "title": "1. Acceptance of terms",
+      "p1": "Accessing and continuing to use the website means that you have read and fully accepted these terms. If you do not agree with any part of them, please refrain from using the website.",
+      "p2": "Information about how we process personal data can be found in our Privacy Policy."
+    },
+
+    "s2": {
+      "title": "2. Rules of use",
+      "p1": "It is prohibited to use the website in any unlawful manner, in a way that violates good practice, or that may harm the reputation of Macaroon Flavors Kraków, other users, or the proper functioning of the site.",
+      "p2": "Any attempts at unauthorized access, introducing malicious software, disrupting site performance, or intentional overloading are strictly forbidden.",
+      "p3": "In the event of violations, we reserve the right to limit or block access to the website."
+    },
+
+    "s3": {
+      "title": "3. Limitation of liability",
+      "p1": "We make every effort to ensure that the information published on the website is accurate and up to date, but we cannot guarantee complete accuracy or uninterrupted availability of the service.",
+      "p2": "Macaroon Flavors Kraków shall not be held liable for any damages resulting from the use of the website, interpretation of its content, or decisions made based on that content."
+    },
+
+    "s4": {
+      "title": "4. Changes to the terms",
+      "p1": "These terms may be updated from time to time. The latest version becomes effective upon publication. Continued use of the website constitutes acceptance of any changes."
+    },
+
+    "s5": {
+      "title": "5. Security and responsibility",
+      "p1": "When using contact forms or email communication, users are responsible for providing accurate information. Please do not share sensitive data with third parties.",
+      "p2": "We are not responsible for issues resulting from incorrect or incomplete contact information."
+    },
+
+    "s6": {
+      "title": "6. Governing law",
+      "p1": "These terms are governed by Polish law. Any disputes related to the use of the website shall be resolved by the competent courts of the Republic of Poland."
+    },
+
+    "s7": {
+      "title": "7. Contact",
+      "p1": "If you have any questions regarding these terms of use, please contact us:"
+    }
+  },
+
+  "cookiesPolicy": {
+    "title": "Cookie Policy",
+    "intro": {
+      "p1": "This policy explains how Macaroon Flavors Kraków uses cookies and similar technologies to keep the website running smoothly, make browsing the menu easier, and improve your overall experience. By using macaroonflavorskrakow.com, you agree to the use of cookies as described below.",
+      "p2": "Cookies help remember selected settings, improve navigation, and allow us to better match content to what visitors are looking for. You can limit or disable cookies at any time in your browser settings, but some parts of the website may then work in a limited way."
+    },
+    "s1": {
+      "title": "1. What are cookies?",
+      "p1": "Cookies are small text files saved on your device when you visit a website. They store information that helps the site function properly and makes future visits more convenient.",
+      "p2": "Cookies can be set directly by our website (first-party cookies) or by external tools, such as analytics services or social media platforms."
+    },
+    "s2": {
+      "title": "2. Types of cookies we use",
+      "p1": "On the Macaroon Flavors Kraków website, we use the following types of cookies:",
+      "l1": "Essential cookies – required for basic site functionality, contact forms, and core technical features.",
+      "l2": "Functional cookies – remember selected settings, such as the website language or navigation preferences.",
+      "l3": "Analytics cookies – help us understand how visitors use the site so we can keep improving it.",
+      "l4": "Statistics and recommendation cookies – help tailor content, offer information, and communication more effectively.",
+      "l5": "Third-party cookies – provided by external services, e.g., maps, social media, or embedded content."
+    },
+    "s3": {
+      "title": "3. Why do we use cookies?",
+      "l1": "to ensure the site works correctly and remains stable,",
+      "l2": "to make browsing the menu and information pages easier,",
+      "l3": "to remember user preferences,",
+      "l4": "to analyze traffic and improve site structure,",
+      "l5": "to better tailor communication and recommendations."
+    },
+    "s4": {
+      "title": "4. Managing cookies",
+      "p1": "You can manage cookies in your browser settings – block them, delete them, or enable notifications when they are stored.",
+      "p2": "Limiting essential cookies may affect how certain parts of the website work, such as forms or media content display."
+    },
+    "s5": {
+      "title": "5. Third-party cookies",
+      "p1": "Some external tools used on the website may set their own cookies. We do not have direct control over them, so we recommend reviewing the privacy policies of those services."
+    },
+    "s6": {
+      "title": "6. Updates to this policy",
+      "p1": "We may update this cookie policy from time to time. The most current version will always be available on this page."
+    },
+    "s7": {
+      "title": "7. Contact",
+      "p1": "If you have questions about this cookie policy, feel free to contact us:"
+    }
+  }
+}

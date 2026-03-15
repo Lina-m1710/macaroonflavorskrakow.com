@@ -1,0 +1,1160 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>
+      O nas | Macaroon Flavors Kraków — makaroniki rzemieślnicze i kawa
+      specialty
+    </title>
+    <meta
+      name="description"
+      content="Macaroon Flavors Kraków to mała kawiarnia w centrum Krakowa, gdzie łączymy makaroniki robione ręcznie z kawą specialty. Pracujemy w krótkich seriach, dlatego smaki rotują — jednego dnia wygrywa malina i lekki filtr, innego pistacja i kremowe cappuccino. Lubimy, gdy słodycz jest czysta, a kawa podbija aromat, nie przykrywa go. Wpadnij na chwilę, weź pudełko na wynos albo zapytaj baristę o parowanie „pod Twój nastrój”. Aktualności i menu: macaroonflavorskrakow.com."
+    />
+    <link rel="icon" href="images/favicon.png" />
+    <link rel="stylesheet" href="css/styles.css" />
+  </head>
+
+  <body>
+    <div class="layout">
+      <header class="header" id="top">
+        <div class="header__inner">
+          <a
+            class="header__brand"
+            href="/"
+            aria-label="Macaroon Flavors Kraków"
+          >
+            <img src="images/logo.webp" alt="" />
+          </a>
+
+          <nav class="nav nav--desktop" aria-label="Primary">
+            <a class="nav__link" href="menu.html" data-i18n="nav.menu">Menu</a>
+            <a class="nav__link" href="about.html" data-i18n="nav.about"
+              >About</a
+            >
+            <a class="nav__link" href="gallery.html" data-i18n="nav.gallery"
+              >Gallery</a
+            >
+            <a class="nav__link" href="contact.html" data-i18n="nav.contact"
+              >Contact</a
+            >
+          </nav>
+
+          <div class="header__actions">
+            <div class="lang" role="group" aria-label="Language switch">
+              <button
+                class="lang__btn"
+                type="button"
+                data-lang="en"
+                aria-pressed="false"
+              >
+                EN
+              </button>
+              <button
+                class="lang__btn"
+                type="button"
+                data-lang="pl"
+                aria-pressed="false"
+              >
+                PL
+              </button>
+            </div>
+
+            <button
+              class="burger"
+              type="button"
+              aria-label="Open menu"
+              aria-controls="mobileMenu"
+              aria-expanded="false"
+            >
+              <span class="burger__bar"></span>
+              <span class="burger__bar"></span>
+              <span class="burger__bar"></span>
+            </button>
+          </div>
+        </div>
+      </header>
+      <div class="mnav" id="mobileMenu" hidden>
+        <div class="mnav__overlay" data-close="true"></div>
+
+        <div
+          class="mnav__panel"
+          role="dialog"
+          aria-modal="true"
+          aria-label="Mobile menu"
+        >
+          <div class="mnav__top">
+            <span class="mnav__title" data-i18n="nav.title">Navigation</span>
+            <button
+              class="mnav__close"
+              type="button"
+              aria-label="Close menu"
+              data-close="true"
+            >
+              ✕
+            </button>
+          </div>
+
+          <nav class="mnav__links" aria-label="Mobile primary">
+            <a class="mnav__link" href="menu.html" data-i18n="nav.menu">Menu</a>
+            <a class="mnav__link" href="about.html" data-i18n="nav.about"
+              >About</a
+            >
+            <a class="mnav__link" href="gallery.html" data-i18n="nav.gallery"
+              >Gallery</a
+            >
+            <a class="mnav__link" href="contact.html" data-i18n="nav.contact"
+              >Contact</a
+            >
+          </nav>
+
+          <div class="mnav__langs" aria-label="Language switch in mobile menu">
+            <button class="mnav__langBtn" type="button" data-lang="en">
+              EN
+            </button>
+            <button class="mnav__langBtn" type="button" data-lang="pl">
+              PL
+            </button>
+          </div>
+        </div>
+      </div>
+      <main class="main">
+        <section class="abHero" aria-label="About hero">
+          <div class="abHero__bg" aria-hidden="true">
+            <div class="abHero__blob abHero__blob--1"></div>
+            <div class="abHero__blob abHero__blob--2"></div>
+            <div class="abHero__grid"></div>
+          </div>
+
+          <div class="container abHero__inner">
+            <div class="abHero__content">
+              <div class="abHero__kicker">
+                <span class="abHero__dot" aria-hidden="true"></span>
+                <span data-i18n="aboutPage.hero.kicker"
+                  >O nas • Macarons & Specialty Coffee</span
+                >
+              </div>
+
+              <h1 class="abHero__title" data-i18n="aboutPage.hero.title">
+                Macaroon Flavors Kraków — mała kawiarnia, duża dbałość o detal
+              </h1>
+
+              <p class="abHero__lead" data-i18n="aboutPage.hero.lead">
+                Robimy makaroniki w krótkich seriach, parzymy kawę specialty i
+                traktujemy to jak mały rytuał: ugryź, łyk, uśmiech. U nas
+                wszystko jest po coś — tekstura, balans słodyczy i to, z czym to
+                wypić.
+              </p>
+
+              <div class="abHero__actions">
+                <a
+                  class="btn btn--primary"
+                  href="#abStory"
+                  data-i18n="aboutPage.hero.cta1"
+                  >Poznaj naszą historię</a
+                >
+                <a
+                  class="btn btn--secondary"
+                  href="#abProcess"
+                  data-i18n="aboutPage.hero.cta2"
+                  >Zobacz jak pracujemy</a
+                >
+              </div>
+
+              <div class="abHero__stats" aria-label="Stats">
+                <div class="abStat">
+                  <div class="abStat__n" data-count="20">20+</div>
+                  <div class="abStat__t" data-i18n="aboutPage.hero.stats.s1">
+                    rotujących smaków
+                  </div>
+                </div>
+                <div class="abStat">
+                  <div class="abStat__n" data-count="4">4</div>
+                  <div class="abStat__t" data-i18n="aboutPage.hero.stats.s2">
+                    „mood” do parowania
+                  </div>
+                </div>
+                <div class="abStat">
+                  <div class="abStat__n" data-count="1">1</div>
+                  <div class="abStat__t" data-i18n="aboutPage.hero.stats.s3">
+                    adres w sercu Krakowa
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <div class="abHero__visual" aria-label="Featured image">
+              <figure class="abShot">
+                <img src="images/about-hero.webp" alt="" loading="eager" />
+                <figcaption class="abShot__cap" data-i18n="aboutPage.hero.tip">
+                  Tip: owocowe makaroniki + filtr = lekki, „czysty” finisz.
+                </figcaption>
+              </figure>
+
+              <div class="abBadges" aria-hidden="true">
+                <div class="abBadge" data-i18n="aboutPage.hero.badges.b1">
+                  Ręczna robota
+                </div>
+                <div class="abBadge" data-i18n="aboutPage.hero.badges.b2">
+                  Małe partie
+                </div>
+                <div class="abBadge" data-i18n="aboutPage.hero.badges.b3">
+                  Kawa specialty
+                </div>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <section class="section" id="abStory" aria-label="Our story">
+          <div class="container">
+            <header class="section__head">
+              <div>
+                <h2 class="h2" data-i18n="aboutPage.story.title">
+                  Skąd to się wzięło
+                </h2>
+                <p class="lead" data-i18n="aboutPage.story.subtitle">
+                  Z miłości do detalu. I do prostego pytania: „z czym to będzie
+                  najlepsze?”
+                </p>
+              </div>
+            </header>
+
+            <div class="abStory">
+              <div class="abStory__left">
+                <div class="abCard abCard--soft">
+                  <h3 class="h3" data-i18n="aboutPage.story.card1.title">
+                    Makaronik = projekt
+                  </h3>
+                  <p class="p" data-i18n="aboutPage.story.card1.text">
+                    Skorupka ma być delikatnie chrupiąca, środek miękki, a
+                    nadzienie „czyste” w smaku — bez ciężkości. Każdy smak
+                    testujemy w parach z kawą: inaczej działa espresso, inaczej
+                    filtr.
+                  </p>
+
+                  <div class="abList">
+                    <div class="abList__item">
+                      <span
+                        class="abList__k"
+                        data-i18n="aboutPage.story.card1.k1"
+                        >Tekstura</span
+                      >
+                      <span
+                        class="abList__v"
+                        data-i18n="aboutPage.story.card1.v1"
+                        >chrupnięcie + miękkość</span
+                      >
+                    </div>
+                    <div class="abList__item">
+                      <span
+                        class="abList__k"
+                        data-i18n="aboutPage.story.card1.k2"
+                        >Balans</span
+                      >
+                      <span
+                        class="abList__v"
+                        data-i18n="aboutPage.story.card1.v2"
+                        >słodycz vs. kwasowość kawy</span
+                      >
+                    </div>
+                    <div class="abList__item">
+                      <span
+                        class="abList__k"
+                        data-i18n="aboutPage.story.card1.k3"
+                        >Sezon</span
+                      >
+                      <span
+                        class="abList__v"
+                        data-i18n="aboutPage.story.card1.v3"
+                        >rotacje smaków i dropy</span
+                      >
+                    </div>
+                  </div>
+                </div>
+
+                <div class="abCard">
+                  <h3 class="h3" data-i18n="aboutPage.story.card2.title">
+                    Kawa, która robi różnicę
+                  </h3>
+                  <p class="p" data-i18n="aboutPage.story.card2.text">
+                    Kawa specialty ma profil, nie tylko „moc”. Dlatego parowanie
+                    jest proste: jeśli lubisz owoce — filtr; jeśli kochasz kakao
+                    i karmel — espresso lub mleczne.
+                  </p>
+
+                  <div class="abPills" aria-label="Coffee profiles">
+                    <span class="abPill" data-i18n="aboutPage.story.card2.p1"
+                      >Filter: czysto, owocowo</span
+                    >
+                    <span class="abPill" data-i18n="aboutPage.story.card2.p2"
+                      >Espresso: gęsto, aromatycznie</span
+                    >
+                    <span class="abPill" data-i18n="aboutPage.story.card2.p3"
+                      >Milk: miękko, deserowo</span
+                    >
+                    <span class="abPill" data-i18n="aboutPage.story.card2.p4"
+                      >Iced: rześko, lekko</span
+                    >
+                  </div>
+                </div>
+              </div>
+
+              <div class="abStory__right">
+                <figure class="abMedia">
+                  <img src="images/about-macarons.webp" alt="" loading="lazy" />
+                  <figcaption
+                    class="abMedia__cap"
+                    data-i18n="aboutPage.story.img1"
+                  >
+                    Małe partie = świeżość i więcej sezonowych „dropów”.
+                  </figcaption>
+                </figure>
+
+                <figure class="abMedia abMedia--dark">
+                  <img src="images/about-coffee.webp" alt="" loading="lazy" />
+                  <figcaption
+                    class="abMedia__cap"
+                    data-i18n="aboutPage.story.img2"
+                  >
+                    Ziarno rotuje, ale zasada parowania zostaje.
+                  </figcaption>
+                </figure>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <section class="section section--alt" aria-label="Pairing wheel">
+          <div class="container">
+            <div class="abWheel">
+              <header class="abWheel__head">
+                <h2 class="h2" data-i18n="aboutPage.wheel.title">
+                  Koło parowania: wybierz nastrój
+                </h2>
+                <p class="lead" data-i18n="aboutPage.wheel.subtitle">
+                  Kliknij „mood” — podpowiemy smak, kawę i krótką logikę doboru.
+                </p>
+              </header>
+
+              <div class="abWheel__grid">
+                <div class="abWheel__left">
+                  <div class="abMoodGrid" role="tablist" aria-label="Moods">
+                    <button
+                      class="abMood is-active"
+                      type="button"
+                      data-mood="fruity"
+                      role="tab"
+                      aria-selected="true"
+                    >
+                      <span class="abMood__icon" aria-hidden="true">🍓</span>
+                      <span
+                        class="abMood__t"
+                        data-i18n="aboutPage.wheel.moods.fruity"
+                        >Owocowy</span
+                      >
+                      <span
+                        class="abMood__s"
+                        data-i18n="aboutPage.wheel.moods.fruity2"
+                        >lekki • świeży</span
+                      >
+                    </button>
+
+                    <button
+                      class="abMood"
+                      type="button"
+                      data-mood="cocoa"
+                      role="tab"
+                      aria-selected="false"
+                    >
+                      <span class="abMood__icon" aria-hidden="true">🍫</span>
+                      <span
+                        class="abMood__t"
+                        data-i18n="aboutPage.wheel.moods.cocoa"
+                        >Kakaowy</span
+                      >
+                      <span
+                        class="abMood__s"
+                        data-i18n="aboutPage.wheel.moods.cocoa2"
+                        >głęboki • deserowy</span
+                      >
+                    </button>
+
+                    <button
+                      class="abMood"
+                      type="button"
+                      data-mood="floral"
+                      role="tab"
+                      aria-selected="false"
+                    >
+                      <span class="abMood__icon" aria-hidden="true">🌸</span>
+                      <span
+                        class="abMood__t"
+                        data-i18n="aboutPage.wheel.moods.floral"
+                        >Kwiatowy</span
+                      >
+                      <span
+                        class="abMood__s"
+                        data-i18n="aboutPage.wheel.moods.floral2"
+                        >subtelny • elegancki</span
+                      >
+                    </button>
+
+                    <button
+                      class="abMood"
+                      type="button"
+                      data-mood="nutty"
+                      role="tab"
+                      aria-selected="false"
+                    >
+                      <span class="abMood__icon" aria-hidden="true">🥜</span>
+                      <span
+                        class="abMood__t"
+                        data-i18n="aboutPage.wheel.moods.nutty"
+                        >Orzechowy</span
+                      >
+                      <span
+                        class="abMood__s"
+                        data-i18n="aboutPage.wheel.moods.nutty2"
+                        >kremowy • ciepły</span
+                      >
+                    </button>
+                  </div>
+                </div>
+
+                <div
+                  class="abWheel__right"
+                  role="tabpanel"
+                  aria-label="Mood details"
+                >
+                  <div class="abPanel" id="abPanel">
+                    <div class="abPanel__top">
+                      <div class="abPanel__badge" id="abBadge">Fruity</div>
+                      <div
+                        class="abPanel__title"
+                        id="abTitle"
+                        data-i18n="aboutPage.wheel.panel.title"
+                      >
+                        Owocowy „mood”
+                      </div>
+                      <p
+                        class="abPanel__desc"
+                        id="abDesc"
+                        data-i18n="aboutPage.wheel.panel.desc"
+                      >
+                        Owoce lubią czystość — filtr i iced americano wyciągają
+                        świeżość, a słodycz staje się lżejsza.
+                      </p>
+                    </div>
+
+                    <div class="abPanel__cols">
+                      <div class="abPanel__box">
+                        <div
+                          class="abPanel__k"
+                          data-i18n="aboutPage.wheel.panel.k1"
+                        >
+                          Przykładowe smaki
+                        </div>
+                        <div class="abPanel__v" id="abFlavors">
+                          malina • cytrus • porzeczka
+                        </div>
+                      </div>
+                      <div class="abPanel__box">
+                        <div
+                          class="abPanel__k"
+                          data-i18n="aboutPage.wheel.panel.k2"
+                        >
+                          Najlepsza kawa
+                        </div>
+                        <div class="abPanel__v" id="abCoffee">
+                          filter • iced americano
+                        </div>
+                      </div>
+                      <div class="abPanel__box">
+                        <div
+                          class="abPanel__k"
+                          data-i18n="aboutPage.wheel.panel.k3"
+                        >
+                          Dlaczego działa
+                        </div>
+                        <div class="abPanel__v" id="abWhy">
+                          kwasowość + owoc = „clean finish”
+                        </div>
+                      </div>
+                    </div>
+
+                    <div class="abPanel__cta">
+                      <a
+                        class="btn btn--primary btn--sm"
+                        href="menu.html#menu-list"
+                        data-i18n="aboutPage.wheel.panel.cta1"
+                        >Przejdź do menu</a
+                      >
+                      <a
+                        class="btn btn--secondary btn--sm"
+                        href="contact.html"
+                        data-i18n="aboutPage.wheel.panel.cta2"
+                        >Zapytaj baristę</a
+                      >
+                    </div>
+                  </div>
+
+                  <figure class="abMiniMedia">
+                    <img src="images/about-lab.webp" alt="" loading="lazy" />
+                    <figcaption
+                      class="abMiniMedia__cap"
+                      data-i18n="aboutPage.wheel.img"
+                    >
+                      Testujemy pary smak–kawa tak, jak testuje się recepturę:
+                      ma być powtarzalnie dobrze.
+                    </figcaption>
+                  </figure>
+                </div>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <section class="section" id="abProcess" aria-label="Process">
+          <div class="container">
+            <header class="section__head">
+              <div>
+                <h2 class="h2" data-i18n="aboutPage.process.title">
+                  Jak powstaje makaronik
+                </h2>
+                <p class="lead" data-i18n="aboutPage.process.subtitle">
+                  Krótko i konkretnie — krok po kroku, co robimy i dlaczego to
+                  ma znaczenie.
+                </p>
+              </div>
+            </header>
+
+            <div class="abTimeline">
+              <div class="abStep" data-reveal>
+                <div class="abStep__n">1</div>
+                <div class="abStep__body">
+                  <h3 class="h3" data-i18n="aboutPage.process.s1.t">
+                    Masa i tekstura
+                  </h3>
+                  <p class="p" data-i18n="aboutPage.process.s1.d">
+                    Celujemy w cienką skorupkę i miękki środek. Zbyt sucho?
+                    Traci „bite”. Zbyt miękko? Znosi się w pudełku.
+                  </p>
+                  <div class="abHint" data-i18n="aboutPage.process.s1.h">
+                    Wskazówka: najlepszy makaronik smakuje „czysto”, nie mdło.
+                  </div>
+                </div>
+              </div>
+
+              <div class="abStep" data-reveal>
+                <div class="abStep__n">2</div>
+                <div class="abStep__body">
+                  <h3 class="h3" data-i18n="aboutPage.process.s2.t">
+                    Nadzienie = charakter
+                  </h3>
+                  <p class="p" data-i18n="aboutPage.process.s2.d">
+                    Nadzienie odpowiada za finisz. Robimy je tak, żeby po kawie
+                    nadal czuć smak, a nie sam cukier.
+                  </p>
+                  <div class="abHint" data-i18n="aboutPage.process.s2.h">
+                    Jeśli lubisz mniej słodko — wybierz „fruity” + filtr.
+                  </div>
+                </div>
+              </div>
+
+              <div class="abStep" data-reveal>
+                <div class="abStep__n">3</div>
+                <div class="abStep__body">
+                  <h3 class="h3" data-i18n="aboutPage.process.s3.t">
+                    Parowanie z kawą
+                  </h3>
+                  <p class="p" data-i18n="aboutPage.process.s3.d">
+                    Kawa jest jak przyprawa: potrafi podbić owoc, wygładzić
+                    słodycz albo dodać głębi czekoladzie.
+                  </p>
+                  <div class="abHint" data-i18n="aboutPage.process.s3.h">
+                    Pytaj o „pairing suggestion” — to najszybsza droga do
+                    dobrego wyboru.
+                  </div>
+                </div>
+              </div>
+
+              <div class="abStep" data-reveal>
+                <div class="abStep__n">4</div>
+                <div class="abStep__body">
+                  <h3 class="h3" data-i18n="aboutPage.process.s4.t">
+                    Pudełko i transport
+                  </h3>
+                  <p class="p" data-i18n="aboutPage.process.s4.d">
+                    Pakujemy tak, żeby makaroniki dojechały w formie. Na
+                    prezent? Dodamy wstążkę i karteczkę.
+                  </p>
+                  <div class="abHint" data-i18n="aboutPage.process.s4.h">
+                    Przechowywanie: w lodówce, 10 min w temp. pokojowej przed
+                    jedzeniem.
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <section class="section section--alt" aria-label="Practical info">
+          <div class="container">
+            <div class="abGrid2">
+              <article class="abInfo">
+                <h2 class="h2" data-i18n="aboutPage.practical.title">
+                  Praktycznie: co warto wiedzieć
+                </h2>
+
+                <div class="abQA">
+                  <div class="abQA__row">
+                    <div class="abQA__k" data-i18n="aboutPage.practical.q1">
+                      Alergeny
+                    </div>
+                    <div class="abQA__v" data-i18n="aboutPage.practical.a1">
+                      Makaroniki zawierają <b>migdały</b> i <b>białko jaj</b>.
+                      Część smaków ma nabiał/czekoladę.
+                    </div>
+                  </div>
+                  <div class="abQA__row">
+                    <div class="abQA__k" data-i18n="aboutPage.practical.q2">
+                      Opcje bez nabiału
+                    </div>
+                    <div class="abQA__v" data-i18n="aboutPage.practical.a2">
+                      Zdarzają się w rotacji (zależnie od dnia). Najlepiej
+                      zapytać na miejscu lub napisać.
+                    </div>
+                  </div>
+                  <div class="abQA__row">
+                    <div class="abQA__k" data-i18n="aboutPage.practical.q3">
+                      Preorder
+                    </div>
+                    <div class="abQA__v" data-i18n="aboutPage.practical.a3">
+                      Na większe zamówienia i kolory „pod okazję” — polecamy
+                      zamówienie z wyprzedzeniem.
+                    </div>
+                  </div>
+                </div>
+
+                <div class="abCTArow">
+                  <a
+                    class="btn btn--primary"
+                    href="menu.html"
+                    data-i18n="aboutPage.practical.cta1"
+                    >Zobacz menu</a
+                  >
+                  <a
+                    class="btn btn--secondary"
+                    href="contact.html"
+                    data-i18n="aboutPage.practical.cta2"
+                    >Kontakt i zamówienia</a
+                  >
+                </div>
+              </article>
+
+              <figure class="abPoster" aria-label="Packaging image">
+                <img src="images/about-packaging.webp" alt="" loading="lazy" />
+                <figcaption
+                  class="abPoster__cap"
+                  data-i18n="aboutPage.practical.img"
+                >
+                  Pudełka „gift-ready” — gotowe, żeby dać komuś dzień lepszy o
+                  10%.
+                </figcaption>
+              </figure>
+            </div>
+          </div>
+        </section>
+
+        <section class="section" aria-label="FAQ">
+          <div class="container">
+            <header class="section__head">
+              <div>
+                <h2 class="h2" data-i18n="aboutPage.faq.title">FAQ</h2>
+                <p class="lead" data-i18n="aboutPage.faq.subtitle">
+                  Najczęstsze pytania — krótko, bez lania wody.
+                </p>
+              </div>
+            </header>
+
+            <div class="abAcc" data-ab-accordion>
+              <div class="abAcc__item">
+                <button class="abAcc__btn" type="button" aria-expanded="false">
+                  <span data-i18n="aboutPage.faq.q1"
+                    >Czy smaki są zawsze te same?</span
+                  >
+                  <span class="abAcc__icon" aria-hidden="true">+</span>
+                </button>
+                <div class="abAcc__panel" hidden>
+                  <p class="p" data-i18n="aboutPage.faq.a1">
+                    Nie — mamy bazę ulubieńców i sezonowe rotacje. Dzięki temu
+                    jest świeżo i ciekawie, a Ty możesz odkrywać nowe
+                    połączenia.
+                  </p>
+                </div>
+              </div>
+
+              <div class="abAcc__item">
+                <button class="abAcc__btn" type="button" aria-expanded="false">
+                  <span data-i18n="aboutPage.faq.q2"
+                    >Jaka kawa najlepiej pasuje do makaroników?</span
+                  >
+                  <span class="abAcc__icon" aria-hidden="true">+</span>
+                </button>
+                <div class="abAcc__panel" hidden>
+                  <p class="p" data-i18n="aboutPage.faq.a2">
+                    Owocowe zwykle lubią filtr (czystość), kakaowe — espresso
+                    (głębia), a orzechowe i waniliowe — mleczne (kremowość).
+                  </p>
+                </div>
+              </div>
+
+              <div class="abAcc__item">
+                <button class="abAcc__btn" type="button" aria-expanded="false">
+                  <span data-i18n="aboutPage.faq.q3"
+                    >Jak przechowywać makaroniki w domu?</span
+                  >
+                  <span class="abAcc__icon" aria-hidden="true">+</span>
+                </button>
+                <div class="abAcc__panel" hidden>
+                  <p class="p" data-i18n="aboutPage.faq.a3">
+                    W lodówce, w pudełku. Przed jedzeniem daj im 10 minut w
+                    temperaturze pokojowej — wtedy tekstura jest najlepsza.
+                  </p>
+                </div>
+              </div>
+
+              <div class="abAcc__item">
+                <button class="abAcc__btn" type="button" aria-expanded="false">
+                  <span data-i18n="aboutPage.faq.q4"
+                    >Czy robicie zamówienia na eventy / prezenty?</span
+                  >
+                  <span class="abAcc__icon" aria-hidden="true">+</span>
+                </button>
+                <div class="abAcc__panel" hidden>
+                  <p class="p" data-i18n="aboutPage.faq.a4">
+                    Tak — napisz datę, ilość i „mood” (owocowy, kakaowy,
+                    kwiatowy, orzechowy). Ustalimy mix, wstążkę i karteczkę.
+                  </p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <section class="abFinal" aria-label="Final call to action">
+          <div class="container abFinal__inner">
+            <div class="abFinal__left">
+              <h2 class="h2" data-i18n="aboutPage.final.title">
+                Wpadasz dziś?
+              </h2>
+              <p class="lead" data-i18n="aboutPage.final.subtitle">
+                Jeśli nie wiesz od czego zacząć — powiedz nam, czy wolisz
+                owocowo, kakaowo, kwiatowo czy orzechowo. Resztę dobierzemy.
+              </p>
+              <div class="abFinal__actions">
+                <a
+                  class="btn btn--primary"
+                  href="menu.html#menu-list"
+                  data-i18n="aboutPage.final.cta1"
+                  >Wybierz smak</a
+                >
+                <a
+                  class="btn btn--secondary"
+                  href="contact.html"
+                  data-i18n="aboutPage.final.cta2"
+                  >Kontakt</a
+                >
+              </div>
+            </div>
+
+            <div class="abFinal__right">
+              <div class="abFinal__card">
+                <div class="abFinal__row">
+                  <span class="abFinal__k" data-i18n="aboutPage.final.k1"
+                    >Adres</span
+                  >
+                  <span class="abFinal__v"
+                    >ul. Świętego Tomasza 20, 31-020 Kraków</span
+                  >
+                </div>
+                <div class="abFinal__row">
+                  <span class="abFinal__k" data-i18n="aboutPage.final.k2"
+                    >Godziny</span
+                  >
+                  <span class="abFinal__v" data-i18n="aboutPage.final.v2"
+                    >Pon–Nd: 09:00–19:00</span
+                  >
+                </div>
+                <div class="abFinal__row">
+                  <span class="abFinal__k" data-i18n="aboutPage.final.k3"
+                    >Kontakt</span
+                  >
+                  <span class="abFinal__v">
+                    <a class="link" href="mailto:info@macaroonflavorskrakow.com"
+                      >info@macaroonflavorskrakow.com</a
+                    >
+                  </span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </section>
+      </main>
+
+      <footer class="footer">
+        <div class="footer__inner container">
+          <div class="footer__col footer__brand">
+            <div class="footer__logo">
+              <img src="images/logo.webp" alt="Macaroon Flavors Kraków" />
+            </div>
+            <p class="footer__tagline" data-i18n="footer.tagline">
+              Handcrafted macarons & specialty coffee.<br />
+              Sweet moments in the heart of Kraków.
+            </p>
+          </div>
+
+          <div class="footer__col">
+            <h4 class="footer__title" data-i18n="footer.nav.title">
+              Navigation
+            </h4>
+            <ul class="footer__list">
+              <li><a href="menu.html" data-i18n="nav.menu">Menu</a></li>
+              <li><a href="about.html" data-i18n="nav.about">About</a></li>
+              <li>
+                <a href="gallery.html" data-i18n="nav.gallery">Gallery</a>
+              </li>
+              <li>
+                <a href="contact.html" data-i18n="nav.contact">Contact</a>
+              </li>
+            </ul>
+          </div>
+
+          <div class="footer__col">
+            <h4 class="footer__title" data-i18n="footer.contact.title">
+              Contact
+            </h4>
+            <ul class="footer__list">
+              <li>ul. Świętego Tomasza 20</li>
+              <li>31-020 Kraków, Poland</li>
+              <li>
+                <a href="tel:+48661296261">+48 661-296-261</a>
+              </li>
+              <li>
+                <a href="mailto:info@macaroonflavorskrakow.com">
+                  info@macaroonflavorskrakow.com
+                </a>
+              </li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="footer__bottom">
+          <p>© <span id="year"></span> Macaroon Flavors Kraków</p>
+
+          <ul class="footer__legal">
+            <li>
+              <a href="privacy.html" data-i18n="footer.privacy"
+                >Privacy policy</a
+              >
+            </li>
+            <li><a href="terms.html" data-i18n="footer.terms">Terms</a></li>
+            <li>
+              <a href="cookies.html" data-i18n="footer.cookies">Cookies</a>
+            </li>
+          </ul>
+        </div>
+      </footer>
+    </div>
+    <script>
+      ;(() => {
+        const STORAGE_KEY = 'mf_lang'
+        const SUPPORTED = ['en', 'pl']
+
+        const burger = document.querySelector('.burger')
+        const mnav = document.querySelector('.mnav')
+        const closeTargets = () =>
+          mnav?.querySelectorAll("[data-close='true']") || []
+        const mobileLinks = () => mnav?.querySelectorAll('.mnav__link') || []
+
+        const langBtns = document.querySelectorAll('[data-lang]')
+        const desktopLangBtns = document.querySelectorAll('.lang__btn')
+
+        function setBurgerExpanded(expanded) {
+          burger?.setAttribute('aria-expanded', String(expanded))
+          burger?.setAttribute(
+            'aria-label',
+            expanded ? 'Close menu' : 'Open menu',
+          )
+        }
+
+        function openMenu() {
+          if (!mnav) return
+          mnav.hidden = false
+          document.body.style.overflow = 'hidden'
+          setBurgerExpanded(true)
+        }
+
+        function closeMenu() {
+          if (!mnav) return
+          mnav.hidden = true
+          document.body.style.overflow = ''
+          setBurgerExpanded(false)
+        }
+
+        function smoothScrollTo(hash) {
+          const id = hash?.replace('#', '')
+          const el = id ? document.getElementById(id) : null
+          if (!el) return
+
+          const header = document.querySelector('.header')
+          const offset = header ? header.offsetHeight + 8 : 80
+          const top =
+            el.getBoundingClientRect().top + window.pageYOffset - offset
+
+          window.scrollTo({ top, behavior: 'smooth' })
+        }
+
+        async function loadTranslations(lang) {
+          const safeLang = SUPPORTED.includes(lang) ? lang : 'pl'
+          const res = await fetch(`i18n/${safeLang}.json`, {
+            cache: 'no-store',
+          })
+          if (!res.ok) throw new Error('Translation file not found')
+          return res.json()
+        }
+
+        function applyTranslations(dict) {
+          document.documentElement.setAttribute('lang', dict.__lang || 'pl')
+
+          document.querySelectorAll('[data-i18n]').forEach((node) => {
+            const key = node.getAttribute('data-i18n')
+            const value = key
+              .split('.')
+              .reduce((acc, part) => acc?.[part], dict)
+            if (typeof value === 'string') node.textContent = value
+          })
+        }
+
+        function updateLangUI(lang) {
+          desktopLangBtns.forEach((btn) => {
+            btn.setAttribute('aria-pressed', String(btn.dataset.lang === lang))
+          })
+        }
+
+        async function setLanguage(lang) {
+          const safeLang = SUPPORTED.includes(lang) ? lang : 'pl'
+          localStorage.setItem(STORAGE_KEY, safeLang)
+
+          try {
+            const dict = await loadTranslations(safeLang)
+            dict.__lang = safeLang
+            applyTranslations(dict)
+            updateLangUI(safeLang)
+          } catch (e) {
+            console.warn('i18n error:', e)
+          }
+        }
+
+        const saved = localStorage.getItem(STORAGE_KEY)
+        const initialLang = SUPPORTED.includes(saved) ? saved : 'pl'
+        setLanguage(initialLang)
+
+        burger?.addEventListener('click', () => {
+          if (!mnav) return
+          mnav.hidden ? openMenu() : closeMenu()
+        })
+
+        closeTargets().forEach((el) => el.addEventListener('click', closeMenu))
+
+        document.addEventListener('keydown', (e) => {
+          if (e.key === 'Escape' && mnav && !mnav.hidden) closeMenu()
+        })
+
+        ;[...document.querySelectorAll('a[href^="#"]')].forEach((a) => {
+          a.addEventListener('click', (e) => {
+            const href = a.getAttribute('href')
+            if (!href || href === '#') return
+
+            e.preventDefault()
+            closeMenu()
+            smoothScrollTo(href)
+            history.pushState(null, '', href)
+          })
+        })
+
+        langBtns.forEach((btn) => {
+          btn.addEventListener('click', async () => {
+            const lang = btn.dataset.lang
+            await setLanguage(lang)
+          })
+        })
+      })()
+    </script>
+
+    <script>
+      ;(() => {
+        const counters = document.querySelectorAll('.abStat__n[data-count]')
+        const animateCount = (el) => {
+          const targetStr = el.getAttribute('data-count') || '0'
+          const target = Number(targetStr.replace(/[^\d.]/g, '')) || 0
+          const hasPlus =
+            el.textContent.includes('+') || targetStr.includes('+')
+
+          let start = 0
+          const dur = 700
+          const t0 = performance.now()
+
+          const step = (t) => {
+            const p = Math.min(1, (t - t0) / dur)
+            const v = Math.round(start + (target - start) * p)
+            el.textContent = `${v}${hasPlus ? '+' : ''}`
+            if (p < 1) requestAnimationFrame(step)
+          }
+          requestAnimationFrame(step)
+        }
+
+        const revealEls = document.querySelectorAll('[data-reveal]')
+        const io = new IntersectionObserver(
+          (entries) => {
+            entries.forEach((e) => {
+              if (!e.isIntersecting) return
+              e.target.classList.add('is-in')
+              io.unobserve(e.target)
+            })
+          },
+          {
+            threshold: 0.15,
+          },
+        )
+
+        revealEls.forEach((el) => io.observe(el))
+
+        const cio = new IntersectionObserver(
+          (entries) => {
+            entries.forEach((e) => {
+              if (!e.isIntersecting) return
+              animateCount(e.target)
+              cio.unobserve(e.target)
+            })
+          },
+          {
+            threshold: 0.4,
+          },
+        )
+
+        counters.forEach((el) => cio.observe(el))
+
+        const moods = {
+          fruity: {
+            badge: 'Fruity',
+            titleKey: 'aboutPage.wheel.panel.fruity.title',
+            descKey: 'aboutPage.wheel.panel.fruity.desc',
+            flavors: 'malina • cytrus • porzeczka',
+            coffee: 'filter • iced americano',
+            why: 'kwasowość + owoc = „clean finish”',
+          },
+          cocoa: {
+            badge: 'Cocoa',
+            titleKey: 'aboutPage.wheel.panel.cocoa.title',
+            descKey: 'aboutPage.wheel.panel.cocoa.desc',
+            flavors: 'ciemne kakao • karmel • czekolada',
+            coffee: 'espresso • mocha • flat white',
+            why: 'gęstość espresso podbija głębię',
+          },
+          floral: {
+            badge: 'Floral',
+            titleKey: 'aboutPage.wheel.panel.floral.title',
+            descKey: 'aboutPage.wheel.panel.floral.desc',
+            flavors: 'wanilia • jaśmin • delikatne kremy',
+            coffee: 'cortado • latte • gentle milk',
+            why: 'mleko wygładza i domyka finisz',
+          },
+          nutty: {
+            badge: 'Nutty',
+            titleKey: 'aboutPage.wheel.panel.nutty.title',
+            descKey: 'aboutPage.wheel.panel.nutty.desc',
+            flavors: 'pistacja • orzech laskowy • pralina',
+            coffee: 'cappuccino • oat flat white',
+            why: 'kremowość + orzech = „comfort”',
+          },
+        }
+
+        const moodBtns = document.querySelectorAll('.abMood[data-mood]')
+        const badgeEl = document.getElementById('abBadge')
+        const titleEl = document.getElementById('abTitle')
+        const descEl = document.getElementById('abDesc')
+        const flavorsEl = document.getElementById('abFlavors')
+        const coffeeEl = document.getElementById('abCoffee')
+        const whyEl = document.getElementById('abWhy')
+
+        const setMood = (key) => {
+          const m = moods[key]
+          if (!m) return
+
+          moodBtns.forEach((b) => {
+            const on = b.dataset.mood === key
+            b.classList.toggle('is-active', on)
+            b.setAttribute('aria-selected', String(on))
+          })
+
+          if (badgeEl) badgeEl.textContent = m.badge
+
+          if (titleEl) {
+            titleEl.setAttribute('data-i18n', m.titleKey)
+            if (!titleEl.textContent.trim()) titleEl.textContent = m.badge
+          }
+          if (descEl) {
+            descEl.setAttribute('data-i18n', m.descKey)
+          }
+
+          if (flavorsEl) flavorsEl.textContent = m.flavors
+          if (coffeeEl) coffeeEl.textContent = m.coffee
+          if (whyEl) whyEl.textContent = m.why
+
+          if (typeof window.applyTranslations === 'function') {
+            try {
+              window.applyTranslations()
+            } catch (e) {}
+          }
+        }
+
+        moodBtns.forEach((btn) => {
+          btn.addEventListener('click', () => setMood(btn.dataset.mood))
+        })
+
+        setMood('fruity')
+
+        document.querySelectorAll('[data-ab-accordion]').forEach((root) => {
+          root.querySelectorAll('.abAcc__item').forEach((item) => {
+            const btn = item.querySelector('.abAcc__btn')
+            const panel = item.querySelector('.abAcc__panel')
+            const icon = item.querySelector('.abAcc__icon')
+            if (!btn || !panel) return
+
+            btn.addEventListener('click', () => {
+              const expanded = btn.getAttribute('aria-expanded') === 'true'
+
+              root
+                .querySelectorAll('.abAcc__btn')
+                .forEach((b) => b.setAttribute('aria-expanded', 'false'))
+              root
+                .querySelectorAll('.abAcc__panel')
+                .forEach((p) => (p.hidden = true))
+              root
+                .querySelectorAll('.abAcc__icon')
+                .forEach((i) => (i.textContent = '+'))
+
+              btn.setAttribute('aria-expanded', String(!expanded))
+              panel.hidden = expanded
+              if (icon) icon.textContent = expanded ? '+' : '–'
+            })
+          })
+        })
+      })()
+    </script>
+    <script src="js/index.js"></script>
+  </body>
+</html>

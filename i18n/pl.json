@@ -1,0 +1,873 @@
+{
+  "nav": {
+    "title": "Nawigacja",
+    "menu": "Menu",
+    "about": "O nas",
+    "gallery": "Galeria",
+    "contact": "Kontakt"
+  },
+  "hero": {
+    "kicker": "Makaroniki + Kawa — parowanie smaków",
+    "title": "Macaroon Flavors Kraków — słodkie chwile, idealnie dobrane",
+    "subtitle": "Ręcznie robione makaroniki w małych partiach i kawa specialty. Powiedz, na co masz ochotę — dobierzemy smak.",
+    "cta1": "Zobacz menu",
+    "cta2": "Wpadnij / zamów",
+    "mini1": "4 nastroje smakowe",
+    "mini2": "20+ sezonowych rotacji",
+    "mini3": "pudełka prezentowe",
+    "card": {
+      "badge": "Para dnia",
+      "tag": "Sezonowe",
+      "title": "Malinowa Chmurka",
+      "desc": "Wyraziste maliny + jedwabisty krem. Najlepiej z przelewem — lekko i owocowo.",
+      "k1": "Najlepiej z",
+      "v1": "Przelew / Mrożone Americano",
+      "link": "Zobacz wszystkie pary"
+    }
+  },
+  "strip": {
+    "item1": "Kawa specialty • świeżo mielona",
+    "item2": "Ręcznie robione makaroniki • małe partie",
+    "item3": "Smaki sezonowe • limitowane serie",
+    "item4": "Pudełka prezentowe • gotowe od ręki",
+    "item5": "Kraków • przytulnie w centrum"
+  },
+  "menu": {
+    "title": "Menu jak mała podróż degustacyjna",
+    "subtitle": "Wybierz makaronik i dobierz profil kawy — pomożemy połączyć słodycz, kwasowość i teksturę.",
+    "pill": "Zapytaj o dzisiejsze nowości",
+    "tabs": { "macarons": "Makaroniki", "coffee": "Kawa", "boxes": "Pudełka" },
+    "chips": {
+      "bestseller": "Bestseller",
+      "seasonal": "Sezonowe",
+      "signature": "Autorskie",
+      "light": "Lekkie"
+    },
+    "meter": {
+      "sweet": "Słodkie",
+      "fruity": "Owocowe",
+      "cocoa": "Kakaowe",
+      "floral": "Kwiatowe"
+    },
+    "pair": "Najlepiej z:",
+    "items": {
+      "pistachio": {
+        "title": "Pistacjowa Aksamitność",
+        "desc": "Kremowa ganache pistacjowa, lekka chrupkość i ciepły, orzechowy finisz.",
+        "pair": "flat white / cappuccino na owsianym"
+      },
+      "raspberry": {
+        "title": "Malinowa Chmurka",
+        "desc": "Wyraziste maliny w środku i jedwabisty krem — lekko, świeżo i z nutą kwasku.",
+        "pair": "kawa przelewowa / mrożone americano"
+      },
+      "choco": {
+        "title": "Ciemne Kakao",
+        "desc": "Głęboka czekoladowa ganache z miękkim finiszem — idealne do spokojnych łyków.",
+        "pair": "espresso / mocha"
+      },
+      "vanilla": {
+        "title": "Waniliowy Kwiat",
+        "desc": "Klasyczna wanilia bez przesady — lekka, kremowa, czysta i elegancka.",
+        "pair": "cortado / latte"
+      }
+    },
+    "note": {
+      "title": "Wskazówka:",
+      "text": "Poproś baristę o „dobór pary” — łączymy słodycz makaronika z kwasowością kawy, żeby było idealnie."
+    }
+  },
+  "coffee": {
+    "title": "Profile kawowe",
+    "desc": "Rotujemy ziarna i proponujemy prosty wybór: klasycznie, jasno lub czekoladowo.",
+    "items": {
+      "espresso": { "k": "Espresso", "v": "gęste i aromatyczne" },
+      "filter": { "k": "Przelew", "v": "czysty i owocowy" },
+      "milk": { "k": "Kawy mleczne", "v": "miękkie i deserowe" },
+      "iced": { "k": "Mrożone", "v": "orzeźwiające i wyraziste" }
+    },
+    "caption": "Jeśli lubisz owoce i lekkość — wybierz przelew. Jeśli karmel i kremowość — latte."
+  },
+  "boxes": {
+    "small": {
+      "title": "Pudełko 6 szt.",
+      "desc": "Szybki prezent albo zestaw „na spróbowanie”."
+    },
+    "medium": {
+      "title": "Pudełko 12 szt.",
+      "desc": "Klasyk „na spotkanie ze znajomymi”. Zbalansowany miks słodkiego i owocowego."
+    },
+    "large": {
+      "title": "Zestaw na okazję",
+      "desc": "Na urodziny i ważne chwile. Zapytaj o kolory na zamówienie."
+    },
+    "tags": {
+      "pickup": "Odbiór",
+      "ribbon": "Wstążka",
+      "mix": "Miks smaków",
+      "note": "Bilecik",
+      "best": "Najczęściej wybierane",
+      "custom": "Personalizacja",
+      "preorder": "Zamówienie",
+      "photo": "Idealne do zdjęć"
+    },
+    "callout": {
+      "title": "Prezent na ostatnią chwilę?",
+      "desc": "Napisz krótką wiadomość — dodamy karteczkę i zapakujemy to „bez stresu”.",
+      "cta": "Kontakt"
+    }
+  },
+  "about": {
+    "title": "To nie tylko słodkości — to mały rytuał",
+    "subtitle": "Skupiamy się na teksturze, balansie i detalach, które sprawiają, że chce się wracać.",
+    "story": {
+      "p1": "Robimy makaroniki w małych partiach: chrupiąca skorupka, miękki środek i krem, który jest „czysty”, nie ciężki.",
+      "p2": "Uwielbiamy parowanie smaków — bo dobra kawa potrafi wydobyć owocowość, złagodzić słodycz albo pogłębić kakao."
+    },
+    "facts": {
+      "f1": "rotujące smaki",
+      "f2": "języki (EN/PL)",
+      "f3": "przytulne miejsce w Krakowie"
+    },
+    "timeline": {
+      "t1": "Wybierz nastrój",
+      "d1": "Słodki komfort, owocowa lekkość albo kakaowa głębia.",
+      "t2": "Dobieramy parę",
+      "d2": "Kwasowość kawy + słodycz = balans, bez przesytu.",
+      "t3": "Zwalniasz",
+      "d3": "Mały rytuał: kęs, potem łyk."
+    },
+    "caption": "Chrupkie na zewnątrz, miękkie w środku — o to chodzi."
+  },
+  "gallery": {
+    "title": "Galeria: kolory, które da się poczuć w smaku",
+    "subtitle": "Makaroniki to małe dzieła designu — proste, fotogeniczne i dopracowane.",
+    "c1": "Pastelowe klasyki",
+    "c2": "Kawa + kakao",
+    "c3": "Sezonowe nowości",
+    "c4": "Pudełka na prezent",
+    "c5": "Przytulny kącik",
+    "c6": "Zbliżenie faktury",
+    "hint": "Użyj strzałek lub przesuń"
+  },
+  "reviews": {
+    "title": "Co goście zauważają jako pierwsze",
+    "subtitle": "Krótko, konkretnie i „na temat” — tak lubimy.",
+    "q1": "„Pistacja smakuje jak składnik, a nie perfumy.”",
+    "a1": "— gość, sobotnie popołudnie",
+    "q2": "„Nie wiedziałem, że kawa zmienia odczucie słodyczy makaronika.”",
+    "a2": "— podróżnik z zagranicy",
+    "q3": "„Idealne pudełko na prezent — wyglądało premium, zero stresu.”",
+    "a3": "— lokalny klient"
+  },
+  "faq": {
+    "title": "FAQ",
+    "subtitle": "Najczęstsze pytania — w jednym miejscu.",
+    "q1": "Czy macie opcje wegańskie lub bezglutenowe?",
+    "a1": "Makaroniki zawierają mąkę migdałową i białka jaj. Czasem mamy nadzienia bez nabiału — zapytaj na miejscu o dostępne opcje.",
+    "q2": "Czy można zamówić pudełka z wyprzedzeniem?",
+    "a2": "Tak — przy większych zestawach lub kolorach na zamówienie najlepiejF: jest wcześniejsze zamówienie. Napisz w sekcji Kontakt.",
+    "q3": "Jak przechowywać makaroniki?",
+    "a3": "Trzymaj w lodówce, a przed jedzeniem odczekaj 10 minut w temperaturze pokojowej — tekstura będzie idealna.",
+    "q4": "Czy doradzacie parowanie?",
+    "a4": "Zawsze. Powiedz, co lubisz (słodkie, owocowe, kakao), a dobierzemy kawę + makaronik."
+  },
+  "contact": {
+    "title": "Odwiedź Macaroon Flavors",
+    "subtitle": "Napisz do nas w sprawie zamówień, nowości lub doboru pary. Odpowiadamy najszybciej, jak możemy.",
+    "cardTitle": "Szczegóły",
+    "k": {
+      "address": "Adres",
+      "hours": "Godziny",
+      "phone": "Telefon",
+      "email": "Email"
+    },
+    "v": { "hours": "Pon–Nd: 09:00–19:00" },
+    "ctaEmail": "Napisz email",
+    "ctaMenu": "Przejdź do menu",
+    "mapText": "Wstaw tutaj osadzenie Google Maps"
+  },
+  "footer": {
+    "tagline": "Ręcznie robione makaroniki i kawa specialty.\nSłodkie chwile w sercu Krakowa.",
+    "nav": {
+      "title": "Nawigacja"
+    },
+    "contact": {
+      "title": "Kontakt"
+    },
+    "privacy": "Polityka prywatności",
+    "terms": "Regulamin",
+    "cookies": "Pliki cookies"
+  },
+
+  "contact": {
+    "title": "Odwiedź Macaroon Flavors",
+    "subtitle": "Napisz do nas w sprawie zamówień, nowości lub doboru smaków. Odpowiadamy najszybciej jak to możliwe.",
+    "cardTitle": "Informacje",
+    "k": {
+      "address": "Adres",
+      "hours": "Godziny otwarcia",
+      "phone": "Telefon",
+      "email": "E-mail"
+    },
+    "v": {
+      "hours": "Pon–Nd: 09:00–19:00"
+    },
+    "ctaEmail": "Napisz do nas",
+    "ctaMenu": "Zobacz menu",
+    "mapText": "Otwórz lokalizację w Google Maps"
+  },
+  "cookies": {
+    "text": "Używamy plików cookies, aby ulepszyć Twoje doświadczenie. Akceptując, zgadzasz się na ich wykorzystanie zgodnie z Polityką prywatności.",
+    "accept": "Akceptuję cookies",
+    "reject": "Odrzuć"
+  },
+
+  "menuHero": {
+    "kicker": "Menu • Makaroniki i kawa specialty",
+    "title": "Wybierz nastrój — dobierzemy smak",
+    "lead": "Makaroniki to małe, precyzyjne słodkości. Kawa to profil. Razem tworzą idealny pairing. Poniżej znajdziesz nuty smakowe, najlepsze dopasowania kawy i szybkie filtry.",
+    "stats": {
+      "flavors": "zmienne smaki",
+      "moods": "nastroje pairingu",
+      "coffee": "kawa specialty"
+    },
+    "cta": {
+      "browse": "Przeglądaj menu",
+      "preorder": "Zamów na wynos"
+    },
+    "tip": "Tip dnia: owocowy makaronik + przelew = czyste, lekkie zakończenie.",
+    "badges": {
+      "seasonal": "Sezonowe",
+      "small": "Małe partie",
+      "gift": "Idealne na prezent"
+    }
+  },
+
+  "menuGuide": {
+    "title": "Jak czytać nasze menu",
+    "subtitle": "Krótki przewodnik: wybierzesz szybciej i trafisz w swój smak.",
+    "cards": {
+      "fruity": {
+        "title": "Owocowe",
+        "text": "Jasne nadzienie, świeże wykończenie. Najlepiej z przelewem lub iced americano."
+      },
+      "cocoa": {
+        "title": "Kakaowe",
+        "text": "Głębokie nuty czekolady. Idealne z espresso, mokką lub flat white."
+      },
+      "floral": {
+        "title": "Kwiatowe",
+        "text": "Delikatne i eleganckie. Pasują do cortado, latte i łagodnych kaw mlecznych."
+      },
+      "nutty": {
+        "title": "Orzechowe",
+        "text": "Ciepłe, kremowe tekstury. Spróbuj z cappuccino lub oat flat white."
+      }
+    }
+  },
+
+  "mlist": {
+    "title": "Menu",
+    "subtitle": "Filtruj po nastroju, słodyczy i dopasowaniu kawy — a potem otwórz kartę po szczegóły.",
+    "search": { "ph": "Szukaj… (np. malina, kakao)" },
+    "reset": "Reset"
+  },
+
+  "filters": {
+    "title": "Filtry",
+    "all": "Wszystko",
+    "mood": "Nastrój",
+    "coffee": "Pasuje do kawy",
+    "sweet": "Słodycz",
+    "less": "Mniej",
+    "more": "Bardziej",
+    "anyUpTo": "Dowolnie (≤ {{n}})",
+    "noteStrong": "Alergeny:",
+    "noteText": "makaroniki zawierają migdały i białka jaj. Niektóre smaki zawierają nabiał/czekoladę. Zapytaj o dzisiejsze opcje bez nabiału.",
+    "mood": {
+      "fruity": "Owocowe",
+      "cocoa": "Kakaowe",
+      "floral": "Kwiatowe",
+      "nutty": "Orzechowe"
+    },
+    "coffee": {
+      "filter": "Przelew",
+      "espresso": "Espresso",
+      "latte": "Latte",
+      "iced": "Mrożona"
+    }
+  },
+
+  "promo": {
+    "title": "Zestawy prezentowe",
+    "subtitle": "6 / 12 / zestaw okolicznościowy",
+    "cta": "Zamów"
+  },
+
+  "tags": {
+    "bestseller": "Bestseller",
+    "seasonal": "Sezonowe",
+    "signature": "Signature",
+    "light": "Lekki",
+    "coffee": "Kawa"
+  },
+
+  "price": {
+    "one": "1 szt.",
+    "box6": "Zestaw 6",
+    "box12": "Zestaw 12",
+    "single": "Pojedyncze",
+    "double": "Podwójne",
+    "small": "Mała",
+    "large": "Duża"
+  },
+
+  "pair": {
+    "bestWith": "Najlepiej z:",
+    "pairsWith": "Pasuje do:"
+  },
+
+  "meta": { "mood": "Nastrój:" },
+
+  "moods": {
+    "fruity": "Owocowe",
+    "cocoa": "Kakaowe",
+    "floral": "Kwiatowe",
+    "nutty": "Orzechowe"
+  },
+
+  "coffeematch": {
+    "filter": "Przelew",
+    "espresso": "Espresso",
+    "latte": "Latte",
+    "iced": "Mrożona"
+  },
+
+  "buttons": {
+    "quickView": "Szybki podgląd",
+    "askBarista": "Zapytaj baristę"
+  },
+
+  "empty": {
+    "title": "Brak wyników",
+    "text": "Spróbuj wyczyścić filtry albo wyszukać inną frazę."
+  },
+
+  "modal": {
+    "type": { "macaron": "Makaronik", "coffee": "Kawa" },
+    "k": {
+      "mood": "Nastrój",
+      "coffee": "Najlepsza kawa",
+      "sweet": "Słodycz",
+      "allergens": "Alergeny"
+    },
+    "none": "brak"
+  },
+
+  "preorder": {
+    "title": "Zamówienie i odbiór",
+    "lead": "Potrzebujesz zestawu na dziś? A może planujesz urodzinowy box? Napisz do nas preferowaną godzinę odbioru i nastrój smaków.",
+    "steps": {
+      "s1b": "Wybierz format",
+      "s1t": "6 / 12 / zestaw okolicznościowy",
+      "s2b": "Podaj nastrój",
+      "s2t": "owocowe, kakaowe, kwiatowe, orzechowe",
+      "s3b": "Potwierdzamy",
+      "s3t": "dokładny wybór + godzinę odbioru"
+    },
+    "ctaEmail": "Napisz e-mail",
+    "ctaContact": "Strona kontaktu",
+    "giftCap": "Zestawy gotowe na prezent: wstążka i bilecik",
+    "tipStrong": "Przechowywanie:",
+    "tipText": "trzymaj w lodówce, a przed podaniem odczekaj 10 minut — tekstura będzie idealna."
+  },
+
+  "aboutPage": {
+    "hero": {
+      "kicker": "O nas • Macarons & Specialty Coffee",
+      "title": "Macaroon Flavors Kraków — mała kawiarnia, duża dbałość o detal",
+      "lead": "Robimy makaroniki w krótkich seriach, parzymy kawę specialty i traktujemy to jak mały rytuał: ugryź, łyk, uśmiech. U nas wszystko jest po coś — tekstura, balans słodyczy i to, z czym to wypić.",
+      "cta1": "Poznaj naszą historię",
+      "cta2": "Zobacz jak pracujemy",
+      "tip": "Wskazówka: owocowe makaroniki + filtr = lekki, „czysty” finisz.",
+      "stats": {
+        "s1": "rotujących smaków",
+        "s2": "„mood” do parowania",
+        "s3": "adres w sercu Krakowa"
+      },
+      "badges": {
+        "b1": "Ręczna robota",
+        "b2": "Małe partie",
+        "b3": "Kawa specialty"
+      }
+    },
+
+    "story": {
+      "title": "Skąd to się wzięło",
+      "subtitle": "Z miłości do detalu. I do prostego pytania: „z czym to będzie najlepsze?”",
+      "card1": {
+        "title": "Makaronik = projekt",
+        "text": "Skorupka ma być delikatnie chrupiąca, środek miękki, a nadzienie „czyste” w smaku — bez ciężkości. Każdy smak testujemy w parach z kawą: inaczej działa espresso, inaczej filtr.",
+        "k1": "Tekstura",
+        "v1": "chrupnięcie + miękkość",
+        "k2": "Balans",
+        "v2": "słodycz vs. kwasowość kawy",
+        "k3": "Sezon",
+        "v3": "rotacje smaków i dropy"
+      },
+      "card2": {
+        "title": "Kawa, która robi różnicę",
+        "text": "Kawa specialty ma profil, nie tylko „moc”. Dlatego parowanie jest proste: jeśli lubisz owoce — filtr; jeśli kochasz kakao i karmel — espresso lub mleczne.",
+        "p1": "Filter: czysto, owocowo",
+        "p2": "Espresso: gęsto, aromatycznie",
+        "p3": "Milk: miękko, deserowo",
+        "p4": "Iced: rześko, lekko"
+      },
+      "img1": "Małe partie = świeżość i więcej sezonowych „dropów”.",
+      "img2": "Ziarno rotuje, ale zasada parowania zostaje."
+    },
+
+    "wheel": {
+      "title": "Koło parowania: wybierz nastrój",
+      "subtitle": "Kliknij „mood” — podpowiemy smak, kawę i krótką logikę doboru.",
+      "moods": {
+        "fruity": "Owocowy",
+        "fruity2": "lekki • świeży",
+        "cocoa": "Kakaowy",
+        "cocoa2": "głęboki • deserowy",
+        "floral": "Kwiatowy",
+        "floral2": "subtelny • elegancki",
+        "nutty": "Orzechowy",
+        "nutty2": "kremowy • ciepły"
+      },
+      "panel": {
+        "title": "Owocowy „mood”",
+        "desc": "Owoce lubią czystość — filtr i iced americano wyciągają świeżość, a słodycz staje się lżejsza.",
+        "k1": "Przykładowe smaki",
+        "k2": "Najlepsza kawa",
+        "k3": "Dlaczego działa",
+        "cta1": "Przejdź do menu",
+        "cta2": "Zapytaj baristę"
+      },
+      "img": "Testujemy pary smak–kawa jak recepturę: ma być powtarzalnie dobrze."
+    },
+
+    "process": {
+      "title": "Jak powstaje makaronik",
+      "subtitle": "Krótko i konkretnie — krok po kroku, co robimy i dlaczego to ma znaczenie.",
+      "s1": {
+        "t": "Masa i tekstura",
+        "d": "Celujemy w cienką skorupkę i miękki środek. Zbyt sucho? Traci „bite”. Zbyt miękko? Znosi się w pudełku.",
+        "h": "Wskazówka: najlepszy makaronik smakuje „czysto”, nie mdło."
+      },
+      "s2": {
+        "t": "Nadzienie = charakter",
+        "d": "Nadzienie odpowiada za finisz. Robimy je tak, żeby po kawie nadal czuć smak, a nie sam cukier.",
+        "h": "Jeśli lubisz mniej słodko — wybierz „fruity” + filtr."
+      },
+      "s3": {
+        "t": "Parowanie z kawą",
+        "d": "Kawa jest jak przyprawa: potrafi podbić owoc, wygładzić słodycz albo dodać głębi czekoladzie.",
+        "h": "Pytaj o „pairing suggestion” — to najszybsza droga do dobrego wyboru."
+      },
+      "s4": {
+        "t": "Pudełko i transport",
+        "d": "Pakujemy tak, żeby makaroniki dojechały w formie. Na prezent? Dodamy wstążkę i karteczkę.",
+        "h": "Przechowywanie: w lodówce, 10 min w temp. pokojowej przed jedzeniem."
+      }
+    },
+
+    "practical": {
+      "title": "Praktycznie: co warto wiedzieć",
+      "q1": "Alergeny",
+      "a1": "Makaroniki zawierają migdały i białko jaj. Część smaków ma nabiał lub czekoladę.",
+      "q2": "Opcje bez nabiału",
+      "a2": "Zdarzają się w rotacji (zależnie od dnia). Najlepiej zapytać na miejscu lub napisać.",
+      "q3": "Preorder",
+      "a3": "Na większe zamówienia i kolory „pod okazję” polecamy zamówienie z wyprzedzeniem.",
+      "cta1": "Zobacz menu",
+      "cta2": "Kontakt i zamówienia",
+      "img": "Pudełka „gift-ready” — gotowe, żeby dać komuś dzień lepszy o 10%."
+    },
+
+    "faq": {
+      "title": "FAQ",
+      "subtitle": "Najczęstsze pytania — krótko, bez lania wody.",
+      "q1": "Czy smaki są zawsze te same?",
+      "a1": "Nie — mamy bazę ulubieńców i sezonowe rotacje. Dzięki temu jest świeżo i ciekawie.",
+      "q2": "Jaka kawa najlepiej pasuje do makaroników?",
+      "a2": "Owocowe lubią filtr, kakaowe — espresso, a orzechowe i waniliowe — mleczne.",
+      "q3": "Jak przechowywać makaroniki w domu?",
+      "a3": "W lodówce, w pudełku. Przed jedzeniem daj im 10 minut w temperaturze pokojowej.",
+      "q4": "Czy robicie zamówienia na eventy / prezenty?",
+      "a4": "Tak — napisz datę, ilość i „mood”. My zajmiemy się resztą."
+    },
+
+    "final": {
+      "title": "Wpadasz dziś?",
+      "subtitle": "Nie wiesz od czego zacząć? Powiedz nam, czy wolisz owocowo, kakaowo, kwiatowo czy orzechowo.",
+      "cta1": "Wybierz smak",
+      "cta2": "Kontakt",
+      "k1": "Adres",
+      "k2": "Godziny",
+      "k3": "Kontakt",
+      "v2": "Pon–Nd: 09:00–19:00"
+    }
+  },
+
+  "galleryPage": {
+    "hero": {
+      "kicker": "Galeria • Makaroniki & Kawa specialty",
+      "title": "Kolory, które da się zjeść.",
+      "lead": "To wizualne menu: makaroniki w małych partiach, kawowe momenty i detale, które sprawiają, że Kraków na chwilę zwalnia.",
+      "cta1": "Otwórz galerię",
+      "cta2": "Wybierz „mood” do parowania",
+      "mini": { "m1": "momentów", "m2": "moodów", "m3": "parowań" },
+      "tip": "Tip: owocowy makaronik + filtr = lekki, „czysty” finisz.",
+      "badges": {
+        "b1": "Ręczna robota",
+        "b2": "Małe partie",
+        "b3": "Idealne do zdjęć"
+      }
+    },
+    "guide": {
+      "title": "Jak korzystać z tej galerii",
+      "subtitle": "Nie tylko ładne zdjęcia — szybki sposób, żeby wybrać to, co naprawdę Ci podejdzie.",
+      "c1": {
+        "t": "Wybierz „mood”",
+        "d": "Owocowy, kakaowy, kwiatowy, orzechowy — każdy mood podpowiada profil smaku i kawę."
+      },
+      "c2": {
+        "t": "Czytaj notatki",
+        "d": "Każda karta ma krótkie nuty smakowe + „best with” do kawy. Jak mini mapa degustacji."
+      },
+      "c3": {
+        "t": "Otwórz w podglądzie",
+        "d": "Kliknij zdjęcie, żeby powiększyć. Klawiatura: ← → przewijanie, Esc zamknięcie."
+      },
+      "c4": {
+        "t": "Zapisz pomysły na prezent",
+        "d": "Pudełka są „gift-ready”. Jeśli widzisz zestaw, który lubisz — zamów z karteczką i wstążką."
+      }
+    },
+    "pair": {
+      "title": "Wybór nastroju do parowania",
+      "subtitle": "Kliknij mood — pokażemy, czego szukać na zdjęciach i z jaką kawą to gra najlepiej.",
+      "moods": {
+        "fruity": { "t": "Owocowy", "s": "lekki • świeży" },
+        "cocoa": { "t": "Kakaowy", "s": "głęboki • deserowy" },
+        "floral": { "t": "Kwiatowy", "s": "subtelny • elegancki" },
+        "nutty": { "t": "Orzechowy", "s": "kremowy • ciepły" }
+      },
+      "panel": {
+        "title": "Owocowy mood",
+        "desc": "Owoc lubi czystość — filtr i mrożone style sprawiają, że słodycz staje się lżejsza, a finisz „clean”.",
+        "k1": "Szukaj",
+        "k2": "Najlepsza kawa",
+        "k3": "Dlaczego działa",
+        "cta1": "Przejdź do menu",
+        "cta2": "Zapytaj baristę"
+      },
+      "hint": "Jeśli nie wiesz: zacznij od owocowego + filtr. To najbezpieczniejszy „wow” zestaw."
+    },
+    "grid": {
+      "title": "Galeria",
+      "subtitle": "Filtruj po kategorii, moodzie i „best with” do kawy — potem otwórz zdjęcie po szczegóły.",
+      "searchPh": "Szukaj… (np. pistacja, wstążka)",
+      "reset": "Reset"
+    },
+    "filters": {
+      "title": "Filtry",
+      "cat": "Kategoria",
+      "mood": "Mood",
+      "best": "Najlepiej z kawą",
+      "all": "Wszystkie",
+      "macarons": "Makaroniki",
+      "coffee": "Kawa",
+      "boxes": "Pudełka prezentowe",
+      "space": "Wnętrze",
+      "fruity": "Owocowy",
+      "cocoa": "Kakaowy",
+      "floral": "Kwiatowy",
+      "nutty": "Orzechowy",
+      "filter": "Filtr",
+      "espresso": "Espresso",
+      "latte": "Latte",
+      "iced": "Mrożona",
+      "note": "Tip: otwórz zdjęcie → zobaczysz notatki i sugestię parowania."
+    },
+    "promo": {
+      "title": "Gift-ready",
+      "subtitle": "Wstążka + karteczka dostępne",
+      "cta": "Zamów"
+    },
+    "items": {
+      "i1": {
+        "title": "Pastelowe klasyki",
+        "desc": "Miękkie kolory, chrupiąca skorupka i czysty krem — zbalansowana słodycz na dobry start.",
+        "cap": "Mood: kwiatowy • best with latte"
+      },
+      "i2": {
+        "title": "Kawa + kakao",
+        "desc": "Głębokie nuty czekolady i aromat palenia — parowanie, które smakuje jak zima.",
+        "cap": "Mood: kakaowy • best with espresso"
+      },
+      "i3": {
+        "title": "Sezonowe dropy",
+        "desc": "Krótkie serie, świeże pomysły. Gdy smak znika — może nie wrócić w tej samej wersji.",
+        "cap": "Mood: owocowy • best with filtr"
+      },
+      "i4": {
+        "title": "Pudełka „gift-ready”",
+        "desc": "Wybierz 6 / 12 albo zestaw okazjonalny. Dodaj wstążkę i krótką wiadomość — gotowe.",
+        "cap": "Kategoria: pudełka • wygodne do preorderu"
+      },
+      "i5": {
+        "title": "Przytulny kąt",
+        "desc": "Cichy stolik: kubek, mały deser i kilka minut, żeby odetchnąć.",
+        "cap": "Kategoria: wnętrze • slow moments"
+      },
+      "i6": {
+        "title": "Zbliżenie na teksturę",
+        "desc": "Chrupiąca skorupka + miękki środek. O to chodzi — o ten pierwszy kęs.",
+        "cap": "Mood: orzechowy • best with latte"
+      }
+    },
+    "empty": {
+      "title": "Brak wyników",
+      "text": "Spróbuj zresetować filtry albo wpisz inne hasło.",
+      "cta": "Reset"
+    },
+    "practical": {
+      "title": "Praktyczne tipy (żeby smakowało lepiej)",
+      "subtitle": "Zdjęcia są ważne — ale kilka detali robi ogromną różnicę w smaku i teksturze.",
+      "t1": {
+        "k": "Przechowywanie",
+        "v": "Trzymaj w lodówce. Przed jedzeniem: 10 minut w temp. pokojowej → najlepsza tekstura."
+      },
+      "t2": {
+        "k": "Alergeny",
+        "v": "Makaroniki zawierają migdały i białko jaj. Część nadzień ma nabiał."
+      },
+      "t3": {
+        "k": "Bezpieczny pierwszy wybór",
+        "v": "Jeśli chcesz mniej słodko: wybierz owocowy + filtr."
+      },
+      "cta1": "Przejdź do menu",
+      "cta2": "Pytania i zamówienia",
+      "posterCap": "Pudełka: wstążka + karteczka — gotowe w kilka minut."
+    },
+    "modal": {
+      "title": "Tytuł",
+      "desc": "Opis",
+      "metaCat": "Kategoria",
+      "metaMood": "Mood",
+      "metaCoffee": "Najlepiej z",
+      "prevAria": "Poprzednie zdjęcie",
+      "nextAria": "Następne zdjęcie"
+    }
+  },
+
+  "contactPage": {
+    "title": "Kontakt",
+    "subtitle": "Napisz do nas w sprawie zamówień, zestawów prezentowych lub dzisiejszych smaków — odpowiadamy najszybciej jak się da.",
+    "details": {
+      "title": "Dane kontaktowe",
+      "addressK": "Adres",
+      "addressV": "ul. Świętego Tomasza 20, 31-020 Kraków",
+      "hoursK": "Godziny",
+      "hoursV": "Pon–Nd: 09:00–19:00",
+      "phoneK": "Telefon",
+      "emailK": "E-mail"
+    },
+    "badges": {
+      "b1": "Zamówienia",
+      "b2": "Na prezent",
+      "b3": "Dobór par"
+    },
+    "actions": {
+      "email": "Napisz e-mail",
+      "menu": "Zobacz menu"
+    },
+    "form": {
+      "title": "Wyślij wiadomość",
+      "note": "Podaj datę/godzinę, rozmiar pudełka (6/12) i nastrój smakowy: owocowo, kakaowo, kwiatowo lub orzechowo.",
+      "name": "Imię",
+      "namePh": "Twoje imię",
+      "email": "E-mail",
+      "emailPh": "nazwa@email.com",
+      "phone": "Telefon (opcjonalnie)",
+      "phonePh": "+48 …",
+      "topic": "Temat",
+      "topics": {
+        "preorder": "Zamówienie / odbiór",
+        "gift": "Pudełko prezentowe",
+        "event": "Event / większe zamówienie",
+        "question": "Pytanie"
+      },
+      "message": "Wiadomość",
+      "messagePh": "Co chcesz zamówić lub o co zapytać?",
+      "submit": "Wyślij",
+      "small": "Zero spamu. Użyjemy danych tylko, żeby odpisać.",
+      "success": "Twoje zgłoszenie zostało przyjęte. Nasz menedżer skontaktuje się z Tobą tak szybko, jak to możliwe."
+    }
+  },
+
+  "privacy": {
+    "title": "Polityka prywatności",
+
+    "who": {
+      "title": "Kim jesteśmy",
+      "p1": "Niniejsza polityka prywatności dotyczy kawiarni Macaroon Flavors Kraków, miejsca, w którym ręcznie przygotowujemy makaroniki i serwujemy kawę specialty.",
+      "p2": "Dokument wyjaśnia, w jaki sposób zbieramy, wykorzystujemy i chronimy dane osobowe użytkowników odwiedzających naszą stronę lub kontaktujących się z nami.",
+      "p3": "Korzystając z naszej strony, akceptujesz zasady opisane w tej polityce."
+    },
+
+    "data": {
+      "title": "1. Jakie dane zbieramy",
+      "intro": "Możemy zbierać następujące informacje:",
+      "li1": "Dane kontaktowe: imię, adres e-mail, numer telefonu oraz treść wiadomości.",
+      "li2": "Dane techniczne: adres IP, typ przeglądarki i odwiedzane podstrony.",
+      "li3": "Pliki cookies: używane w celu poprawnego działania strony i analizy ruchu."
+    },
+
+    "use": {
+      "title": "2. W jaki sposób wykorzystujemy dane",
+      "intro": "Zebrane dane wykorzystujemy, aby:",
+      "li1": "odpowiadać na zapytania i wiadomości;",
+      "li2": "realizować zamówienia oraz rezerwacje;",
+      "li3": "informować o ofercie, jeśli wyraziłeś na to zgodę;",
+      "li4": "ulepszać działanie strony;",
+      "li5": "zapewnić bezpieczeństwo serwisu."
+    },
+
+    "share": {
+      "title": "3. Udostępnianie danych",
+      "p1": "Nie sprzedajemy danych osobowych. Dane mogą być przekazywane wyłącznie w celach technicznych lub prawnych."
+    },
+
+    "security": {
+      "title": "4. Bezpieczeństwo danych",
+      "p1": "Stosujemy środki chroniące dane przed nieuprawnionym dostępem lub utratą."
+    },
+
+    "rights": {
+      "title": "5. Twoje prawa",
+      "intro": "Masz prawo do:",
+      "li1": "dostępu do danych;",
+      "li2": "ich poprawienia lub usunięcia;",
+      "li3": "ograniczenia przetwarzania;",
+      "li4": "złożenia skargi do organu nadzorczego."
+    },
+
+    "changes": {
+      "title": "6. Zmiany w polityce",
+      "p1": "Polityka prywatności może być aktualizowana. Aktualna wersja zawsze znajduje się na tej stronie."
+    },
+
+    "contact": {
+      "title": "7. Kontakt",
+      "p1": "Jeśli masz pytania dotyczące danych osobowych, skontaktuj się z nami.",
+      "addr1": "Macaroon Flavors Kraków",
+      "addr2": "ul. Świętego Tomasza 20, 31-020 Kraków",
+      "phone": "Telefon:"
+    }
+  },
+
+  "terms": {
+    "title": "Warunki korzystania z serwisu",
+
+    "intro": {
+      "p1": "Korzystając ze strony internetowej Macaroon Flavors Kraków, akceptujesz poniższe warunki korzystania z serwisu. Określają one zasady dostępu do treści, składania zamówień, kontaktu z nami oraz korzystania z informacji związanych z makaronikami i kawą specialty. Zachęcamy do uważnego zapoznania się z nimi — pomagają one korzystać z serwisu w przejrzysty i bezpieczny sposób.",
+      "p2": "Zastrzegamy sobie prawo do aktualizacji niniejszych warunków w przypadku zmian organizacyjnych, prawnych lub technicznych. Aktualna wersja dokumentu jest zawsze dostępna na tej stronie."
+    },
+
+    "s1": {
+      "title": "1. Akceptacja warunków",
+      "p1": "Wejście na stronę i dalsze z niej korzystanie oznacza, że zapoznałeś(-aś) się z treścią warunków i akceptujesz je w całości. Jeżeli nie zgadzasz się z którymkolwiek z punktów, prosimy o niekorzystanie z serwisu.",
+      "p2": "Informacje dotyczące przetwarzania danych osobowych znajdziesz w naszej Polityce prywatności."
+    },
+
+    "s2": {
+      "title": "2. Zasady korzystania ze strony",
+      "p1": "Zabronione jest wykorzystywanie strony w sposób niezgodny z prawem, naruszający dobre obyczaje lub mogący zaszkodzić wizerunkowi Macaroon Flavors Kraków, innym użytkownikom lub prawidłowemu działaniu serwisu.",
+      "p2": "Niedozwolone są próby nieautoryzowanego dostępu do systemów, wprowadzanie złośliwego oprogramowania, zakłócanie działania strony lub jej celowe przeciążanie.",
+      "p3": "W przypadku naruszeń zastrzegamy sobie prawo do ograniczenia lub zablokowania dostępu do serwisu."
+    },
+
+    "s3": {
+      "title": "3. Odpowiedzialność",
+      "p1": "Dokładamy starań, aby informacje publikowane na stronie były aktualne i rzetelne, jednak nie możemy zagwarantować ich całkowitej bezbłędności ani nieprzerwanej dostępności serwisu.",
+      "p2": "Macaroon Flavors Kraków nie ponosi odpowiedzialności za ewentualne szkody wynikające z korzystania ze strony, interpretacji treści lub decyzji podjętych na ich podstawie."
+    },
+
+    "s4": {
+      "title": "4. Zmiany w warunkach",
+      "p1": "Warunki korzystania z serwisu mogą być okresowo aktualizowane. Nowa wersja obowiązuje od momentu jej publikacji. Dalsze korzystanie ze strony oznacza akceptację wprowadzonych zmian."
+    },
+
+    "s5": {
+      "title": "5. Bezpieczeństwo i dane kontaktowe",
+      "p1": "W przypadku formularzy kontaktowych lub zapytań e-mailowych użytkownik odpowiada za poprawność przekazywanych danych. Prosimy o nieudostępnianie informacji wrażliwych osobom trzecim.",
+      "p2": "Nie ponosimy odpowiedzialności za skutki wynikające z podania nieprawidłowych lub niepełnych danych kontaktowych."
+    },
+
+    "s6": {
+      "title": "6. Prawo właściwe",
+      "p1": "Niniejsze warunki podlegają prawu polskiemu. Wszelkie spory wynikające z korzystania z serwisu będą rozpatrywane przez właściwe sądy na terytorium Rzeczypospolitej Polskiej."
+    },
+
+    "s7": {
+      "title": "7. Kontakt",
+      "p1": "W razie pytań dotyczących warunków korzystania z serwisu zapraszamy do kontaktu:"
+    }
+  },
+
+  "cookiesPolicy": {
+    "title": "Polityka cookies",
+    "intro": {
+      "p1": "Niniejsza polityka wyjaśnia, w jaki sposób strona Macaroon Flavors Kraków wykorzystuje pliki cookies oraz podobne technologie w celu zapewnienia sprawnego działania serwisu, wygodnego przeglądania menu oraz lepszego doświadczenia użytkownika. Korzystając z domeny macaroonflavorskrakow.com, wyrażasz zgodę na użycie cookies zgodnie z poniższymi zasadami.",
+      "p2": "Cookies pomagają zapamiętać wybrane ustawienia, usprawniają nawigację i pozwalają nam lepiej dopasować treści do potrzeb odwiedzających. W każdej chwili możesz ograniczyć lub wyłączyć cookies w ustawieniach swojej przeglądarki, jednak niektóre funkcje strony mogą wtedy działać w ograniczonym zakresie."
+    },
+    "s1": {
+      "title": "1. Czym są pliki cookies?",
+      "p1": "Cookies to niewielkie pliki tekstowe zapisywane na Twoim urządzeniu podczas odwiedzania strony internetowej. Zawierają one informacje, które umożliwiają poprawne działanie serwisu i ułatwiają kolejne wizyty.",
+      "p2": "Cookies mogą być zapisywane bezpośrednio przez naszą stronę (cookies własne) lub przez zewnętrzne narzędzia, takie jak systemy analityczne czy serwisy społecznościowe."
+    },
+    "s2": {
+      "title": "2. Rodzaje cookies, które stosujemy",
+      "p1": "Na stronie Macaroon Flavors Kraków stosujemy następujące typy cookies:",
+      "l1": "Cookies niezbędne – zapewniają prawidłowe działanie strony, formularzy kontaktowych oraz podstawowych funkcji technicznych.",
+      "l2": "Cookies funkcjonalne – zapamiętują wybrane ustawienia, takie jak język strony lub preferencje nawigacyjne.",
+      "l3": "Cookies analityczne – pomagają nam zrozumieć, jak użytkownicy korzystają ze strony, aby ją stale ulepszać.",
+      "l4": "Cookies statystyczne i rekomendacyjne – umożliwiają lepsze dopasowanie treści, informacji o ofercie i komunikacji.",
+      "l5": "Cookies serwisów zewnętrznych – pochodzą od podmiotów trzecich, np. map, mediów społecznościowych lub osadzonych treści."
+    },
+    "s3": {
+      "title": "3. Dlaczego używamy cookies?",
+      "l1": "zapewnić poprawne działanie strony i jej stabilność,",
+      "l2": "ułatwić przeglądanie menu i treści informacyjnych,",
+      "l3": "zapamiętać preferencje użytkowników,",
+      "l4": "analizować ruch na stronie i poprawiać jej strukturę,",
+      "l5": "lepiej dopasować komunikację i rekomendacje."
+    },
+    "s4": {
+      "title": "4. Zarządzanie cookies",
+      "p1": "Użytkownik może samodzielnie zarządzać cookies poprzez ustawienia swojej przeglądarki internetowej – blokować je, usuwać lub ustawić powiadomienia o ich zapisywaniu.",
+      "p2": "Ograniczenie stosowania cookies niezbędnych może wpłynąć na poprawne działanie niektórych elementów strony, takich jak formularze czy wyświetlanie treści multimedialnych."
+    },
+    "s5": {
+      "title": "5. Cookies stron trzecich",
+      "p1": "Niektóre narzędzia zewnętrzne wykorzystywane na stronie mogą zapisywać własne cookies. Nie mamy bezpośredniej kontroli nad ich działaniem, dlatego zalecamy zapoznanie się z politykami prywatności tych usług."
+    },
+    "s6": {
+      "title": "6. Zmiany w polityce cookies",
+      "p1": "Zastrzegamy sobie prawo do aktualizacji niniejszej polityki cookies. Aktualna wersja dokumentu będzie zawsze dostępna na tej stronie."
+    },
+    "s7": {
+      "title": "7. Kontakt",
+      "p1": "W przypadku pytań dotyczących polityki cookies zapraszamy do kontaktu:"
+    }
+  }
+}

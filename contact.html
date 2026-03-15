@@ -1,0 +1,615 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>
+      Kontakt | Macaroon Flavors Kraków – makaroniki, kawa specialty i
+      zamówienia
+    </title>
+    <meta
+      name="description"
+      content="Masz pytanie o nasze makaroniki, kawę specialty lub chcesz złożyć zamówienie na prezent albo event? Skontaktuj się z Macaroon Flavors Kraków. Odpowiemy, doradzimy smaki i pomożemy dobrać idealny zestaw — szybko i po ludzku."
+    />
+    <link rel="icon" href="images/favicon.png" />
+    <link rel="stylesheet" href="css/styles.css" />
+  </head>
+
+  <body>
+    <div class="layout">
+      <header class="header" id="top">
+        <div class="header__inner">
+          <a
+            class="header__brand"
+            href="/"
+            aria-label="Macaroon Flavors Kraków"
+          >
+            <img src="images/logo.webp" alt="" />
+          </a>
+
+          <nav class="nav nav--desktop" aria-label="Primary">
+            <a class="nav__link" href="menu.html" data-i18n="nav.menu">Menu</a>
+            <a class="nav__link" href="about.html" data-i18n="nav.about"
+              >About</a
+            >
+            <a class="nav__link" href="gallery.html" data-i18n="nav.gallery"
+              >Gallery</a
+            >
+            <a class="nav__link" href="contact.html" data-i18n="nav.contact"
+              >Contact</a
+            >
+          </nav>
+
+          <div class="header__actions">
+            <div class="lang" role="group" aria-label="Language switch">
+              <button
+                class="lang__btn"
+                type="button"
+                data-lang="en"
+                aria-pressed="false"
+              >
+                EN
+              </button>
+              <button
+                class="lang__btn"
+                type="button"
+                data-lang="pl"
+                aria-pressed="false"
+              >
+                PL
+              </button>
+            </div>
+
+            <button
+              class="burger"
+              type="button"
+              aria-label="Open menu"
+              aria-controls="mobileMenu"
+              aria-expanded="false"
+            >
+              <span class="burger__bar"></span>
+              <span class="burger__bar"></span>
+              <span class="burger__bar"></span>
+            </button>
+          </div>
+        </div>
+      </header>
+      <div class="mnav" id="mobileMenu" hidden>
+        <div class="mnav__overlay" data-close="true"></div>
+
+        <div
+          class="mnav__panel"
+          role="dialog"
+          aria-modal="true"
+          aria-label="Mobile menu"
+        >
+          <div class="mnav__top">
+            <span class="mnav__title" data-i18n="nav.title">Navigation</span>
+            <button
+              class="mnav__close"
+              type="button"
+              aria-label="Close menu"
+              data-close="true"
+            >
+              ✕
+            </button>
+          </div>
+
+          <nav class="mnav__links" aria-label="Mobile primary">
+            <a class="mnav__link" href="menu.html" data-i18n="nav.menu">Menu</a>
+            <a class="mnav__link" href="about.html" data-i18n="nav.about"
+              >About</a
+            >
+            <a class="mnav__link" href="gallery.html" data-i18n="nav.gallery"
+              >Gallery</a
+            >
+            <a class="mnav__link" href="contact.html" data-i18n="nav.contact"
+              >Contact</a
+            >
+          </nav>
+
+          <div class="mnav__langs" aria-label="Language switch in mobile menu">
+            <button class="mnav__langBtn" type="button" data-lang="en">
+              EN
+            </button>
+            <button class="mnav__langBtn" type="button" data-lang="pl">
+              PL
+            </button>
+          </div>
+        </div>
+      </div>
+      <main class="main">
+        <section class="section contactSec" id="contact" aria-label="Contact">
+          <div class="container">
+            <header class="section__head">
+              <div>
+                <h2 class="h2" data-i18n="contactPage.title">Contact</h2>
+                <p class="lead" data-i18n="contactPage.subtitle">
+                  Write to us about preorders, gift boxes or today’s flavors —
+                  we reply as fast as we can.
+                </p>
+              </div>
+            </header>
+
+            <div class="contactGrid">
+              <aside class="contactCard" aria-label="Contact details">
+                <h3 class="h3" data-i18n="contactPage.details.title">
+                  Details
+                </h3>
+
+                <div class="cKV">
+                  <div class="cKV__k" data-i18n="contactPage.details.addressK">
+                    Address
+                  </div>
+                  <div class="cKV__v" data-i18n="contactPage.details.addressV">
+                    ul. Świętego Tomasza 20, 31-020 Kraków
+                  </div>
+                </div>
+
+                <div class="cKV">
+                  <div class="cKV__k" data-i18n="contactPage.details.hoursK">
+                    Hours
+                  </div>
+                  <div class="cKV__v" data-i18n="contactPage.details.hoursV">
+                    Mon–Sun: 09:00–19:00
+                  </div>
+                </div>
+
+                <div class="cKV">
+                  <div class="cKV__k" data-i18n="contactPage.details.phoneK">
+                    Phone
+                  </div>
+                  <div class="cKV__v">
+                    <a class="link" href="tel:+48661296261">+48 661-296-261</a>
+                  </div>
+                </div>
+
+                <div class="cKV">
+                  <div class="cKV__k" data-i18n="contactPage.details.emailK">
+                    Email
+                  </div>
+                  <div class="cKV__v">
+                    <a class="link" href="mailto:info@macaroonflavorskrakow.com"
+                      >info@macaroonflavorskrakow.com</a
+                    >
+                  </div>
+                </div>
+
+                <div class="cBadges" aria-label="Quick notes">
+                  <span class="cBadge" data-i18n="contactPage.badges.b1"
+                    >Preorder</span
+                  >
+                  <span class="cBadge" data-i18n="contactPage.badges.b2"
+                    >Gift-ready</span
+                  >
+                  <span class="cBadge" data-i18n="contactPage.badges.b3"
+                    >Pairing help</span
+                  >
+                </div>
+
+                <div class="cActions">
+                  <a
+                    class="btn btn--primary btn--sm"
+                    href="mailto:info@macaroonflavorskrakow.com"
+                    data-i18n="contactPage.actions.email"
+                    >Email us</a
+                  >
+                  <a
+                    class="btn btn--secondary btn--sm"
+                    href="menu.html#menu-list"
+                    data-i18n="contactPage.actions.menu"
+                    >See menu</a
+                  >
+                </div>
+              </aside>
+
+              <div class="contactMain">
+                <div class="contactMain__top">
+                  <h3 class="h3" data-i18n="contactPage.form.title">
+                    Send a message
+                  </h3>
+                  <p class="p" data-i18n="contactPage.form.note">
+                    Tell us the date/time, box size (6/12), and the mood you
+                    like: fruity, cocoa, floral, nutty.
+                  </p>
+                </div>
+
+                <form class="cForm" id="contactForm" novalidate>
+                  <div class="cRow">
+                    <label
+                      class="cLabel"
+                      for="cName"
+                      data-i18n="contactPage.form.name"
+                      >Name</label
+                    >
+                    <input
+                      class="cInput"
+                      id="cName"
+                      name="name"
+                      type="text"
+                      autocomplete="name"
+                      required
+                      data-i18n-placeholder="contactPage.form.namePh"
+                      placeholder="Your name"
+                    />
+                  </div>
+
+                  <div class="cRow cRow--2">
+                    <div>
+                      <label
+                        class="cLabel"
+                        for="cEmail"
+                        data-i18n="contactPage.form.email"
+                        >Email</label
+                      >
+                      <input
+                        class="cInput"
+                        id="cEmail"
+                        name="email"
+                        type="email"
+                        autocomplete="email"
+                        required
+                        data-i18n-placeholder="contactPage.form.emailPh"
+                        placeholder="name@email.com"
+                      />
+                    </div>
+                    <div>
+                      <label
+                        class="cLabel"
+                        for="cPhone"
+                        data-i18n="contactPage.form.phone"
+                        >Phone (optional)</label
+                      >
+                      <input
+                        class="cInput"
+                        id="cPhone"
+                        name="phone"
+                        type="tel"
+                        autocomplete="tel"
+                        data-i18n-placeholder="contactPage.form.phonePh"
+                        placeholder="+48 …"
+                      />
+                    </div>
+                  </div>
+
+                  <div class="cRow">
+                    <label
+                      class="cLabel"
+                      for="cTopic"
+                      data-i18n="contactPage.form.topic"
+                      >Topic</label
+                    >
+                    <select class="cSelect" id="cTopic" name="topic">
+                      <option
+                        value="preorder"
+                        data-i18n="contactPage.form.topics.preorder"
+                      >
+                        Preorder / pickup
+                      </option>
+                      <option
+                        value="gift"
+                        data-i18n="contactPage.form.topics.gift"
+                      >
+                        Gift box
+                      </option>
+                      <option
+                        value="event"
+                        data-i18n="contactPage.form.topics.event"
+                      >
+                        Event / bigger order
+                      </option>
+                      <option
+                        value="question"
+                        data-i18n="contactPage.form.topics.question"
+                      >
+                        Just a question
+                      </option>
+                    </select>
+                  </div>
+
+                  <div class="cRow">
+                    <label
+                      class="cLabel"
+                      for="cMsg"
+                      data-i18n="contactPage.form.message"
+                      >Message</label
+                    >
+                    <textarea
+                      class="cTextarea"
+                      id="cMsg"
+                      name="message"
+                      rows="5"
+                      required
+                      data-i18n-placeholder="contactPage.form.messagePh"
+                      placeholder="What would you like to order / ask?"
+                    ></textarea>
+                  </div>
+
+                  <div class="cSubmit">
+                    <button
+                      class="btn btn--primary"
+                      type="submit"
+                      id="contactSubmit"
+                      data-i18n="contactPage.form.submit"
+                    >
+                      Send
+                    </button>
+
+                    <p class="cSmall" data-i18n="contactPage.form.small">
+                      We don’t spam. We only use your details to reply.
+                    </p>
+                  </div>
+
+                  <div
+                    class="cSuccess"
+                    id="contactSuccess"
+                    hidden
+                    role="status"
+                    aria-live="polite"
+                  >
+                    <div class="cSuccess__icon" aria-hidden="true">✅</div>
+                    <div
+                      class="cSuccess__text"
+                      data-i18n="contactPage.form.success"
+                    >
+                      Your request has been received. Our manager will contact
+                      you as soon as possible.
+                    </div>
+                  </div>
+                </form>
+
+                <div class="cMapWrap" aria-label="Map">
+                  <iframe
+                    class="cMap"
+                    src="https://www.google.com/maps?q=ul.%20%C5%9Awi%C4%99tego%20Tomasza%2020%2C%2031-020%20Krak%C3%B3w&output=embed"
+                    loading="lazy"
+                    referrerpolicy="no-referrer-when-downgrade"
+                    allowfullscreen
+                    title="Macaroon Flavors Kraków map"
+                  ></iframe>
+                </div>
+              </div>
+            </div>
+          </div>
+        </section>
+      </main>
+      <footer class="footer">
+        <div class="footer__inner container">
+          <div class="footer__col footer__brand">
+            <div class="footer__logo">
+              <img src="images/logo.webp" alt="Macaroon Flavors Kraków" />
+            </div>
+            <p class="footer__tagline" data-i18n="footer.tagline">
+              Handcrafted macarons & specialty coffee.<br />
+              Sweet moments in the heart of Kraków.
+            </p>
+          </div>
+
+          <div class="footer__col">
+            <h4 class="footer__title" data-i18n="footer.nav.title">
+              Navigation
+            </h4>
+            <ul class="footer__list">
+              <li><a href="menu.html" data-i18n="nav.menu">Menu</a></li>
+              <li><a href="about.html" data-i18n="nav.about">About</a></li>
+              <li>
+                <a href="gallery.html" data-i18n="nav.gallery">Gallery</a>
+              </li>
+              <li>
+                <a href="contact.html" data-i18n="nav.contact">Contact</a>
+              </li>
+            </ul>
+          </div>
+
+          <div class="footer__col">
+            <h4 class="footer__title" data-i18n="footer.contact.title">
+              Contact
+            </h4>
+            <ul class="footer__list">
+              <li>ul. Świętego Tomasza 20</li>
+              <li>31-020 Kraków, Poland</li>
+              <li>
+                <a href="tel:+48661296261">+48 661-296-261</a>
+              </li>
+              <li>
+                <a href="mailto:info@macaroonflavorskrakow.com">
+                  info@macaroonflavorskrakow.com
+                </a>
+              </li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="footer__bottom">
+          <p>© <span id="year"></span> Macaroon Flavors Kraków</p>
+
+          <ul class="footer__legal">
+            <li>
+              <a href="privacy.html" data-i18n="footer.privacy"
+                >Privacy policy</a
+              >
+            </li>
+            <li><a href="terms.html" data-i18n="footer.terms">Terms</a></li>
+            <li>
+              <a href="cookies.html" data-i18n="footer.cookies">Cookies</a>
+            </li>
+          </ul>
+        </div>
+      </footer>
+    </div>
+
+    <script>
+      ;(() => {
+        const STORAGE_KEY = 'mf_lang'
+        const SUPPORTED = ['en', 'pl']
+
+        const burger = document.querySelector('.burger')
+        const mnav = document.querySelector('.mnav')
+        const closeTargets = () =>
+          mnav?.querySelectorAll("[data-close='true']") || []
+        const mobileLinks = () => mnav?.querySelectorAll('.mnav__link') || []
+
+        const langBtns = document.querySelectorAll('[data-lang]')
+        const desktopLangBtns = document.querySelectorAll('.lang__btn')
+
+        function setBurgerExpanded(expanded) {
+          burger?.setAttribute('aria-expanded', String(expanded))
+          burger?.setAttribute(
+            'aria-label',
+            expanded ? 'Close menu' : 'Open menu',
+          )
+        }
+
+        function openMenu() {
+          if (!mnav) return
+          mnav.hidden = false
+          document.body.style.overflow = 'hidden'
+          setBurgerExpanded(true)
+        }
+
+        function closeMenu() {
+          if (!mnav) return
+          mnav.hidden = true
+          document.body.style.overflow = ''
+          setBurgerExpanded(false)
+        }
+
+        function smoothScrollTo(hash) {
+          const id = hash?.replace('#', '')
+          const el = id ? document.getElementById(id) : null
+          if (!el) return
+
+          const header = document.querySelector('.header')
+          const offset = header ? header.offsetHeight + 8 : 80
+          const top =
+            el.getBoundingClientRect().top + window.pageYOffset - offset
+
+          window.scrollTo({ top, behavior: 'smooth' })
+        }
+
+        async function loadTranslations(lang) {
+          const safeLang = SUPPORTED.includes(lang) ? lang : 'pl'
+          const res = await fetch(`i18n/${safeLang}.json`, {
+            cache: 'no-store',
+          })
+          if (!res.ok) throw new Error('Translation file not found')
+          return res.json()
+        }
+
+        function applyTranslations(dict) {
+          document.documentElement.setAttribute('lang', dict.__lang || 'pl')
+
+          document.querySelectorAll('[data-i18n]').forEach((node) => {
+            const key = node.getAttribute('data-i18n')
+            const value = key
+              .split('.')
+              .reduce((acc, part) => acc?.[part], dict)
+            if (typeof value === 'string') node.textContent = value
+          })
+        }
+
+        function updateLangUI(lang) {
+          desktopLangBtns.forEach((btn) => {
+            btn.setAttribute('aria-pressed', String(btn.dataset.lang === lang))
+          })
+        }
+
+        async function setLanguage(lang) {
+          const safeLang = SUPPORTED.includes(lang) ? lang : 'pl'
+          localStorage.setItem(STORAGE_KEY, safeLang)
+
+          try {
+            const dict = await loadTranslations(safeLang)
+            dict.__lang = safeLang
+            applyTranslations(dict)
+            updateLangUI(safeLang)
+          } catch (e) {
+            console.warn('i18n error:', e)
+          }
+        }
+
+        const saved = localStorage.getItem(STORAGE_KEY)
+        const initialLang = SUPPORTED.includes(saved) ? saved : 'pl'
+        setLanguage(initialLang)
+
+        burger?.addEventListener('click', () => {
+          if (!mnav) return
+          mnav.hidden ? openMenu() : closeMenu()
+        })
+
+        closeTargets().forEach((el) => el.addEventListener('click', closeMenu))
+
+        document.addEventListener('keydown', (e) => {
+          if (e.key === 'Escape' && mnav && !mnav.hidden) closeMenu()
+        })
+
+        ;[...document.querySelectorAll('a[href^="#"]')].forEach((a) => {
+          a.addEventListener('click', (e) => {
+            const href = a.getAttribute('href')
+            if (!href || href === '#') return
+
+            e.preventDefault()
+            closeMenu()
+            smoothScrollTo(href)
+            history.pushState(null, '', href)
+          })
+        })
+
+        langBtns.forEach((btn) => {
+          btn.addEventListener('click', async () => {
+            const lang = btn.dataset.lang
+            await setLanguage(lang)
+          })
+        })
+      })()
+    </script>
+
+    <script>
+      ;(() => {
+        const form = document.getElementById('contactForm')
+        const success = document.getElementById('contactSuccess')
+        const submit = document.getElementById('contactSubmit')
+
+        if (!form || !success) return
+
+        form.addEventListener('submit', (e) => {
+          e.preventDefault()
+
+          const required = form.querySelectorAll('[required]')
+          let ok = true
+          required.forEach((el) => {
+            if (!String(el.value || '').trim()) ok = false
+          })
+
+          if (!ok) {
+            required.forEach((el) => {
+              if (!String(el.value || '').trim())
+                el.style.borderColor = 'rgba(220, 38, 38, .55)'
+              else el.style.borderColor = 'rgba(0,0,0,.12)'
+            })
+            return
+          }
+
+          success.hidden = false
+          success.scrollIntoView({
+            behavior: 'smooth',
+            block: 'nearest',
+          })
+
+          if (submit) {
+            submit.disabled = true
+            setTimeout(() => (submit.disabled = false), 1200)
+          }
+
+          form.reset()
+
+          setTimeout(() => {
+            success.hidden = true
+          }, 6000)
+        })
+      })()
+    </script>
+    <script src="js/index.js"></script>
+  </body>
+</html>

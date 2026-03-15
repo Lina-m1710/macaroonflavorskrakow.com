@@ -1,0 +1,986 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Galeria Macaroon Flavors Kraków – makaroniki, kawa specialty i detale, które tworzą klimat</title>
+    <meta name="description"
+        content="Galeria Macaroon Flavors Kraków to wizualna opowieść o smaku, kolorze i atmosferze naszej kawiarni. Zobacz ręcznie robione makaroniki, kawę specialty w różnych odsłonach oraz detale wnętrza, które budują spokojny rytm miejsca. To chwile uchwycone między ugryzieniem a łykiem – dokładnie takie, jakie lubimy najbardziej.">
+    <link rel="icon" href="images/favicon.png">
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+
+<body>
+    <div class="layout">
+        <header class="header" id="top">
+            <div class="header__inner">
+                <a class="header__brand" href="/" aria-label="Macaroon Flavors Kraków">
+                    <img src="images/logo.webp" alt="">
+                </a>
+
+                <nav class="nav nav--desktop" aria-label="Primary">
+                    <a class="nav__link" href="menu.html" data-i18n="nav.menu">Menu</a>
+                    <a class="nav__link" href="about.html" data-i18n="nav.about">About</a>
+                    <a class="nav__link" href="gallery.html" data-i18n="nav.gallery">Gallery</a>
+                    <a class="nav__link" href="contact.html" data-i18n="nav.contact">Contact</a>
+                </nav>
+
+                <div class="header__actions">
+                    <div class="lang" role="group" aria-label="Language switch">
+                        <button class="lang__btn" type="button" data-lang="en" aria-pressed="false">EN</button>
+                        <button class="lang__btn" type="button" data-lang="pl" aria-pressed="false">PL</button>
+                    </div>
+
+                    <button class="burger" type="button" aria-label="Open menu" aria-controls="mobileMenu"
+                        aria-expanded="false">
+                        <span class="burger__bar"></span>
+                        <span class="burger__bar"></span>
+                        <span class="burger__bar"></span>
+                    </button>
+                </div>
+            </div>
+
+
+
+        </header>
+        <div class="mnav" id="mobileMenu" hidden>
+            <div class="mnav__overlay" data-close="true"></div>
+
+            <div class="mnav__panel" role="dialog" aria-modal="true" aria-label="Mobile menu">
+                <div class="mnav__top">
+                    <span class="mnav__title" data-i18n="nav.title">Navigation</span>
+                    <button class="mnav__close" type="button" aria-label="Close menu" data-close="true">✕</button>
+                </div>
+
+                <nav class="mnav__links" aria-label="Mobile primary">
+                    <a class="mnav__link" href="menu.html" data-i18n="nav.menu">Menu</a>
+                    <a class="mnav__link" href="about.html" data-i18n="nav.about">About</a>
+                    <a class="mnav__link" href="gallery.html" data-i18n="nav.gallery">Gallery</a>
+                    <a class="mnav__link" href="contact.html" data-i18n="nav.contact">Contact</a>
+                </nav>
+
+                <div class="mnav__langs" aria-label="Language switch in mobile menu">
+                    <button class="mnav__langBtn" type="button" data-lang="en">EN</button>
+                    <button class="mnav__langBtn" type="button" data-lang="pl">PL</button>
+                </div>
+            </div>
+        </div>
+        <main class="main">
+
+
+            <section class="gHero" aria-label="Gallery hero">
+                <div class="gHero__bg" aria-hidden="true">
+                    <div class="gHero__blob gHero__blob--1"></div>
+                    <div class="gHero__blob gHero__blob--2"></div>
+                    <div class="gHero__grid"></div>
+                </div>
+
+                <div class="container gHero__inner">
+                    <div class="gHero__content">
+                        <div class="gHero__kicker">
+                            <span class="gHero__dot" aria-hidden="true"></span>
+                            <span data-i18n="galleryPage.hero.kicker">Gallery • Macarons & Specialty Coffee</span>
+                        </div>
+
+                        <h1 class="gHero__title" data-i18n="galleryPage.hero.title">Colors you can taste.</h1>
+
+                        <p class="gHero__lead" data-i18n="galleryPage.hero.lead">
+                            This page is a visual menu: macarons in small batches, coffee moments, and the cozy details
+                            that make Kraków
+                            slow down for a second.
+                        </p>
+
+                        <div class="gHero__actions">
+                            <a class="btn btn--primary" href="#gGallery" data-i18n="galleryPage.hero.cta1">Open
+                                gallery</a>
+                            <a class="btn btn--secondary" href="#gPairing" data-i18n="galleryPage.hero.cta2">Find your
+                                pairing mood</a>
+                        </div>
+
+                        <div class="gHero__mini" aria-label="Mini stats">
+                            <div class="gMini">
+                                <div class="gMini__n">6</div>
+                                <div class="gMini__t" data-i18n="galleryPage.hero.mini.m1">moments</div>
+                            </div>
+                            <div class="gMini">
+                                <div class="gMini__n">4</div>
+                                <div class="gMini__t" data-i18n="galleryPage.hero.mini.m2">moods</div>
+                            </div>
+                            <div class="gMini">
+                                <div class="gMini__n">∞</div>
+                                <div class="gMini__t" data-i18n="galleryPage.hero.mini.m3">pairings</div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="gHero__visual" aria-label="Featured gallery shot">
+                        <figure class="gShot">
+                            <img src="images/gallery-hero.webp" alt="" loading="eager">
+                            <figcaption class="gShot__cap" data-i18n="galleryPage.hero.tip">
+                                Tip: fruity macaron + filter coffee = clean, light finish.
+                            </figcaption>
+                        </figure>
+
+                        <div class="gBadges" aria-hidden="true">
+                            <div class="gBadge" data-i18n="galleryPage.hero.badges.b1">Handmade</div>
+                            <div class="gBadge" data-i18n="galleryPage.hero.badges.b2">Small batches</div>
+                            <div class="gBadge" data-i18n="galleryPage.hero.badges.b3">Photo-friendly</div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+  
+            <section class="section" aria-label="How to use gallery">
+                <div class="container">
+                    <div class="gGuide">
+                        <header class="gGuide__head">
+                            <h2 class="h2" data-i18n="galleryPage.guide.title">How to use this gallery</h2>
+                            <p class="lead" data-i18n="galleryPage.guide.subtitle">Not just pretty photos — a quick way
+                                to choose what you’ll actually enjoy.</p>
+                        </header>
+
+                        <div class="gGuide__grid">
+                            <article class="gGuideCard">
+                                <div class="gGuideCard__icon" aria-hidden="true">🎯</div>
+                                <h3 class="h3" data-i18n="galleryPage.guide.c1.t">Pick a mood</h3>
+                                <p class="p" data-i18n="galleryPage.guide.c1.d">
+                                    Fruity, cocoa, floral, nutty — each mood suggests a flavor profile and a coffee
+                                    match.
+                                </p>
+                            </article>
+
+                            <article class="gGuideCard">
+                                <div class="gGuideCard__icon" aria-hidden="true">🧠</div>
+                                <h3 class="h3" data-i18n="galleryPage.guide.c2.t">Read the notes</h3>
+                                <p class="p" data-i18n="galleryPage.guide.c2.d">
+                                    Each photo card includes tasting notes + “best with” coffee. Use it like a mini
+                                    tasting map.
+                                </p>
+                            </article>
+
+                            <article class="gGuideCard">
+                                <div class="gGuideCard__icon" aria-hidden="true">📸</div>
+                                <h3 class="h3" data-i18n="galleryPage.guide.c3.t">Open in lightbox</h3>
+                                <p class="p" data-i18n="galleryPage.guide.c3.d">
+                                    Tap a photo to zoom. Keyboard friendly: ← → to navigate, Esc to close.
+                                </p>
+                            </article>
+
+                            <article class="gGuideCard">
+                                <div class="gGuideCard__icon" aria-hidden="true">🎁</div>
+                                <h3 class="h3" data-i18n="galleryPage.guide.c4.t">Save gift ideas</h3>
+                                <p class="p" data-i18n="galleryPage.guide.c4.d">
+                                    Boxes are “gift-ready”. If you see a set you like — preorder it with a note +
+                                    ribbon.
+                                </p>
+                            </article>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+ 
+            <section class="section section--alt" id="gPairing" aria-label="Pairing mood selector">
+                <div class="container">
+                    <div class="gPair">
+                        <header class="gPair__head">
+                            <h2 class="h2" data-i18n="galleryPage.pair.title">Pairing mood selector</h2>
+                            <p class="lead" data-i18n="galleryPage.pair.subtitle">
+                                Click a mood — we’ll show a recommended photo set + best coffee style. It’s quick, and
+                                surprisingly accurate.
+                            </p>
+                        </header>
+
+                        <div class="gPair__grid">
+                            <div class="gPair__left" role="tablist" aria-label="Moods">
+                                <button class="gMood is-active" type="button" data-mood="fruity" aria-selected="true"
+                                    role="tab">
+                                    <span class="gMood__icon" aria-hidden="true">🍓</span>
+                                    <span class="gMood__t" data-i18n="galleryPage.pair.moods.fruity.t">Fruity</span>
+                                    <span class="gMood__s" data-i18n="galleryPage.pair.moods.fruity.s">light •
+                                        fresh</span>
+                                </button>
+
+                                <button class="gMood" type="button" data-mood="cocoa" aria-selected="false" role="tab">
+                                    <span class="gMood__icon" aria-hidden="true">🍫</span>
+                                    <span class="gMood__t" data-i18n="galleryPage.pair.moods.cocoa.t">Cocoa</span>
+                                    <span class="gMood__s" data-i18n="galleryPage.pair.moods.cocoa.s">deep •
+                                        dessert</span>
+                                </button>
+
+                                <button class="gMood" type="button" data-mood="floral" aria-selected="false" role="tab">
+                                    <span class="gMood__icon" aria-hidden="true">🌸</span>
+                                    <span class="gMood__t" data-i18n="galleryPage.pair.moods.floral.t">Floral</span>
+                                    <span class="gMood__s" data-i18n="galleryPage.pair.moods.floral.s">soft •
+                                        elegant</span>
+                                </button>
+
+                                <button class="gMood" type="button" data-mood="nutty" aria-selected="false" role="tab">
+                                    <span class="gMood__icon" aria-hidden="true">🥜</span>
+                                    <span class="gMood__t" data-i18n="galleryPage.pair.moods.nutty.t">Nutty</span>
+                                    <span class="gMood__s" data-i18n="galleryPage.pair.moods.nutty.s">creamy •
+                                        warm</span>
+                                </button>
+                            </div>
+
+                            <div class="gPair__right" role="tabpanel" aria-label="Mood details">
+                                <div class="gPanel" id="gPanel">
+                                    <div class="gPanel__top">
+                                        <div class="gPanel__badge" id="gBadge">Fruity</div>
+                                        <div class="gPanel__title" id="gTitle" data-i18n="galleryPage.pair.panel.title">
+                                            Fruity mood</div>
+                                        <p class="gPanel__desc" id="gDesc" data-i18n="galleryPage.pair.panel.desc">
+                                            Bright centers love clarity — filter and iced styles make sweetness feel
+                                            lighter and the finish clean.
+                                        </p>
+                                    </div>
+
+                                    <div class="gPanel__cols">
+                                        <div class="gPanel__box">
+                                            <div class="gPanel__k" data-i18n="galleryPage.pair.panel.k1">Look for</div>
+                                            <div class="gPanel__v" id="gLook">raspberry • citrus • currant</div>
+                                        </div>
+                                        <div class="gPanel__box">
+                                            <div class="gPanel__k" data-i18n="galleryPage.pair.panel.k2">Best coffee
+                                            </div>
+                                            <div class="gPanel__v" id="gCoffee">filter • iced americano</div>
+                                        </div>
+                                        <div class="gPanel__box">
+                                            <div class="gPanel__k" data-i18n="galleryPage.pair.panel.k3">Why it works
+                                            </div>
+                                            <div class="gPanel__v" id="gWhy">acidity + fruit = “clean finish”</div>
+                                        </div>
+                                    </div>
+
+                                    <div class="gPanel__cta">
+                                        <a class="btn btn--primary btn--sm" href="menu.html#menu-list"
+                                            data-i18n="galleryPage.pair.panel.cta1">Browse menu</a>
+                                        <a class="btn btn--secondary btn--sm" href="contact.html"
+                                            data-i18n="galleryPage.pair.panel.cta2">Ask barista</a>
+                                    </div>
+                                </div>
+
+                                <div class="gHint">
+                                    <div class="gHint__icon" aria-hidden="true">💡</div>
+                                    <div class="gHint__text" data-i18n="galleryPage.pair.hint">
+                                        If you’re not sure: start with fruity + filter. It’s the safest “wow” combo.
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+ 
+            <section class="section" id="gGallery" aria-label="Gallery grid">
+                <div class="container">
+                    <header class="section__head">
+                        <div>
+                            <h2 class="h2" data-i18n="galleryPage.grid.title">Gallery</h2>
+                            <p class="lead" data-i18n="galleryPage.grid.subtitle">Filter by category, mood, and “best
+                                with” coffee — then open any photo for details.</p>
+                        </div>
+
+                        <div class="gTools">
+                            <div class="gSearch">
+                                <input class="gSearch__input" id="gSearch" type="search"
+                                    data-i18n-placeholder="galleryPage.grid.searchPh"
+                                    placeholder="Search… (e.g. pistachio, ribbon)">
+                                <span class="gSearch__icon" aria-hidden="true">⌕</span>
+                            </div>
+
+                            <button class="pill" type="button" id="gReset">
+                                <span class="pill__dot" aria-hidden="true"></span>
+                                <span data-i18n="galleryPage.grid.reset">Reset</span>
+                            </button>
+                        </div>
+                    </header>
+
+                    <div class="gWrap">
+                        <aside class="gFilters" aria-label="Gallery filters">
+                            <div class="gFilters__box">
+                                <div class="gFilters__title" data-i18n="galleryPage.filters.title">Filters</div>
+
+                                <div class="gFilters__group">
+                                    <div class="gFilters__k" data-i18n="galleryPage.filters.cat">Category</div>
+                                    <div class="gChips" data-filter="cat">
+                                        <button class="gChip is-active" type="button" data-value="all"
+                                            data-i18n="galleryPage.filters.all">All</button>
+                                        <button class="gChip" type="button" data-value="macarons"
+                                            data-i18n="galleryPage.filters.macarons">Macarons</button>
+                                        <button class="gChip" type="button" data-value="coffee"
+                                            data-i18n="galleryPage.filters.coffee">Coffee</button>
+                                        <button class="gChip" type="button" data-value="boxes"
+                                            data-i18n="galleryPage.filters.boxes">Gift boxes</button>
+                                        <button class="gChip" type="button" data-value="space"
+                                            data-i18n="galleryPage.filters.space">Space</button>
+                                    </div>
+                                </div>
+
+                                <div class="gFilters__group">
+                                    <div class="gFilters__k" data-i18n="galleryPage.filters.mood">Mood</div>
+                                    <div class="gChips" data-filter="mood">
+                                        <button class="gChip is-active" type="button" data-value="all"
+                                            data-i18n="galleryPage.filters.all">All</button>
+                                        <button class="gChip" type="button" data-value="fruity"
+                                            data-i18n="galleryPage.filters.fruity">Fruity</button>
+                                        <button class="gChip" type="button" data-value="cocoa"
+                                            data-i18n="galleryPage.filters.cocoa">Cocoa</button>
+                                        <button class="gChip" type="button" data-value="floral"
+                                            data-i18n="galleryPage.filters.floral">Floral</button>
+                                        <button class="gChip" type="button" data-value="nutty"
+                                            data-i18n="galleryPage.filters.nutty">Nutty</button>
+                                    </div>
+                                </div>
+
+                                <div class="gFilters__group">
+                                    <div class="gFilters__k" data-i18n="galleryPage.filters.best">Best with coffee</div>
+                                    <div class="gChips" data-filter="coffee">
+                                        <button class="gChip is-active" type="button" data-value="all"
+                                            data-i18n="galleryPage.filters.all">All</button>
+                                        <button class="gChip" type="button" data-value="filter"
+                                            data-i18n="galleryPage.filters.filter">Filter</button>
+                                        <button class="gChip" type="button" data-value="espresso"
+                                            data-i18n="galleryPage.filters.espresso">Espresso</button>
+                                        <button class="gChip" type="button" data-value="latte"
+                                            data-i18n="galleryPage.filters.latte">Latte</button>
+                                        <button class="gChip" type="button" data-value="iced"
+                                            data-i18n="galleryPage.filters.iced">Iced</button>
+                                    </div>
+                                </div>
+
+                                <div class="gFilters__note" data-i18n="galleryPage.filters.note">
+                                    Tip: open a photo → you’ll see notes & pairing suggestion.
+                                </div>
+                            </div>
+
+                            <div class="gPromo">
+                                <div class="gPromo__top">
+                                    <div class="gPromo__icon" aria-hidden="true">🎁</div>
+                                    <div class="gPromo__t">
+                                        <div class="gPromo__h" data-i18n="galleryPage.promo.title">Gift-ready</div>
+                                        <div class="gPromo__p" data-i18n="galleryPage.promo.subtitle">Ribbon + note
+                                            available</div>
+                                    </div>
+                                </div>
+                                <a class="btn btn--primary btn--sm" href="contact.html"
+                                    data-i18n="galleryPage.promo.cta">Preorder</a>
+                            </div>
+                        </aside>
+
+                        <div class="gGrid" id="gGrid">
+
+                        
+                            <article class="gItem" data-src="images/g1.webp" data-title="Pastel classics"
+                                data-desc="Soft colors, crisp shell, clean cream — balanced sweetness for an easy start."
+                                data-cat="macarons" data-mood="floral" data-coffee="latte"
+                                data-tags="pastel vanilla delicate" data-i18n-title="galleryPage.items.i1.title"
+                                data-i18n-desc="galleryPage.items.i1.desc" data-i18n-cap="galleryPage.items.i1.cap">
+                                <button class="gItem__btn" type="button" data-open>
+                                    <img src="images/g1.webp" alt="" loading="lazy">
+                                    <span class="gItem__cap">
+                                        <span class="gItem__h" data-i18n="galleryPage.items.i1.title">Pastel
+                                            classics</span>
+                                        <span class="gItem__m" data-i18n="galleryPage.items.i1.cap">Mood: floral • best
+                                            with latte</span>
+                                    </span>
+                                </button>
+                            </article>
+
+                     
+                            <article class="gItem" data-src="images/g2.webp" data-title="Coffee + cocoa"
+                                data-desc="Deep chocolate notes and roast aroma — the kind of pairing that feels like winter."
+                                data-cat="macarons" data-mood="cocoa" data-coffee="espresso"
+                                data-tags="chocolate cocoa espresso" data-i18n-title="galleryPage.items.i2.title"
+                                data-i18n-desc="galleryPage.items.i2.desc" data-i18n-cap="galleryPage.items.i2.cap">
+                                <button class="gItem__btn" type="button" data-open>
+                                    <img src="images/g2.webp" alt="" loading="lazy">
+                                    <span class="gItem__cap">
+                                        <span class="gItem__h" data-i18n="galleryPage.items.i2.title">Coffee +
+                                            cocoa</span>
+                                        <span class="gItem__m" data-i18n="galleryPage.items.i2.cap">Mood: cocoa • best
+                                            with espresso</span>
+                                    </span>
+                                </button>
+                            </article>
+
+              
+                            <article class="gItem" data-src="images/g3.webp" data-title="Seasonal drops"
+                                data-desc="Short runs, fresh ideas. When a flavor is gone — it might never come back the same way."
+                                data-cat="macarons" data-mood="fruity" data-coffee="filter"
+                                data-tags="seasonal berries filter" data-i18n-title="galleryPage.items.i3.title"
+                                data-i18n-desc="galleryPage.items.i3.desc" data-i18n-cap="galleryPage.items.i3.cap">
+                                <button class="gItem__btn" type="button" data-open>
+                                    <img src="images/g3.webp" alt="" loading="lazy">
+                                    <span class="gItem__cap">
+                                        <span class="gItem__h" data-i18n="galleryPage.items.i3.title">Seasonal
+                                            drops</span>
+                                        <span class="gItem__m" data-i18n="galleryPage.items.i3.cap">Mood: fruity • best
+                                            with filter</span>
+                                    </span>
+                                </button>
+                            </article>
+
+                       
+                            <article class="gItem" data-src="images/g4.webp" data-title="Gift-ready boxes"
+                                data-desc="Pick 6 / 12 or celebration set. Add a ribbon and a short message — done."
+                                data-cat="boxes" data-mood="nutty" data-coffee="latte" data-tags="gift ribbon box"
+                                data-i18n-title="galleryPage.items.i4.title" data-i18n-desc="galleryPage.items.i4.desc"
+                                data-i18n-cap="galleryPage.items.i4.cap">
+                                <button class="gItem__btn" type="button" data-open>
+                                    <img src="images/g4.webp" alt="" loading="lazy">
+                                    <span class="gItem__cap">
+                                        <span class="gItem__h" data-i18n="galleryPage.items.i4.title">Gift-ready
+                                            boxes</span>
+                                        <span class="gItem__m" data-i18n="galleryPage.items.i4.cap">Category: boxes •
+                                            preorder-friendly</span>
+                                    </span>
+                                </button>
+                            </article>
+
+               
+                            <article class="gItem" data-src="images/g5.webp" data-title="Cozy corner"
+                                data-desc="The quiet spot: a table, a cup, a small dessert — and a few minutes to breathe."
+                                data-cat="space" data-mood="floral" data-coffee="latte" data-tags="cozy interior calm"
+                                data-i18n-title="galleryPage.items.i5.title" data-i18n-desc="galleryPage.items.i5.desc"
+                                data-i18n-cap="galleryPage.items.i5.cap">
+                                <button class="gItem__btn" type="button" data-open>
+                                    <img src="images/g5.webp" alt="" loading="lazy">
+                                    <span class="gItem__cap">
+                                        <span class="gItem__h" data-i18n="galleryPage.items.i5.title">Cozy corner</span>
+                                        <span class="gItem__m" data-i18n="galleryPage.items.i5.cap">Category: space •
+                                            slow moments</span>
+                                    </span>
+                                </button>
+                            </article>
+
+              
+                            <article class="gItem" data-src="images/g6.webp" data-title="Texture close-up"
+                                data-desc="Crisp shell + soft center. This is the whole point — that first bite."
+                                data-cat="macarons" data-mood="nutty" data-coffee="latte"
+                                data-tags="texture pistachio creamy" data-i18n-title="galleryPage.items.i6.title"
+                                data-i18n-desc="galleryPage.items.i6.desc" data-i18n-cap="galleryPage.items.i6.cap">
+                                <button class="gItem__btn" type="button" data-open>
+                                    <img src="images/g6.webp" alt="" loading="lazy">
+                                    <span class="gItem__cap">
+                                        <span class="gItem__h" data-i18n="galleryPage.items.i6.title">Texture
+                                            close-up</span>
+                                        <span class="gItem__m" data-i18n="galleryPage.items.i6.cap">Mood: nutty • best
+                                            with latte</span>
+                                    </span>
+                                </button>
+                            </article>
+
+                            <div class="gEmpty" id="gEmpty" hidden>
+                                <div class="gEmpty__icon" aria-hidden="true">📷</div>
+                                <h3 class="h3" data-i18n="galleryPage.empty.title">No matches</h3>
+                                <p class="p" data-i18n="galleryPage.empty.text">Try resetting filters or searching a
+                                    different keyword.</p>
+                                <button class="btn btn--secondary btn--sm" type="button" id="gEmptyReset"
+                                    data-i18n="galleryPage.empty.cta">Reset</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+
+            <section class="section section--alt" aria-label="Practical tips">
+                <div class="container">
+                    <div class="gPractical">
+                        <div class="gPractical__left">
+                            <h2 class="h2" data-i18n="galleryPage.practical.title">Practical tips (so it tastes better)
+                            </h2>
+                            <p class="lead" data-i18n="galleryPage.practical.subtitle">
+                                Yes, photos matter — but a couple of tiny details make the actual experience way better.
+                            </p>
+
+                            <div class="gTips">
+                                <div class="gTip">
+                                    <div class="gTip__k" data-i18n="galleryPage.practical.t1.k">Storage</div>
+                                    <div class="gTip__v" data-i18n="galleryPage.practical.t1.v">Keep chilled. Before
+                                        eating: 10 minutes at room temperature → best texture.</div>
+                                </div>
+                                <div class="gTip">
+                                    <div class="gTip__k" data-i18n="galleryPage.practical.t2.k">Allergens</div>
+                                    <div class="gTip__v" data-i18n="galleryPage.practical.t2.v">Macarons contain almonds
+                                        and egg whites. Some fillings contain dairy.</div>
+                                </div>
+                                <div class="gTip">
+                                    <div class="gTip__k" data-i18n="galleryPage.practical.t3.k">Safer first pick</div>
+                                    <div class="gTip__v" data-i18n="galleryPage.practical.t3.v">If you want “less
+                                        sweet”: choose fruity with filter.</div>
+                                </div>
+                            </div>
+
+                            <div class="gPractical__actions">
+                                <a class="btn btn--primary" href="menu.html#menu-list"
+                                    data-i18n="galleryPage.practical.cta1">Go to menu</a>
+                                <a class="btn btn--secondary" href="contact.html"
+                                    data-i18n="galleryPage.practical.cta2">Ask & preorder</a>
+                            </div>
+                        </div>
+
+                        <figure class="gPoster" aria-label="Gallery poster">
+                            <img src="images/gallery-poster.webp" alt="" loading="lazy">
+                            <figcaption class="gPoster__cap" data-i18n="galleryPage.practical.posterCap">Gift boxes:
+                                ribbon + note — ready in minutes.</figcaption>
+                        </figure>
+                    </div>
+                </div>
+            </section>
+
+
+            <div class="gModal" id="gModal" hidden aria-hidden="true">
+                <div class="gModal__overlay" data-close="1"></div>
+
+                <div class="gModal__panel" role="dialog" aria-modal="true" aria-label="Photo preview">
+                    <button class="gModal__close" type="button" aria-label="Close" data-close="1">✕</button>
+
+                    <figure class="gModal__figure">
+                        <img class="gModal__img" id="gModalImg" src="" alt="">
+                        <figcaption class="gModal__cap">
+                            <div class="gModal__title" id="gModalTitle" data-i18n="galleryPage.modal.title">Title</div>
+                            <div class="gModal__desc" id="gModalDesc" data-i18n="galleryPage.modal.desc">Description
+                            </div>
+
+                            <div class="gModal__meta">
+                                <span class="gMeta" id="gMetaCat" data-i18n="galleryPage.modal.metaCat">Category</span>
+                                <span class="gMeta" id="gMetaMood" data-i18n="galleryPage.modal.metaMood">Mood</span>
+                                <span class="gMeta" id="gMetaCoffee" data-i18n="galleryPage.modal.metaCoffee">Best
+                                    with</span>
+                            </div>
+                        </figcaption>
+                    </figure>
+
+                    <div class="gModal__nav">
+                        <button class="gNavBtn" type="button" id="gPrev" aria-label="Previous photo"
+                            data-i18n-aria="galleryPage.modal.prevAria">←</button>
+                        <button class="gNavBtn" type="button" id="gNext" aria-label="Next photo"
+                            data-i18n-aria="galleryPage.modal.nextAria">→</button>
+                    </div>
+                </div>
+            </div>
+
+        </main>
+
+
+        <footer class="footer">
+            <div class="footer__inner container">
+
+
+                <div class="footer__col footer__brand">
+                    <div class="footer__logo">
+                        <img src="images/logo.webp" alt="Macaroon Flavors Kraków">
+                    </div>
+                    <p class="footer__tagline" data-i18n="footer.tagline">
+                        Handcrafted macarons & specialty coffee.<br>
+                        Sweet moments in the heart of Kraków.
+                    </p>
+                </div>
+
+
+                <div class="footer__col">
+                    <h4 class="footer__title" data-i18n="footer.nav.title">Navigation</h4>
+                    <ul class="footer__list">
+                        <li><a href="menu.html" data-i18n="nav.menu">Menu</a></li>
+                        <li><a href="about.html" data-i18n="nav.about">About</a></li>
+                        <li><a href="gallery.html" data-i18n="nav.gallery">Gallery</a></li>
+                        <li><a href="contact.html" data-i18n="nav.contact">Contact</a></li>
+                    </ul>
+                </div>
+
+
+                <div class="footer__col">
+                    <h4 class="footer__title" data-i18n="footer.contact.title">Contact</h4>
+                    <ul class="footer__list">
+                        <li>ul. Świętego Tomasza 20</li>
+                        <li>31-020 Kraków, Poland</li>
+                        <li>
+                            <a href="tel:+48661296261">+48 661-296-261</a>
+                        </li>
+                        <li>
+                            <a href="mailto:info@macaroonflavorskrakow.com">
+                                info@macaroonflavorskrakow.com
+                            </a>
+                        </li>
+                    </ul>
+                </div>
+
+            </div>
+
+
+            <div class="footer__bottom">
+                <p>
+                    © <span id="year"></span> Macaroon Flavors Kraków
+                </p>
+
+                <ul class="footer__legal">
+                    <li><a href="privacy.html" data-i18n="footer.privacy">Privacy policy</a></li>
+                    <li><a href="terms.html" data-i18n="footer.terms">Terms</a></li>
+                    <li><a href="cookies.html" data-i18n="footer.cookies">Cookies</a></li>
+                </ul>
+            </div>
+        </footer>
+
+
+
+
+    </div>
+    <script>
+(() => {
+  const STORAGE_KEY = "mf_lang";
+  const SUPPORTED = ["en", "pl"];
+
+  const burger = document.querySelector(".burger");
+  const mnav = document.querySelector(".mnav");
+  const closeTargets = () => mnav?.querySelectorAll("[data-close='true']") || [];
+  const mobileLinks = () => mnav?.querySelectorAll(".mnav__link") || [];
+
+  const langBtns = document.querySelectorAll("[data-lang]");
+  const desktopLangBtns = document.querySelectorAll(".lang__btn");
+
+  function setBurgerExpanded(expanded) {
+    burger?.setAttribute("aria-expanded", String(expanded));
+    burger?.setAttribute("aria-label", expanded ? "Close menu" : "Open menu");
+  }
+
+  function openMenu() {
+    if (!mnav) return;
+    mnav.hidden = false;
+    document.body.style.overflow = "hidden";
+    setBurgerExpanded(true);
+  }
+
+  function closeMenu() {
+    if (!mnav) return;
+    mnav.hidden = true;
+    document.body.style.overflow = "";
+    setBurgerExpanded(false);
+  }
+
+
+  function smoothScrollTo(hash) {
+    const id = hash?.replace("#", "");
+    const el = id ? document.getElementById(id) : null;
+    if (!el) return;
+
+    const header = document.querySelector(".header");
+    const offset = header ? header.offsetHeight + 8 : 80;
+    const top = el.getBoundingClientRect().top + window.pageYOffset - offset;
+
+    window.scrollTo({ top, behavior: "smooth" });
+  }
+
+
+  async function loadTranslations(lang) {
+    const safeLang = SUPPORTED.includes(lang) ? lang : "pl";
+    const res = await fetch(`i18n/${safeLang}.json`, { cache: "no-store" });
+    if (!res.ok) throw new Error("Translation file not found");
+    return res.json();
+  }
+
+  function applyTranslations(dict) {
+    document.documentElement.setAttribute("lang", dict.__lang || "pl");
+
+    document.querySelectorAll("[data-i18n]").forEach((node) => {
+      const key = node.getAttribute("data-i18n");
+      const value = key.split(".").reduce((acc, part) => acc?.[part], dict);
+      if (typeof value === "string") node.textContent = value;
+    });
+  }
+
+  function updateLangUI(lang) {
+  
+    desktopLangBtns.forEach((btn) => {
+      btn.setAttribute("aria-pressed", String(btn.dataset.lang === lang));
+    });
+  }
+
+  async function setLanguage(lang) {
+    const safeLang = SUPPORTED.includes(lang) ? lang : "pl";
+    localStorage.setItem(STORAGE_KEY, safeLang);
+
+    try {
+      const dict = await loadTranslations(safeLang);
+      dict.__lang = safeLang;
+      applyTranslations(dict);
+      updateLangUI(safeLang);
+    } catch (e) {
+      console.warn("i18n error:", e);
+    }
+  }
+
+
+  const saved = localStorage.getItem(STORAGE_KEY);
+  const initialLang = SUPPORTED.includes(saved) ? saved : "pl";
+  setLanguage(initialLang);
+
+
+  burger?.addEventListener("click", () => {
+    if (!mnav) return;
+    mnav.hidden ? openMenu() : closeMenu();
+  });
+
+  closeTargets().forEach((el) => el.addEventListener("click", closeMenu));
+
+
+  document.addEventListener("keydown", (e) => {
+    if (e.key === "Escape" && mnav && !mnav.hidden) closeMenu();
+  });
+
+ 
+  [...document.querySelectorAll('a[href^="#"]')].forEach((a) => {
+    a.addEventListener("click", (e) => {
+      const href = a.getAttribute("href");
+      if (!href || href === "#") return;
+
+
+      e.preventDefault();
+      closeMenu();
+      smoothScrollTo(href);
+      history.pushState(null, "", href);
+    });
+  });
+
+
+  langBtns.forEach((btn) => {
+    btn.addEventListener("click", async () => {
+      const lang = btn.dataset.lang;
+      await setLanguage(lang);
+    });
+  });
+})();
+</script>
+
+<script>
+(() => {
+  const grid = document.getElementById("gGrid");
+  if (!grid) return;
+
+  const state = { cat: "all", mood: "all", coffee: "all", q: "" };
+  const chipGroups = document.querySelectorAll(".gChips[data-filter]");
+  const search = document.getElementById("gSearch");
+  const reset = document.getElementById("gReset");
+  const empty = document.getElementById("gEmpty");
+  const emptyReset = document.getElementById("gEmptyReset");
+  const items = Array.from(grid.querySelectorAll(".gItem[data-src]"));
+
+  const norm = (s) => (s || "").toLowerCase().trim();
+
+  function setActive(group, val){
+    group.querySelectorAll(".gChip").forEach(b => b.classList.toggle("is-active", b.dataset.value === val));
+  }
+
+  function apply(){
+    const q = norm(state.q);
+    let visible = 0;
+
+    items.forEach((it) => {
+      const cat = it.dataset.cat || "";
+      const mood = it.dataset.mood || "";
+      const coffee = it.dataset.coffee || "";
+      const tags = norm(it.dataset.tags || "");
+      const title = norm(it.dataset.title || "");
+      const desc = norm(it.dataset.desc || "");
+
+      const okCat = state.cat === "all" || cat === state.cat;
+      const okMood = state.mood === "all" || mood === state.mood;
+      const okCoffee = state.coffee === "all" || coffee === state.coffee;
+      const okSearch = !q || title.includes(q) || desc.includes(q) || tags.includes(q);
+
+      const ok = okCat && okMood && okCoffee && okSearch;
+      it.style.display = ok ? "" : "none";
+      if (ok) visible++;
+    });
+
+    if (empty) empty.hidden = visible !== 0;
+  }
+
+  chipGroups.forEach((group) => {
+    group.addEventListener("click", (e) => {
+      const btn = e.target.closest(".gChip");
+      if (!btn) return;
+      const filter = group.dataset.filter;
+      const val = btn.dataset.value;
+      state[filter] = val;
+      setActive(group, val);
+      apply();
+    });
+  });
+
+  search?.addEventListener("input", () => {
+    state.q = search.value;
+    apply();
+  });
+
+  function doReset(){
+    state.cat = "all";
+    state.mood = "all";
+    state.coffee = "all";
+    state.q = "";
+    chipGroups.forEach(g => setActive(g, "all"));
+    if (search) search.value = "";
+    apply();
+  }
+  reset?.addEventListener("click", doReset);
+  emptyReset?.addEventListener("click", doReset);
+
+
+  const moodBtns = document.querySelectorAll(".gMood[data-mood]");
+  const gBadge = document.getElementById("gBadge");
+  const gTitle = document.getElementById("gTitle");
+  const gDesc = document.getElementById("gDesc");
+  const gLook = document.getElementById("gLook");
+  const gCoffee = document.getElementById("gCoffee");
+  const gWhy = document.getElementById("gWhy");
+
+  const moods = {
+    fruity: {
+      badge: "Fruity",
+      title: "Fruity mood",
+      desc: "Bright centers love clarity — filter and iced styles make sweetness feel lighter and the finish clean.",
+      look: "raspberry • citrus • currant",
+      coffee: "filter • iced americano",
+      why: "acidity + fruit = “clean finish”"
+    },
+    cocoa: {
+      badge: "Cocoa",
+      title: "Cocoa mood",
+      desc: "Chocolate wants depth — espresso (or mocha) amplifies cocoa and makes everything feel warmer.",
+      look: "dark cocoa • caramel • mocha",
+      coffee: "espresso • mocha",
+      why: "roast + cocoa = richer finish"
+    },
+    floral: {
+      badge: "Floral",
+      title: "Floral mood",
+      desc: "Soft vanilla and delicate notes work best with gentle milk drinks — they smooth the sweetness.",
+      look: "vanilla • cream • light notes",
+      coffee: "cortado • latte",
+      why: "milk rounds the sweetness"
+    },
+    nutty: {
+      badge: "Nutty",
+      title: "Nutty mood",
+      desc: "Warm and creamy textures love cappuccino and oat flat white — cozy, balanced and not too sharp.",
+      look: "pistachio • hazelnut • praline",
+      coffee: "cappuccino • oat flat white",
+      why: "creaminess + nuts = comfort"
+    }
+  };
+
+  moodBtns.forEach((btn) => {
+    btn.addEventListener("click", () => {
+      moodBtns.forEach(b => {
+        b.classList.toggle("is-active", b === btn);
+        b.setAttribute("aria-selected", String(b === btn));
+      });
+      const key = btn.dataset.mood;
+      const m = moods[key] || moods.fruity;
+      if (gBadge) gBadge.textContent = m.badge;
+      if (gTitle) gTitle.textContent = m.title;
+      if (gDesc) gDesc.textContent = m.desc;
+      if (gLook) gLook.textContent = m.look;
+      if (gCoffee) gCoffee.textContent = m.coffee;
+      if (gWhy) gWhy.textContent = m.why;
+    });
+  });
+
+
+  const modal = document.getElementById("gModal");
+  const modalImg = document.getElementById("gModalImg");
+  const modalTitle = document.getElementById("gModalTitle");
+  const modalDesc = document.getElementById("gModalDesc");
+  const metaCat = document.getElementById("gMetaCat");
+  const metaMood = document.getElementById("gMetaMood");
+  const metaCoffee = document.getElementById("gMetaCoffee");
+  const prev = document.getElementById("gPrev");
+  const next = document.getElementById("gNext");
+
+  let currentIndex = -1;
+
+  function visibleItems(){
+    return items.filter(i => i.style.display !== "none");
+  }
+
+  function openAt(index){
+    const vis = visibleItems();
+    if (!vis.length) return;
+    currentIndex = Math.max(0, Math.min(index, vis.length - 1));
+    const it = vis[currentIndex];
+
+    const src = it.dataset.src;
+    const title = it.dataset.title || "";
+    const desc = it.dataset.desc || "";
+    const cat = it.dataset.cat || "";
+    const mood = it.dataset.mood || "";
+    const coffee = it.dataset.coffee || "";
+
+    if (modalImg) modalImg.src = src;
+    if (modalTitle) modalTitle.textContent = title;
+    if (modalDesc) modalDesc.textContent = desc;
+    if (metaCat) metaCat.textContent = `Category: ${cat || "—"}`;
+    if (metaMood) metaMood.textContent = `Mood: ${mood || "—"}`;
+    if (metaCoffee) metaCoffee.textContent = `Best with: ${coffee || "—"}`;
+
+    modal.hidden = false;
+    modal.setAttribute("aria-hidden", "false");
+    document.documentElement.style.overflow = "hidden";
+  }
+
+  function close(){
+    if (!modal) return;
+    modal.hidden = true;
+    modal.setAttribute("aria-hidden", "true");
+    if (modalImg) modalImg.src = "";
+    document.documentElement.style.overflow = "";
+    currentIndex = -1;
+  }
+
+  function go(delta){
+    const vis = visibleItems();
+    if (!vis.length || currentIndex < 0) return;
+    let idx = currentIndex + delta;
+    if (idx < 0) idx = vis.length - 1;
+    if (idx >= vis.length) idx = 0;
+    openAt(idx);
+  }
+
+  grid.addEventListener("click", (e) => {
+    const btn = e.target.closest("[data-open]");
+    if (!btn) return;
+    const it = btn.closest(".gItem");
+    const vis = visibleItems();
+    const idx = vis.indexOf(it);
+    openAt(idx >= 0 ? idx : 0);
+  });
+
+  modal?.addEventListener("click", (e) => {
+    if (e.target.closest("[data-close]") || e.target.classList.contains("gModal__overlay")) close();
+  });
+
+  prev?.addEventListener("click", () => go(-1));
+  next?.addEventListener("click", () => go(1));
+
+  document.addEventListener("keydown", (e) => {
+    if (!modal || modal.hidden) return;
+    if (e.key === "Escape") close();
+    if (e.key === "ArrowLeft") go(-1);
+    if (e.key === "ArrowRight") go(1);
+  });
+
+ 
+  apply();
+})();
+</script>
+
+    <script src="js/index.js"></script>
+
+</body>
+
+</html>
